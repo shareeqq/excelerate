@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="draw.io" type="device">
+  <diagram id="sds-fig-05-component-dependencies" name="Figure 5 — Component dependencies">
+    <mxGraphModel dx="2400" dy="1360" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1360" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="pk-ce" value="" style="rounded=1;arcSize=0.83;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b9b6a9;strokeWidth=1.2;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="80" width="420" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="pk-main" value="" style="rounded=1;arcSize=0.33;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b9b6a9;strokeWidth=1.2;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="540" y="80" width="900" height="900" as="geometry"/>
+        </mxCell>
+        <mxCell id="pk-ai" value="" style="rounded=1;arcSize=0.48;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b9b6a9;strokeWidth=1.2;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="80" width="620" height="900" as="geometry"/>
+        </mxCell>
+        <mxCell id="pk-data" value="" style="rounded=1;arcSize=1.43;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b9b6a9;strokeWidth=1.2;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="540" y="1050" width="1080" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="pk-ce-t" value="&lt;div style=&quot;font-size:11px;color:#75756f;line-height:1.24;font-weight:700&quot;&gt;Client and Edge&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#75756f;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="74" y="89" width="392" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="pk-main-t" value="&lt;div style=&quot;font-size:11px;color:#75756f;line-height:1.24;font-weight:700&quot;&gt;Main backend&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#75756f;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="554" y="89" width="872" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="pk-ai-t" value="&lt;div style=&quot;font-size:11px;color:#75756f;line-height:1.24;font-weight:700&quot;&gt;AI backend&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#75756f;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1514" y="89" width="592" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="pk-data-t" value="&lt;div style=&quot;font-size:11px;color:#75756f;line-height:1.24;font-weight:700&quot;&gt;Data&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#75756f;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="554" y="1059" width="1052" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="attempt-client" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=diamond;startFill=1;strokeColor=#75756f;strokeWidth=1.1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1282" y="320" as="sourcePoint"/><mxPoint x="1300" y="320" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="client-engine" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#75756f;strokeWidth=1.1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1496" y="320" as="sourcePoint"/><mxPoint x="1665" y="270" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="engine-num" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#75756f;strokeWidth=1.1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1935" y="270" as="sourcePoint"/><mxPoint x="1955" y="270" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="review-audit" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=diamond;startFill=1;strokeColor=#75756f;strokeWidth=1.1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1282" y="768" as="sourcePoint"/><mxPoint x="1300" y="768" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="pipeline-queue" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=diamond;startFill=1;strokeColor=#75756f;strokeWidth=1.1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="970" y="807" as="sourcePoint"/><mxPoint x="1060" y="1143" as="targetPoint"/>
+          <Array as="points"><mxPoint x="872" y="1000"/><mxPoint x="940" y="1000"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="search-qd" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#75756f;strokeWidth=1.1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="970" y="359" as="sourcePoint"/><mxPoint x="1320" y="1143" as="targetPoint"/>
+          <Array as="points"><mxPoint x="872" y="1000"/><mxPoint x="1200" y="1000"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="worker-queue" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#75756f;strokeWidth=1.1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1800" y="520" as="sourcePoint"/><mxPoint x="1060" y="1143" as="targetPoint"/>
+          <Array as="points"><mxPoint x="1665" y="1000"/><mxPoint x="940" y="1000"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="coach-ret" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#75756f;strokeWidth=1.1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="2090" y="710" as="sourcePoint"/><mxPoint x="1800" y="780" as="targetPoint"/>
+          <Array as="points"><mxPoint x="1965" y="690"/><mxPoint x="1665" y="690"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="web" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;WebApp&lt;/div&gt;" style="rounded=1;arcSize=3.45;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="90" y="140" width="170" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="mob" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;MobileApp&lt;/div&gt;" style="rounded=1;arcSize=3.45;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="280" y="140" width="170" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="gwy" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;APIGateway&lt;/div&gt;" style="rounded=1;arcSize=3.45;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="90" y="230" width="170" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="jwt" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;JWTGuard&lt;/div&gt;" style="rounded=1;arcSize=3.45;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="280" y="230" width="170" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="editor" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;EditorPanel&lt;/div&gt;" style="rounded=1;arcSize=3.45;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="90" y="320" width="170" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="solve" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;SolvePanel&lt;/div&gt;" style="rounded=1;arcSize=3.45;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="280" y="320" width="170" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-AuthService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;AuthService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="560" y="130" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-ProfileService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;ProfileService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="774" y="130" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-UserAdminService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;UserAdminService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="988" y="130" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-CatalogueService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;CatalogueService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1202" y="130" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-QuestionService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;QuestionService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="560" y="242" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-SearchService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;SearchService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="774" y="242" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-AttemptService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;AttemptService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="988" y="242" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-MarkingClient" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;MarkingClient&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1202" y="242" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-CompilerService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;CompilerService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="560" y="354" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-Judge0Client" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;Judge0Client&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="774" y="354" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-SolutionService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;SolutionService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="988" y="354" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-CommentService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;CommentService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1202" y="354" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-DiscussionService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;DiscussionService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="560" y="466" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-ProgressService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;ProgressService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="774" y="466" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-CoachClient" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;CoachClient&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="988" y="466" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-NotificationService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;NotificationService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1202" y="466" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-TeacherNoteService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;TeacherNoteService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="560" y="578" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-FileService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;FileService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="774" y="578" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-ReportService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;ReportService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="988" y="578" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-ModerationService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;ModerationService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1202" y="578" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-ContentAdminService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;ContentAdminService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="560" y="690" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-PipelineService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;PipelineService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="774" y="690" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-ReviewerService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;ReviewerService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="988" y="690" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-AuditService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;AuditService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1202" y="690" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-EmailService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;EmailService&lt;/div&gt;" style="rounded=1;arcSize=2.56;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="560" y="802" width="196" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai-MarkingEngine" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;MarkingEngine&lt;/div&gt;" style="rounded=1;arcSize=1.67;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1530" y="150" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai-NumericChecker" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;NumericChecker&lt;/div&gt;" style="rounded=1;arcSize=1.67;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1820" y="150" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai-PipelineWorker" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;PipelineWorker&lt;/div&gt;" style="rounded=1;arcSize=1.67;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1530" y="340" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai-AIQuestionChecker" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;AIQuestionChecker&lt;/div&gt;" style="rounded=1;arcSize=1.67;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1820" y="340" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai-EmbeddingService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;EmbeddingService&lt;/div&gt;" style="rounded=1;arcSize=1.67;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1530" y="530" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai-CoachEngine" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;CoachEngine&lt;/div&gt;" style="rounded=1;arcSize=1.67;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1820" y="530" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai-RetrievalService" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;RetrievalService&lt;/div&gt;" style="rounded=1;arcSize=1.67;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1530" y="720" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-PostgreSQL" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;PostgreSQL&lt;/div&gt;" style="rounded=1;arcSize=2.33;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1100" width="240" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-RedisQueue" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;RedisQueue&lt;/div&gt;" style="rounded=1;arcSize=2.33;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="820" y="1100" width="240" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-QdrantIndex" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;QdrantIndex&lt;/div&gt;" style="rounded=1;arcSize=2.33;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="1100" width="240" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="d-MinIOStore" value="&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;MinIOStore&lt;/div&gt;" style="rounded=1;arcSize=2.33;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#191918;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#474744;;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="1100" width="240" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="support" value="&lt;div style=&quot;font-size:10px;color:#75756f;line-height:1.24;font-weight:700&quot;&gt;Client components&lt;/div&gt;&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;ResultPanel · CommunityFeed · RegisterForm&lt;/div&gt;&lt;div style=&quot;font-size:10px;color:#75756f;line-height:1.24;font-weight:700&quot;&gt;Supporting services&lt;/div&gt;&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;CommentService · DiscussionService · FileService&lt;/div&gt;&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;NotificationService · TeacherNoteService&lt;/div&gt;&lt;div style=&quot;font-size:10px;color:#474744;line-height:1.24&quot;&gt;ReportService · ModerationService · EmailService&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#75756f;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="460" width="420" height="120" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

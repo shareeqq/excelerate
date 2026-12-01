@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" role="img" aria-label="Figure 13 — Practice question lifecycle">
+<title>Figure 13 — Practice question lifecycle</title>
+<defs>
+<marker id="m-191918-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#191918" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1300" height="560" fill="#ffffff"/>
+<path d="M285,376 L285,430 L645,430 L645,376" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285,300 L285,240 L865,240 L865,176 L865,176" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M645,300 L645,240 L802,240 L802,176 L802,176" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750,338 L940,338" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M645,376 L645,470 L928,470 L928,176 L928,176" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M603,300 L603,240 L687,240 L687,300" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="180" y="300" width="210" height="76" rx="18" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="285" y="338" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Draft</text>
+<rect x="540" y="300" width="210" height="76" rx="18" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="645" y="338" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">AI-checked</text>
+<rect x="940" y="300" width="210" height="76" rx="18" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1045" y="338" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Published</text>
+<rect x="760" y="100" width="210" height="76" rx="18" fill="#f6f5ee" stroke="#191918" stroke-width="1.2"/>
+<text x="865" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Rejected</text>
+<rect x="632.12" y="219.11" width="25.77" height="13.78" fill="#ffffff"/>
+<text x="645" y="226" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="middle" dominant-baseline="central">edit</text>
+<rect x="396.83" y="439.11" width="136.34" height="13.78" fill="#ffffff"/>
+<text x="465" y="446" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">AI check on a complete draft</text>
+<rect x="363.69" y="247.11" width="212.63" height="13.78" fill="#ffffff"/>
+<text x="470" y="254" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">auto-reject: no mark scheme or total mismatch</text>
+<rect x="823.38" y="315.11" width="43.25" height="13.78" fill="#ffffff"/>
+<text x="845" y="322" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">approve</text>
+<rect x="718.19" y="479.11" width="83.62" height="13.78" fill="#ffffff"/>
+<text x="760" y="486" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">reject + comment</text>
+</svg>

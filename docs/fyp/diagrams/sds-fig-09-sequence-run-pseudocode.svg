@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1050" viewBox="0 0 1900 1050" role="img" aria-label="Figure 9 — Run pseudocode">
+<title>Figure 9 — Run pseudocode</title>
+<defs>
+<marker id="m-b9b6a9-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#b9b6a9"/></marker>
+<marker id="m-191918-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#191918"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1900" height="1050" fill="#ffffff"/>
+<path d="M110,144 L110,930" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,144 L340,930" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M570,144 L570,930" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,144 L800,930" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1030,144 L1030,930" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1260,144 L1260,930" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1500,144 L1500,930" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1720,144 L1720,930" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="300" width="1820" height="100" rx="2" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="40" y="560" width="1820" height="140" rx="2" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M110,180 L340,180" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,226 L570,226" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M570,272 L800,272" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,318 L1030,318" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1030,364 L800,364" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,410 L1260,410" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1260,456 L1500,456" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1500,502 L1260,502" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1260,548 L800,548" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,594 L570,594" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M570,640 L340,640" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="197.73" y="163.11" width="54.55" height="13.78" fill="#ffffff"/>
+<text x="225" y="170" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">select Run</text>
+<rect x="407.21" y="209.11" width="95.59" height="13.78" fill="#ffffff"/>
+<text x="455" y="216" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">POST /compiler/run</text>
+<rect x="639.29" y="255.11" width="91.41" height="13.78" fill="#ffffff"/>
+<text x="685" y="262" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">authorise, forward</text>
+<rect x="882.03" y="301.11" width="65.95" height="13.78" fill="#ffffff"/>
+<text x="915" y="308" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">parse source</text>
+<rect x="901.88" y="347.11" width="26.24" height="13.78" fill="#ffffff"/>
+<text x="915" y="354" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">AST</text>
+<rect x="971.57" y="393.11" width="116.87" height="13.78" fill="#ffffff"/>
+<text x="1030" y="400" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">execute(program, limits)</text>
+<rect x="1362.08" y="439.11" width="35.84" height="13.78" fill="#ffffff"/>
+<text x="1380" y="446" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">submit</text>
+<rect x="1325.46" y="485.11" width="109.08" height="13.78" fill="#ffffff"/>
+<text x="1380" y="492" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">status, stdout, stderr</text>
+<rect x="988" y="531.11" width="84" height="13.78" fill="#ffffff"/>
+<text x="1030" y="538" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">normalised result</text>
+<rect x="636.73" y="577.11" width="96.54" height="13.78" fill="#ffffff"/>
+<text x="685" y="584" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">output or line error</text>
+<rect x="419.51" y="623.11" width="70.99" height="13.78" fill="#ffffff"/>
+<text x="455" y="630" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">render output</text>
+<rect x="5" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="110" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Student</text>
+<rect x="235" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="340" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">EditorPanel</text>
+<rect x="465" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="570" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">APIGateway</text>
+<rect x="695" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="800" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">CompilerService</text>
+<rect x="925" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1030" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">PEG.js grammar</text>
+<rect x="1155" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1260" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Judge0Client</text>
+<rect x="1395" y="90" width="210" height="54" rx="2" fill="#f6f5ee" stroke="#191918" stroke-width="1.1"/>
+<text x="1500" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Judge0</text>
+<rect x="1615" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1720" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">PostgreSQL</text>
+<rect x="54" y="307.11" width="283.79" height="13.78" fill="#ffffff"/>
+<text x="58" y="314" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">alt — syntax error: return line and column; Judge0 is not called</text>
+<rect x="54" y="567.11" width="264.22" height="13.78" fill="#ffffff"/>
+<text x="58" y="574" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">alt — time, memory or output limit: stop and report the limit</text>
+</svg>

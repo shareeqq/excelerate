@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1440" viewBox="0 0 1200 1440" role="img" aria-label="Figure 16 — Activity: run the pipeline">
+<title>Figure 16 — Activity: run the pipeline</title>
+<defs>
+<marker id="m-191918-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#191918" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1200" height="1440" fill="#ffffff"/>
+<path d="M560,86 L560,140" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,198 L560,232" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,325 L560,370" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460,280 L330,280 L330,170 L410,170 L330,280" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,428 L560,480" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,538 L560,600" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,658 L560,710" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,768 L560,812" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M660,860 L780,860" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,905 L560,980" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,1038 L560,1100" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,1158 L560,1210" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,1268 L560,1342" fill="none" stroke="#191918" stroke-width="1.1" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="560" cy="70" rx="16" ry="16" fill="#191918" stroke="#191918" stroke-width="1.2"/>
+<rect x="410" y="142" width="300" height="56" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="560" y="170" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Admin enters subject, topic, difficulty, count</text>
+<polygon points="560,235 660,280 560,325 460,280" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="560" y="280" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Request valid?</text>
+<rect x="410" y="372" width="300" height="56" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="560" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Create queued run</text>
+<rect x="410" y="482" width="300" height="56" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="560" y="510" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Enqueue Redis job</text>
+<rect x="410" y="602" width="300" height="56" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="560" y="630" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Worker retrieves similar papers</text>
+<rect x="410" y="712" width="300" height="56" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="560" y="740" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Produce practice question + marks</text>
+<polygon points="560,815 660,860 560,905 460,860" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="560" y="860" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Complete?</text>
+<rect x="410" y="982" width="300" height="56" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="560" y="1010" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" text-anchor="middle" dominant-baseline="central">AI check: topic, difficulty, consistency, similarity</text>
+<rect x="410" y="1102" width="300" height="56" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="560" y="1130" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Status AI-checked</text>
+<rect x="410" y="1212" width="300" height="56" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="560" y="1240" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Queue for review</text>
+<rect x="780" y="830" width="220" height="60" rx="4" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.1"/>
+<text x="890" y="860" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Auto-reject with reason</text>
+<ellipse cx="560" cy="1360" rx="18" ry="18" fill="#ffffff" stroke="#191918" stroke-width="1.4"/>
+<ellipse cx="560" cy="1360" rx="10" ry="10" fill="#191918" stroke="#191918" stroke-width="1.2"/>
+
+<text x="570" y="320" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#75756f" text-anchor="start" dominant-baseline="central">yes</text>
+
+<text x="340" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#75756f" text-anchor="start" dominant-baseline="central">no</text>
+
+<text x="570" y="890" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#75756f" text-anchor="start" dominant-baseline="central">yes</text>
+
+<text x="790" y="890" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#75756f" text-anchor="start" dominant-baseline="central">no</text>
+</svg>

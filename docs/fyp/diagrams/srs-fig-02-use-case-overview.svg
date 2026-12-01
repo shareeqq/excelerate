@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2150" height="1460" viewBox="0 0 2150 1460" role="img" aria-label="Figure 2 — Use case overview">
+<title>Figure 2 — Use case overview</title>
+<defs>
+<marker id="m-191918-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#191918"/></marker>
+<marker id="m-75756f-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#75756f"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="2150" height="1460" fill="#ffffff"/>
+<rect x="340" y="110" width="1280" height="1150" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.6"/>
+<path d="M202,566 L550,200" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L550,300" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L550,400" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L550,500" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L550,600" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L550,700" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L550,800" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L550,900" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L880,200" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L880,300" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L880,400" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L880,500" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L880,600" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L880,700" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L880,800" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L1305,500" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202,566 L1305,580" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,316 L1575,260" fill="none" stroke="#191918" stroke-width="1" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,316 L1575,370" fill="none" stroke="#191918" stroke-width="1" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1958,656 L1575,650" fill="none" stroke="#191918" stroke-width="1" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,1006 L1575,800" fill="none" stroke="#191918" stroke-width="1" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,1006 L1575,900" fill="none" stroke="#191918" stroke-width="1" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,1006 L1575,1000" fill="none" stroke="#191918" stroke-width="1" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,1006 L1575,1100" fill="none" stroke="#191918" stroke-width="1" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,1006 L1575,1200" fill="none" stroke="#191918" stroke-width="1" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,316 L1575,500" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,316 L1575,580" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1958,656 L1575,500" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1958,656 L1575,580" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,1006 L1575,500" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1758,1006 L1575,580" fill="none" stroke="#191918" stroke-width="0.9" stroke-opacity="0.5" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620,1338 L632.18,933.48" fill="none" stroke="#75756f" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1030,1338 L1180,1338 L1180,600 L1140,600 L1140,600" fill="none" stroke="#75756f" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M550,400 L540,400 L540,1370 L410,1370 L410,1370" fill="none" stroke="#75756f" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M680,736 L680,764" fill="none" stroke="#75756f" stroke-width="1" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M680,364 L680,336" fill="none" stroke="#75756f" stroke-width="1" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="680" cy="200" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="680" y="192.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-01</text>
+<text x="680" y="205.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Register account</text>
+<ellipse cx="680" cy="300" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="680" y="292.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-02</text>
+<text x="680" y="305.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Log in and out</text>
+<ellipse cx="680" cy="400" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="680" y="392.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-03</text>
+<text x="680" y="405.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Reset password</text>
+<ellipse cx="680" cy="500" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="680" y="492.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-04</text>
+<text x="680" y="505.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Browse past paper questions</text>
+<ellipse cx="680" cy="600" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="680" y="592.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-05</text>
+<text x="680" y="605.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Browse practice questions</text>
+<ellipse cx="680" cy="700" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="680" y="692.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-06</text>
+<text x="680" y="705.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Solve and submit a question</text>
+<ellipse cx="680" cy="800" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="680" y="792.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-07</text>
+<text x="680" y="805.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">View result and feedback</text>
+<ellipse cx="680" cy="900" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="680" y="892.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-08</text>
+<text x="680" y="905.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Run pseudocode</text>
+<ellipse cx="1010" cy="200" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1010" y="192.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-09</text>
+<text x="1010" y="205.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Share a solution</text>
+<ellipse cx="1010" cy="300" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1010" y="292.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-10</text>
+<text x="1010" y="305.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Like and comment</text>
+<ellipse cx="1010" cy="400" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1010" y="392.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-11</text>
+<text x="1010" y="405.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Take part in discussion</text>
+<ellipse cx="1010" cy="500" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1010" y="492.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-12</text>
+<text x="1010" y="505.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">View progress and weak topics</text>
+<ellipse cx="1010" cy="600" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1010" y="592.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-13</text>
+<text x="1010" y="605.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Ask the study coach</text>
+<ellipse cx="1010" cy="700" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1010" y="692.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-14</text>
+<text x="1010" y="705.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">Manage profile</text>
+<ellipse cx="1010" cy="800" rx="130" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1010" y="792.87" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-STU-15</text>
+<text x="1010" y="805.89" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#191918" text-anchor="middle" dominant-baseline="central">View teacher notes</text>
+<ellipse cx="1440" cy="260" rx="135" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1440" y="253.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-TEA-01</text>
+<text x="1440" y="265.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Publish a teacher note</text>
+<ellipse cx="1440" cy="370" rx="135" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1440" y="363.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-TEA-02</text>
+<text x="1440" y="375.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Verify a solution</text>
+<ellipse cx="1440" cy="650" rx="135" ry="36" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1440" y="643.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-REV-01</text>
+<text x="1440" y="655.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Review a practice question</text>
+<ellipse cx="1440" cy="800" rx="135" ry="32" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.2"/>
+<text x="1440" y="793.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-ADM-01</text>
+<text x="1440" y="805.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Import and tag content</text>
+<ellipse cx="1440" cy="900" rx="135" ry="32" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.2"/>
+<text x="1440" y="893.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-ADM-02</text>
+<text x="1440" y="905.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Run the question pipeline</text>
+<ellipse cx="1440" cy="1000" rx="135" ry="32" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.2"/>
+<text x="1440" y="993.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-ADM-03</text>
+<text x="1440" y="1005.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Manage users</text>
+<ellipse cx="1440" cy="1100" rx="135" ry="32" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.2"/>
+<text x="1440" y="1093.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-ADM-04</text>
+<text x="1440" y="1105.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Moderate reported content</text>
+<ellipse cx="1440" cy="1200" rx="135" ry="32" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.2"/>
+<text x="1440" y="1193.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-ADM-05</text>
+<text x="1440" y="1205.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Maintain topics and questions</text>
+<ellipse cx="1440" cy="500" rx="135" ry="32" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1440" y="493.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-ALL-01</text>
+<text x="1440" y="505.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">View notifications</text>
+<ellipse cx="1440" cy="580" rx="135" ry="32" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<text x="1440" y="573.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">UC-ALL-02</text>
+<text x="1440" y="585.89" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" text-anchor="middle" dominant-baseline="central">Report content</text>
+<circle cx="180" cy="542" r="8" fill="none" stroke="#191918" stroke-width="1.4"/>
+<path d="M180,550 L180,570 M165,558 L195,558 M180,570 L169,590 M180,570 L191,590" fill="none" stroke="#191918" stroke-width="1.4" stroke-linecap="round"/>
+<text x="180" y="604" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Student</text>
+<circle cx="1780" cy="292" r="8" fill="none" stroke="#191918" stroke-width="1.4"/>
+<path d="M1780,300 L1780,320 M1765,308 L1795,308 M1780,320 L1769,340 M1780,320 L1791,340" fill="none" stroke="#191918" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1780" y="354" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Teacher</text>
+<circle cx="1980" cy="632" r="8" fill="none" stroke="#191918" stroke-width="1.4"/>
+<path d="M1980,640 L1980,660 M1965,648 L1995,648 M1980,660 L1969,680 M1980,660 L1991,680" fill="none" stroke="#191918" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1980" y="694" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Reviewer</text>
+<circle cx="1780" cy="982" r="8" fill="none" stroke="#191918" stroke-width="1.4"/>
+<path d="M1780,990 L1780,1010 M1765,998 L1795,998 M1780,1010 L1769,1030 M1780,1010 L1791,1030" fill="none" stroke="#191918" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1780" y="1044" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Admin</text>
+<rect x="520" y="1340" width="200" height="62" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="620" y="1365.11" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Judge0</text>
+<text x="620" y="1377.82" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">executes programs</text>
+<rect x="880" y="1340" width="300" height="62" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="1030" y="1365.11" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Language-model service</text>
+<text x="1030" y="1377.82" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">marking, checks, coach</text>
+<rect x="1300" y="1340" width="220" height="62" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="1410" y="1365.11" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Email service</text>
+<text x="1410" y="1377.82" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">reset links</text>
+
+<text x="980" y="150" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#a71d31" font-weight="700" text-anchor="middle" dominant-baseline="central">Excelerate</text>
+<rect x="688" y="743.42" width="48.41" height="13.16" fill="#ffffff"/>
+<text x="692" y="750" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">«include»</text>
+<rect x="688" y="343.42" width="48.14" height="13.16" fill="#ffffff"/>
+<text x="692" y="350" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">«extend»</text>
+
+<text x="980" y="1300" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#75756f" font-style="italic" text-anchor="middle" dominant-baseline="central">Secondary services (dashed): Judge0, language-model service, email service</text>
+</svg>

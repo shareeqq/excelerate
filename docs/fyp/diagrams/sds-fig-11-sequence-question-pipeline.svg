@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1220" viewBox="0 0 2300 1220" role="img" aria-label="Figure 11 — Admin runs the question pipeline">
+<title>Figure 11 — Admin runs the question pipeline</title>
+<defs>
+<marker id="m-b9b6a9-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#b9b6a9"/></marker>
+<marker id="m-191918-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#191918"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="2300" height="1220" fill="#ffffff"/>
+<path d="M130,144 L130,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350,144 L350,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520,144 L520,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740,144 L740,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950,144 L950,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1170,144 L1170,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1380,144 L1380,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1590,144 L1590,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1810,144 L1810,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2100,144 L2100,1100" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="760" width="2220" height="220" rx="2" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M130,180 L350,180" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350,226 L520,226" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520,272 L740,272" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740,318 L2100,318" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740,364 L950,364" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740,410 L350,410" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950,456 L1170,456" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1170,502 L1380,502" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1170,548 L1590,548" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1590,594 L1170,594" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1170,640 L1810,640" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1810,686 L1170,686" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1170,732 L2100,732" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,778 L350,778" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350,824 L2100,824" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="214.58" y="163.11" width="50.85" height="13.78" fill="#ffffff"/>
+<text x="240" y="170" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">start run</text>
+<rect x="371.96" y="209.11" width="126.08" height="13.78" fill="#ffffff"/>
+<text x="435" y="216" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">POST /admin/pipeline-runs</text>
+<rect x="584.29" y="255.11" width="91.41" height="13.78" fill="#ffffff"/>
+<text x="630" y="262" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">authorise, forward</text>
+<rect x="1370.64" y="301.11" width="98.73" height="13.78" fill="#ffffff"/>
+<text x="1420" y="308" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">create run (queued)</text>
+<rect x="805.23" y="347.11" width="79.54" height="13.78" fill="#ffffff"/>
+<text x="845" y="354" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">enqueue(runId)</text>
+<rect x="523.04" y="393.11" width="43.91" height="13.78" fill="#ffffff"/>
+<text x="545" y="400" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">202 run</text>
+<rect x="1029.54" y="439.11" width="60.92" height="13.78" fill="#ffffff"/>
+<text x="1060" y="446" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">dequeue job</text>
+<rect x="1219.04" y="485.11" width="111.93" height="13.78" fill="#ffffff"/>
+<text x="1275" y="492" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">embed topic + difficulty</text>
+<rect x="1317.81" y="531.11" width="124.37" height="13.78" fill="#ffffff"/>
+<text x="1380" y="538" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">search similar past papers</text>
+<rect x="1331.83" y="577.11" width="96.35" height="13.78" fill="#ffffff"/>
+<text x="1380" y="584" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">sources with scores</text>
+<rect x="1411.57" y="623.11" width="156.86" height="13.78" fill="#ffffff"/>
+<text x="1490" y="630" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">produce questions + mark schemes</text>
+<rect x="1470.9" y="669.11" width="38.21" height="13.78" fill="#ffffff"/>
+<text x="1490" y="676" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">drafts</text>
+<rect x="1546.64" y="715.11" width="176.72" height="13.78" fill="#ffffff"/>
+<text x="1635" y="722" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">save drafts, auto-rejects, AI checks</text>
+<rect x="203.08" y="761.11" width="73.84" height="13.78" fill="#ffffff"/>
+<text x="240" y="768" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">poll run status</text>
+<rect x="1194.54" y="807.11" width="60.92" height="13.78" fill="#ffffff"/>
+<text x="1225" y="814" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">read counts</text>
+<rect x="25" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="130" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Admin</text>
+<rect x="245" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="350" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">WebApp</text>
+<rect x="415" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="520" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">APIGateway</text>
+<rect x="635" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="740" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">PipelineService</text>
+<rect x="845" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="950" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">RedisQueue</text>
+<rect x="1065" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1170" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">PipelineWorker</text>
+<rect x="1275" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1380" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">EmbeddingService</text>
+<rect x="1485" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1590" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">QdrantIndex</text>
+<rect x="1705" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1810" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Language-model service</text>
+<rect x="1995" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="2100" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">PostgreSQL</text>
+<rect x="54" y="767.11" width="289.2" height="13.78" fill="#ffffff"/>
+<text x="58" y="774" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">alt — job fails: retry up to three times, then mark the run failed</text>
+
+<text x="100" y="1080" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">The Admin request ends at the 202; content work happens asynchronously.</text>
+</svg>

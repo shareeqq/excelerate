@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1400" viewBox="0 0 2000 1400" role="img" aria-label="Figure 1 — System context">
+<title>Figure 1 — System context</title>
+<defs>
+<marker id="m-191918-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#191918"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="2000" height="1400" fill="#ffffff"/>
+<rect x="620" y="320" width="760" height="660" rx="4" fill="#ffffff" stroke="#191918" stroke-width="1.8"/>
+<path d="M322,520 L616,520" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M616,620 L322,620" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1678,410 L1384,410" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1384,510 L1678,510" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1530,172 L1530,316" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1450,316 L1450,172" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1100,982 L1100,1146" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200,1146 L1200,982" fill="none" stroke="#191918" stroke-width="1.2" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1382,700 L1550,700 L1550,792 L1698,792" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1382,820 L1580,820 L1580,892 L1698,892" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1382,940 L1600,940 L1600,992 L1698,992" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+
+<text x="1000" y="362" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#a71d31" font-weight="700" text-anchor="middle" dominant-baseline="central">Excelerate Platform</text>
+
+<text x="1000" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">mobile app · web app · API gateway · main and AI backends</text>
+
+<text x="1000" y="641.94" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#474744" text-anchor="middle" dominant-baseline="central">accounts · questions · marking · community</text>
+<text x="1000" y="658.06" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#474744" text-anchor="middle" dominant-baseline="central">progress · AI coach · administration</text>
+<rect x="100" y="420" width="220" height="280" rx="0" fill="#ecebe0" stroke="#191918" stroke-width="1.4"/>
+<text x="210" y="560" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Student</text>
+<rect x="1680" y="300" width="220" height="280" rx="0" fill="#ecebe0" stroke="#191918" stroke-width="1.4"/>
+<text x="1790" y="440" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Teacher</text>
+<rect x="1400" y="80" width="260" height="90" rx="0" fill="#ecebe0" stroke="#191918" stroke-width="1.4"/>
+<text x="1530" y="125" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Reviewer</text>
+<rect x="1040" y="1150" width="240" height="90" rx="0" fill="#ecebe0" stroke="#191918" stroke-width="1.4"/>
+<text x="1160" y="1195" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Admin</text>
+<rect x="1700" y="760" width="260" height="64" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.1" stroke-dasharray="6 4"/>
+<text x="1830" y="785.8" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Judge0</text>
+<text x="1830" y="799.44" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#75756f" text-anchor="middle" dominant-baseline="central">code execution</text>
+<rect x="1700" y="860" width="260" height="64" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.1" stroke-dasharray="6 4"/>
+<text x="1830" y="885.8" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Language-model service</text>
+<text x="1830" y="899.44" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#75756f" text-anchor="middle" dominant-baseline="central">marking, checks, coach</text>
+<rect x="1700" y="960" width="260" height="64" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1.1" stroke-dasharray="6 4"/>
+<text x="1830" y="985.8" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Email service</text>
+<text x="1830" y="999.44" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#75756f" text-anchor="middle" dominant-baseline="central">SMTP</text>
+
+<text x="334" y="506" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#474744" text-anchor="start" dominant-baseline="central">credentials, profile edits, attempts, posts</text>
+
+<text x="334" y="603.49" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" text-anchor="start" dominant-baseline="central">role home, questions, results,</text>
+<text x="334" y="616.51" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" text-anchor="start" dominant-baseline="central">progress, notes, notifications</text>
+
+<text x="1392" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#474744" text-anchor="start" dominant-baseline="central">notes, verified solutions, discussion posts, reports</text>
+
+<text x="1392" y="496" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#474744" text-anchor="start" dominant-baseline="central">notes list, verified labels, discussion updates</text>
+
+<text x="1542" y="238" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#474744" text-anchor="start" dominant-baseline="central">approve / edit / reject, comments</text>
+
+<text x="1438" y="238" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#474744" text-anchor="end" dominant-baseline="central">AI-checked queue, question, similar past paper</text>
+
+<text x="1000" y="1040" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" text-anchor="end" dominant-baseline="central">run requests, imports, user actions</text>
+
+<text x="1212" y="1100" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" text-anchor="start" dominant-baseline="central">run status, counts, audit, report queue</text>
+<rect x="1553" y="716.49" width="108.28" height="15.02" fill="#ffffff"/>
+<text x="1557" y="724" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#75756f" text-anchor="start" dominant-baseline="central">programs and output</text>
+<rect x="1583" y="836.49" width="173.16" height="15.02" fill="#ffffff"/>
+<text x="1587" y="844" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#75756f" text-anchor="start" dominant-baseline="central">prompts, passages / labelled reply</text>
+<rect x="1603" y="956.49" width="122.55" height="15.02" fill="#ffffff"/>
+<text x="1607" y="964" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#75756f" text-anchor="start" dominant-baseline="central">reset and account email</text>
+</svg>

@@ -208,6 +208,8 @@ This document designs the complete system to be built: two clients, an API gatew
 
 Excelerate is a set of containers behind one API gateway. The clients never reach a database, object store or model directly. The gateway authenticates the JWT, checks the role and forwards to the main backend or the AI backend. The main backend owns platform state; the AI backend owns model work and the pipeline.
 
+![Figure 1 — Component architecture](diagrams/sds-fig-01-component-architecture.png)
+
 **Figure 1 — System-level architecture.** The diagram shows the two clients, the gateway, the main and AI backends, the four data stores and the three external services, with the direction of each call.
 
 | Component | Responsibility | Interfaces |
@@ -262,6 +264,8 @@ The services follow a **layered request flow** with a strict dependency directio
 3. **Service layer** — Node.js domain services for accounts, content, attempts, community, progress, notes, notifications, review and administration; FastAPI services for marking, pipeline, embeddings and coach.
 4. **Data layer** — PostgreSQL repositories, Redis, Qdrant and MinIO.
 
+![Figure 2 — Layered architecture](diagrams/sds-fig-02-layered-architecture.png)
+
 **Figure 2 — Layered software architecture.** The diagram shows the client, edge, service and data layers, the synchronous call direction, the asynchronous Redis path to the pipeline worker, and the rule that a layer calls only the layer below it.
 
 | Layer | Contains | May call | Must not |
@@ -274,6 +278,8 @@ The services follow a **layered request flow** with a strict dependency directio
 **Communication rules.** Synchronous calls are HTTPS/JSON with a 15-second client timeout; internal service calls time out sooner and use a circuit breaker. Writes accept an idempotency key. The pipeline is the only asynchronous path: the main backend enqueues a run in Redis and returns immediately; the worker updates PostgreSQL and the run record. Notifications are created in the same transaction as the event that triggers them.
 
 ## 3.3 Deployment Architecture
+
+![Figure 3 — Deployment topology](diagrams/sds-fig-03-deployment-topology.png)
 
 **Figure 3 — Deployment architecture.** The diagram shows the Android and iOS devices and browsers, the reverse proxy and gateway, the Node.js and FastAPI containers, PostgreSQL, Redis, Qdrant, MinIO, Judge0 and the language-model and SMTP services, with TLS on every external link.
 
@@ -333,6 +339,8 @@ The complete stack runs on one Linux host through Docker Compose. Containers are
 ## 5.1 Database Design
 
 ### 5.1.1 ER Diagram
+
+![Figure 4 — Entity–relationship model](diagrams/sds-fig-04-entity-relationship-model.png)
 
 **Figure 4 — Entity–relationship diagram.** The diagram shows the users, content, pipeline and review, attempts, community, notes, reports and coach entities, with primary keys underlined, foreign keys marked `(FK)` and crow's-foot cardinalities.
 
@@ -507,6 +515,8 @@ Qdrant holds one collection, `questions`. Each point stores the question embeddi
 
 The system is a set of services, not one object model. Each component below has one responsibility and a published interface. The gateway and the Node.js services form the main backend; the FastAPI components form the AI backend; the clients hold presentation only.
 
+![Figure 5 — Component dependencies](diagrams/sds-fig-05-component-dependencies.png)
+
 **Figure 5 — Class and component diagram.** The diagram shows the client components, the gateway, the main-backend services, the AI-backend services and the data stores grouped by package, with dependency arrows for synchronous calls, a queue arrow to the pipeline worker, and composition marks where a service owns its repository client.
 
 | Component | Package | Responsibility | Key methods / events |
@@ -563,7 +573,11 @@ The system is a set of services, not one object model. Each component below has 
 
 ### 5.3.1 Data Flow Diagrams
 
+![Figure 6 — DFD level 0 (context)](diagrams/sds-fig-06-dfd-context.png)
+
 **Figure 6 — DFD Level 0 (context).** The diagram shows process 0, Excelerate, with the four human roles and the three external services that exchange data with it, and no database at this level.
+
+![Figure 7 — DFD level 1](diagrams/sds-fig-07-dfd-level-1.png)
 
 **Figure 7 — DFD Level 1.** The diagram decomposes process 0 into the ten processes and ten stores in the table below, with every data flow labelled.
 
@@ -584,17 +598,29 @@ The system is a set of services, not one object model. Each component below has 
 
 ### 5.3.2 Sequence Diagrams
 
+![Figure 8 — Submit an answer and receive a mark](diagrams/sds-fig-08-sequence-submit-and-mark.png)
+
 **Figure 8 — Submit an answer and receive a mark.** The diagram shows the student client calling the gateway, `AttemptService`, `MarkingClient`, the FastAPI `MarkingEngine`, PostgreSQL, and the result returned to the client, with an alternative for a marking timeout.
+
+![Figure 9 — Run pseudocode](diagrams/sds-fig-09-sequence-run-pseudocode.png)
 
 **Figure 9 — Run pseudocode.** The diagram shows `EditorPanel` calling `CompilerService`, the PEG.js translation step, `Judge0Client`, Judge0, and the normalised output or line-numbered error returned to the editor.
 
+![Figure 10 — Like and comment on a solution](diagrams/sds-fig-10-sequence-like-and-comment.png)
+
 **Figure 10 — Like and comment on a solution.** The diagram shows `SolutionService` and `CommentService` handling a like toggle and a comment with two alternatives, updating PostgreSQL counts and creating notifications.
 
+![Figure 11 — Admin runs the question pipeline](diagrams/sds-fig-11-sequence-question-pipeline.png)
+
 **Figure 11 — Admin runs the question pipeline.** The diagram shows `PipelineService` validating and enqueuing a run, `RedisQueue`, `PipelineWorker`, Qdrant retrieval, the language-model check, PostgreSQL status updates, and the Admin polling run status.
+
+![Figure 12 — Reviewer decides on a practice question](diagrams/sds-fig-12-sequence-review-decision.png)
 
 **Figure 12 — Reviewer decides on a practice question.** The diagram shows `ReviewerService` loading the queue and detail, the Approve, Edit or Reject decision, the status transition, `AuditService`, and publication visibility.
 
 ### 5.3.3 State Transition Diagrams
+
+![Figure 13 — Practice question lifecycle](diagrams/sds-fig-13-question-lifecycle.png)
 
 **Figure 13 — Practice question lifecycle.** The diagram shows Draft moving to Rejected on an automatic completeness failure, to AI-checked after a complete AI check, then to Published on approval or Rejected on rejection, with Edit returning AI-checked to itself.
 
@@ -607,13 +633,21 @@ The system is a set of services, not one object model. Each component below has 
 | AI-checked | Reviewer rejects | Comment present | Rejected | Audit record, hidden from students. |
 | Published | Admin corrects metadata | Total = marks | Published | Audit record, embedding refresh. |
 
+![Figure 14 — Attempt lifecycle](diagrams/sds-fig-14-attempt-lifecycle.png)
+
 **Figure 14 — Attempt lifecycle.** The diagram shows an attempt moving from created to marking to marked, with a failed marking branch that keeps the answer and allows one or more retries; each retry is a new attempt.
 
 ### 5.3.4 Activity Diagrams
 
+![Figure 15 — Activity: solve a question](diagrams/sds-fig-15-activity-solve-question.png)
+
 **Figure 15 — Solve a question.** The diagram shows opening a question, choosing an answer mode, writing the answer, optional pseudocode run, validation, submission, marking, the result, and the retry, next-question or share actions.
 
+![Figure 16 — Activity: run the pipeline](diagrams/sds-fig-16-activity-pipeline-run.png)
+
 **Figure 16 — Run the question pipeline.** The diagram shows an Admin starting a run, the queue and worker, retrieval, draft production, automatic rejection or AI check, and the hand-off to the review queue.
+
+![Figure 17 — Activity: review a practice question](diagrams/sds-fig-17-activity-review-question.png)
 
 **Figure 17 — Review a practice question.** The diagram shows the queue, the detail comparison, the decision branch for approve, edit and reject, the audit write, and the return to the queue.
 
@@ -692,7 +726,11 @@ The system is a set of services, not one object model. Each component below has 
 
 ### 5.5.1 User Interface Design
 
+![Figure 18 — Navigation flow](diagrams/sds-fig-18-navigation-flow.png)
+
 **Figure 18 — Navigation flow.** The diagram shows the four role lanes and the screen-to-screen routes, including the question hub fan-out and the Admin pipeline path.
+
+![Figure 19 — Screen wireframes](diagrams/sds-fig-19-screen-wireframes.png)
 
 **Figure 19 — Wireframes.** The diagram shows low-fidelity wireframes for the main screens with the 360 dp mobile frame and the desktop side rail.
 

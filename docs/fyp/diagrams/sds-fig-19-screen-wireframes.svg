@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="2290" viewBox="0 0 1480 2290" role="img" aria-label="Figure 19 — Screen wireframes">
+<title>Figure 19 — Screen wireframes</title>
+<defs>
+
+</defs>
+<rect width="1480" height="2290" fill="#ffffff"/>
+<rect x="50" y="80" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="400" y="80" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="750" y="80" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1100" y="80" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="50" y="620" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="400" y="620" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="750" y="620" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1100" y="620" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="50" y="1160" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="400" y="1160" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="750" y="1160" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1100" y="1160" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="50" y="1700" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="400" y="1700" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="750" y="1700" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1100" y="1700" width="320" height="500" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="50" y="80" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="66" y="162" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="224" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="308" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="398" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="50" y="532" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="400" y="80" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="416" y="162" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="224" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="308" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="398" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="400" y="532" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="750" y="80" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="766" y="162" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="224" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="308" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="398" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="750" y="532" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="1100" y="80" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="1116" y="162" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="224" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="308" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="398" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="1100" y="532" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="50" y="620" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="66" y="702" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="764" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="848" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="938" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="50" y="1072" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="400" y="620" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="416" y="702" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="764" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="848" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="938" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="400" y="1072" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="750" y="620" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="766" y="702" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="764" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="848" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="938" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="750" y="1072" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="1100" y="620" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="1116" y="702" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="764" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="848" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="938" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="1100" y="1072" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="50" y="1160" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="66" y="1242" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="1304" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="1388" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="1478" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="50" y="1612" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="400" y="1160" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="416" y="1242" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="1304" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="1388" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="1478" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="400" y="1612" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="750" y="1160" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="766" y="1242" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="1304" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="1388" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="1478" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="750" y="1612" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="1100" y="1160" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="1116" y="1242" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="1304" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="1388" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="1478" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="1100" y="1612" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="50" y="1700" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="66" y="1782" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="1844" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="1928" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="66" y="2018" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="50" y="2152" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="400" y="1700" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="416" y="1782" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="1844" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="1928" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="416" y="2018" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="400" y="2152" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="750" y="1700" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="766" y="1782" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="1844" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="1928" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="766" y="2018" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="750" y="2152" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="1100" y="1700" width="320" height="34" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="1116" y="1782" width="288" height="52" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="1844" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="1928" width="288" height="74" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="0.8"/>
+<rect x="1116" y="2018" width="288" height="36" rx="2" fill="#fbf3f4" stroke="#a71d31" stroke-width="1"/>
+<rect x="1100" y="2152" width="320" height="48" rx="0" fill="#ecebe0" stroke="#b9b6a9" stroke-width="1"/>
+
+<text x="210" y="66" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Sign in</text>
+
+<text x="60" y="97" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="66" y="138" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Sign in</text>
+
+<text x="210" y="416" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="210" y="556" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="560" y="66" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Home</text>
+
+<text x="410" y="97" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="416" y="138" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Home</text>
+
+<text x="560" y="416" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="560" y="556" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="910" y="66" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Topics</text>
+
+<text x="760" y="97" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="766" y="138" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Topics</text>
+
+<text x="910" y="416" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="910" y="556" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="1260" y="66" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Question hub — Solve</text>
+
+<text x="1110" y="97" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="1116" y="138" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Question hub — Solve</text>
+
+<text x="1260" y="416" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="1260" y="556" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="210" y="606" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Question hub — Solutions</text>
+
+<text x="60" y="637" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="66" y="678" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Question hub — Solutions</text>
+
+<text x="210" y="956" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="210" y="1096" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="560" y="606" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Result</text>
+
+<text x="410" y="637" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="416" y="678" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Result</text>
+
+<text x="560" y="956" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="560" y="1096" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="910" y="606" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Code workspace</text>
+
+<text x="760" y="637" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="766" y="678" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Code workspace</text>
+
+<text x="910" y="956" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="910" y="1096" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="1260" y="606" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Progress</text>
+
+<text x="1110" y="637" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="1116" y="678" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Progress</text>
+
+<text x="1260" y="956" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="1260" y="1096" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="210" y="1146" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Community</text>
+
+<text x="60" y="1177" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="66" y="1218" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Community</text>
+
+<text x="210" y="1496" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="210" y="1636" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="560" y="1146" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">My notes</text>
+
+<text x="410" y="1177" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="416" y="1218" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">My notes</text>
+
+<text x="560" y="1496" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="560" y="1636" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="910" y="1146" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Review queue</text>
+
+<text x="760" y="1177" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="766" y="1218" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Review queue</text>
+
+<text x="910" y="1496" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="910" y="1636" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="1260" y="1146" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Review detail</text>
+
+<text x="1110" y="1177" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="1116" y="1218" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Review detail</text>
+
+<text x="1260" y="1496" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="1260" y="1636" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="210" y="1686" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Admin runs</text>
+
+<text x="60" y="1717" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="66" y="1758" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Admin runs</text>
+
+<text x="210" y="2036" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="210" y="2176" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="560" y="1686" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Content</text>
+
+<text x="410" y="1717" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="416" y="1758" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Content</text>
+
+<text x="560" y="2036" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="560" y="2176" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="910" y="1686" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Users</text>
+
+<text x="760" y="1717" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="766" y="1758" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Users</text>
+
+<text x="910" y="2036" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="910" y="2176" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="1260" y="1686" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Reports</text>
+
+<text x="1110" y="1717" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Excelerate</text>
+
+<text x="1116" y="1758" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#191918" font-weight="700" text-anchor="start" dominant-baseline="central">Reports</text>
+
+<text x="1260" y="2036" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#a71d31" text-anchor="middle" dominant-baseline="central">Primary action</text>
+
+<text x="1260" y="2176" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#75756f" text-anchor="middle" dominant-baseline="central">Tab bar · 5 items</text>
+
+<text x="50" y="2240" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">Low-fidelity wireframes: 360 dp mobile frame; the desktop layout adds a side rail and keeps the same content blocks.</text>
+</svg>

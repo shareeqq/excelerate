@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="draw.io" type="device">
+  <diagram id="sds-fig-13-question-lifecycle" name="Figure 13 — Practice question lifecycle">
+    <mxGraphModel dx="1300" dy="560" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="e1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.2;dashed=0;" edge="1" parent="1" source="draft" exitX="0.5" exitY="1" target="ai" entryX="0.5" entryY="1">
+          <mxGeometry relative="1" as="geometry">
+          <Array as="points"><mxPoint x="285" y="430"/><mxPoint x="645" y="430"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1" source="draft" exitX="0.5" exitY="0" target="rej" entryX="0.5" entryY="1">
+          <mxGeometry relative="1" as="geometry">
+          <Array as="points"><mxPoint x="285" y="240"/><mxPoint x="865" y="240"/><mxPoint x="865" y="176"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1" source="ai" exitX="0.5" exitY="0" target="rej" entryX="0.2" entryY="1">
+          <mxGeometry relative="1" as="geometry">
+          <Array as="points"><mxPoint x="645" y="240"/><mxPoint x="802" y="240"/><mxPoint x="802" y="176"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.2;dashed=0;" edge="1" parent="1" source="ai" exitX="1" exitY="0.5" target="pub" entryX="0" entryY="0.5">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1" source="ai" exitX="0.5" exitY="1" target="rej" entryX="0.8" entryY="1">
+          <mxGeometry relative="1" as="geometry">
+          <Array as="points"><mxPoint x="645" y="470"/><mxPoint x="928" y="470"/><mxPoint x="928" y="176"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1" source="ai" exitX="0.3" exitY="0" target="ai" entryX="0.7" entryY="0">
+          <mxGeometry relative="1" as="geometry">
+          <Array as="points"><mxPoint x="603" y="240"/><mxPoint x="687" y="240"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="draft" value="&lt;div style=&quot;font-size:12px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;Draft&lt;/div&gt;" style="rounded=1;arcSize=23.68;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#191918;fontStyle=1;;" vertex="1" parent="1">
+          <mxGeometry x="180" y="300" width="210" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai" value="&lt;div style=&quot;font-size:12px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;AI-checked&lt;/div&gt;" style="rounded=1;arcSize=23.68;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#191918;fontStyle=1;;" vertex="1" parent="1">
+          <mxGeometry x="540" y="300" width="210" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="pub" value="&lt;div style=&quot;font-size:12px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;Published&lt;/div&gt;" style="rounded=1;arcSize=23.68;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#191918;fontStyle=1;;" vertex="1" parent="1">
+          <mxGeometry x="940" y="300" width="210" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="rej" value="&lt;div style=&quot;font-size:12px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;Rejected&lt;/div&gt;" style="rounded=1;arcSize=23.68;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#191918;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#191918;fontStyle=1;;" vertex="1" parent="1">
+          <mxGeometry x="760" y="100" width="210" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;edit&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="570" y="219" width="150" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1-l" value="&lt;div style=&quot;font-size:9.5px;color:#474744;line-height:1.24&quot;&gt;AI check on a complete draft&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#474744;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="365" y="439" width="200" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2-l" value="&lt;div style=&quot;font-size:9.5px;color:#474744;line-height:1.24&quot;&gt;auto-reject: no mark scheme or total mismatch&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#474744;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="345" y="247" width="250" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4-l" value="&lt;div style=&quot;font-size:9.5px;color:#474744;line-height:1.24&quot;&gt;approve&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#474744;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="790" y="315" width="110" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5-l" value="&lt;div style=&quot;font-size:9.5px;color:#474744;line-height:1.24&quot;&gt;reject + comment&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#474744;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="680" y="479" width="160" height="14" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

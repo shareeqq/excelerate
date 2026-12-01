@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="1320" viewBox="0 0 2480 1320" role="img" aria-label="Figure 18 — Navigation flow">
+<title>Figure 18 — Navigation flow</title>
+<defs>
+<marker id="m-191918-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#191918" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="2480" height="1320" fill="#ffffff"/>
+<rect x="80" y="60" width="640" height="1180" rx="3" fill="none" stroke="#b9b6a9" stroke-width="1.1"/>
+<rect x="760" y="60" width="480" height="1180" rx="3" fill="none" stroke="#b9b6a9" stroke-width="1.1"/>
+<rect x="1280" y="60" width="480" height="1180" rx="3" fill="none" stroke="#b9b6a9" stroke-width="1.1"/>
+<rect x="1800" y="60" width="640" height="1180" rx="3" fill="none" stroke="#b9b6a9" stroke-width="1.1"/>
+<path d="M210,184 L210,220" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210,264 L210,300" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210,344 L210,380" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210,424 L210,480" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210,524 L210,580" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,602 L340,602" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120,502 L90,502 L90,702 L120,702 L90,502" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,524 L230,660 L430,660 L430,680" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120,510 L80,510 L80,880 L120,880 L80,510" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,602 L320,602 L320,800 L340,800" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120,242 L60,242 L60,980 L120,1002 L60,242" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120,250 L50,250 L50,1080 L120,1102 L50,250" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120,258 L40,258 L40,1180 L120,1202 L40,258" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,242 L560,242 L560,980 L520,1002 L560,242" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,250 L580,250 L580,1080 L520,1102 L580,250" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430,980 L430,924" fill="none" stroke="#75756f" stroke-width="0.95" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M890,184 L890,230" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M980,162 L1020,162 L1020,342 L980,342 L1020,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M890,364 L890,410" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M980,162 L1040,162 L1040,522 L980,522 L1040,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1410,184 L1410,230" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1500,162 L1540,162 L1540,342 L1500,342 L1540,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1500,162 L1560,162 L1560,432 L1500,432 L1560,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1930,184 L1930,230" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2020,162 L2060,162 L2060,342 L2020,342 L2060,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1930,364 L1930,410" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2020,162 L2080,162 L2080,522 L2020,522 L2080,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2020,162 L2100,162 L2100,612 L2020,612 L2100,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2020,162 L2120,162 L2120,702 L2020,702 L2120,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2020,162 L2140,162 L2140,792 L2020,792 L2140,162" fill="none" stroke="#191918" stroke-width="0.95" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2020,702 L2020,680" fill="none" stroke="#75756f" stroke-width="0.95" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+
+<text x="96" y="84" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Student</text>
+
+<text x="776" y="84" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Teacher</text>
+
+<text x="1296" y="84" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Reviewer</text>
+
+<text x="1816" y="84" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#75756f" font-weight="700" text-anchor="start" dominant-baseline="central">Admin</text>
+<rect x="120" y="140" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Sign in</text>
+<rect x="120" y="220" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="242" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Home</text>
+<rect x="120" y="300" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="322" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Topics</text>
+<rect x="120" y="380" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="402" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Topic</text>
+<rect x="120" y="480" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="502" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Question hub</text>
+<rect x="120" y="580" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="602" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Solve</text>
+<rect x="340" y="580" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="430" y="602" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Solutions</text>
+<rect x="120" y="680" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="702" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Discussion</text>
+<rect x="340" y="680" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="430" y="702" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Stats</text>
+<rect x="340" y="780" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="430" y="802" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Result</text>
+<rect x="120" y="880" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="902" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Code workspace</text>
+<rect x="120" y="980" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="1002" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Community</text>
+<rect x="120" y="1080" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="1102" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Coach</text>
+<rect x="120" y="1180" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="210" y="1202" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Progress</text>
+<rect x="340" y="880" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="430" y="902" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Notes</text>
+<rect x="340" y="980" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="430" y="1002" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Notifications</text>
+<rect x="340" y="1080" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="430" y="1102" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Profile</text>
+<rect x="800" y="140" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="890" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Home</text>
+<rect x="800" y="230" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="890" y="252" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Community</text>
+<rect x="800" y="320" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="890" y="342" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">My notes</text>
+<rect x="800" y="410" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="890" y="432" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Note editor</text>
+<rect x="800" y="500" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="890" y="522" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Profile</text>
+<rect x="1320" y="140" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1410" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Queue</text>
+<rect x="1320" y="230" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1410" y="252" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Review detail</text>
+<rect x="1320" y="320" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1410" y="342" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Community</text>
+<rect x="1320" y="410" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1410" y="432" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Profile</text>
+<rect x="1840" y="140" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1930" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Runs</text>
+<rect x="1840" y="230" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1930" y="252" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Run detail</text>
+<rect x="1840" y="320" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1930" y="342" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Content</text>
+<rect x="1840" y="410" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1930" y="432" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Question editor</text>
+<rect x="1840" y="500" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1930" y="522" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Users</text>
+<rect x="1840" y="590" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1930" y="612" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Reports</text>
+<rect x="1840" y="680" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1930" y="702" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Notifications</text>
+<rect x="1840" y="770" width="180" height="44" rx="3" fill="#ffffff" stroke="#191918" stroke-width="1"/>
+<text x="1930" y="792" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#191918" text-anchor="middle" dominant-baseline="central">Profile</text>
+
+<text x="80" y="1270" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">Dashed edges mark notification deep links. Every route is listed in SDS §5.5.1.</text>
+</svg>

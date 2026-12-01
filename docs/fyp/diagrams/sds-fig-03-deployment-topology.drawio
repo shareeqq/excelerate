@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="draw.io" type="device">
+  <diagram id="sds-fig-03-deployment-topology" name="Figure 3 — Deployment topology">
+    <mxGraphModel dx="1900" dy="1060" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1060" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="host" value="" style="rounded=1;arcSize=0.53;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#191918;strokeWidth=1.4;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="120" y="260" width="1500" height="760" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.2;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="280" y="142" as="sourcePoint"/><mxPoint x="320" y="338" as="targetPoint"/>
+          <Array as="points"><mxPoint x="280" y="240"/><mxPoint x="320" y="240"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="d2" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.2;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="580" y="142" as="sourcePoint"/><mxPoint x="640" y="338" as="targetPoint"/>
+          <Array as="points"><mxPoint x="580" y="240"/><mxPoint x="640" y="240"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="d3" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.2;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="880" y="142" as="sourcePoint"/><mxPoint x="960" y="338" as="targetPoint"/>
+          <Array as="points"><mxPoint x="880" y="240"/><mxPoint x="960" y="240"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="p-api" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.2;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="450" y="378" as="sourcePoint"/><mxPoint x="518" y="378" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="p-ai" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="325" y="418" as="sourcePoint"/><mxPoint x="965" y="340" as="targetPoint"/>
+          <Array as="points"><mxPoint x="325" y="300"/><mxPoint x="965" y="300"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="a-d" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="640" y="418" as="sourcePoint"/><mxPoint x="640" y="538" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="ai-d" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="960" y="418" as="sourcePoint"/><mxPoint x="820" y="538" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="w-j" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1290" y="418" as="sourcePoint"/><mxPoint x="1340" y="538" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="ai-l" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;endSize=7;startArrow=none;startFill=0;strokeColor=#191918;strokeWidth=1.1;dashed=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1092" y="378" as="sourcePoint"/><mxPoint x="1658" y="390" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="host-t" value="&lt;div style=&quot;font-size:12px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;Linux host — Docker Compose&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#191918;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="272" width="400" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="android" value="&lt;div style=&quot;font-size:12px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;Android app&lt;/div&gt;" style="rounded=1;arcSize=3.75;whiteSpace=wrap;html=1;fillColor=#ecebe0;strokeColor=#191918;strokeWidth=1.3;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#191918;fontStyle=1;;" vertex="1" parent="1">
+          <mxGeometry x="150" y="60" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="ios" value="&lt;div style=&quot;font-size:12px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;iOS app&lt;/div&gt;" style="rounded=1;arcSize=3.75;whiteSpace=wrap;html=1;fillColor=#ecebe0;strokeColor=#191918;strokeWidth=1.3;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#191918;fontStyle=1;;" vertex="1" parent="1">
+          <mxGeometry x="450" y="60" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="browser" value="&lt;div style=&quot;font-size:12px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;Web browser&lt;/div&gt;" style="rounded=1;arcSize=3.75;whiteSpace=wrap;html=1;fillColor=#ecebe0;strokeColor=#191918;strokeWidth=1.3;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#191918;fontStyle=1;;" vertex="1" parent="1">
+          <mxGeometry x="750" y="60" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="proxy" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;Nginx proxy + gateway&lt;/div&gt;" style="rounded=1;arcSize=2.63;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="200" y="340" width="250" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="api" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;api (Node.js)&lt;/div&gt;" style="rounded=1;arcSize=2.63;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="520" y="340" width="250" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;ai (FastAPI)&lt;/div&gt;" style="rounded=1;arcSize=2.63;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="840" y="340" width="250" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="worker" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;worker (pipeline)&lt;/div&gt;" style="rounded=1;arcSize=2.63;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="340" width="250" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="pg" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;PostgreSQL&lt;/div&gt;" style="rounded=1;arcSize=2.86;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#b9b6a9;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="200" y="540" width="210" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="redis" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;Redis&lt;/div&gt;" style="rounded=1;arcSize=2.86;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#b9b6a9;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="460" y="540" width="210" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="qdrant" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;Qdrant&lt;/div&gt;" style="rounded=1;arcSize=2.86;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#b9b6a9;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="720" y="540" width="210" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="minio" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;MinIO&lt;/div&gt;" style="rounded=1;arcSize=2.86;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#b9b6a9;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="980" y="540" width="210" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="judge" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;Judge0&lt;/div&gt;" style="rounded=1;arcSize=2.86;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#b9b6a9;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="540" width="210" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="smtp" value="&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;SMTP&lt;/div&gt;" style="rounded=1;arcSize=2.86;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#b9b6a9;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#191918;;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="700" width="210" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="llm" value="&lt;div style=&quot;font-size:11.5px;color:#191918;line-height:1.24;font-weight:700&quot;&gt;Language-model&lt;/div&gt;&lt;div style=&quot;font-size:11px;color:#191918;line-height:1.24&quot;&gt;service&lt;/div&gt;" style="rounded=1;arcSize=3.33;whiteSpace=wrap;html=1;fillColor=#ecebe0;strokeColor=#191918;strokeWidth=1.3;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11.5;fontColor=#191918;fontStyle=1;;" vertex="1" parent="1">
+          <mxGeometry x="1660" y="340" width="200" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="vol" value="&lt;div style=&quot;font-size:10px;color:#75756f;line-height:1.24&quot;&gt;Named volumes: PostgreSQL data · MinIO objects · Redis and Qdrant storage&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontColor=#75756f;" vertex="1" parent="1">
+          <mxGeometry x="200" y="971" width="700" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="tls" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;TLS 1.2+ on every external link&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="210" y="217" width="260" height="14" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

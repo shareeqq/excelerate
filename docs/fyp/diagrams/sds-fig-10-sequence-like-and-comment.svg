@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1080" viewBox="0 0 2000 1080" role="img" aria-label="Figure 10 — Like and comment on a solution">
+<title>Figure 10 — Like and comment on a solution</title>
+<defs>
+<marker id="m-b9b6a9-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#b9b6a9"/></marker>
+<marker id="m-191918-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#191918"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="2000" height="1080" fill="#ffffff"/>
+<path d="M110,144 L110,960" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,144 L340,960" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M580,144 L580,960" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820,144 L820,960" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1060,144 L1060,960" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1300,144 L1300,960" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1540,144 L1540,960" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1780,144 L1780,960" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="160" width="1920" height="240" rx="2" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="40" y="420" width="1920" height="340" rx="2" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M110,180 L340,180" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,226 L580,226" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M580,272 L820,272" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820,318 L1540,318" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820,364 L340,364" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,410 L340,410" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,456 L580,456" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M580,502 L1060,502" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1060,548 L1540,548" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1060,594 L1300,594" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1300,640 L1780,640" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1060,686 L340,686" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="196.4" y="163.11" width="57.21" height="13.78" fill="#ffffff"/>
+<text x="225" y="170" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">select Like</text>
+<rect x="395.63" y="209.11" width="128.74" height="13.78" fill="#ffffff"/>
+<text x="460" y="216" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">POST /solutions/{id}/likes</text>
+<rect x="673.11" y="255.11" width="53.79" height="13.78" fill="#ffffff"/>
+<text x="700" y="262" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">toggle like</text>
+<rect x="1131.59" y="301.11" width="96.83" height="13.78" fill="#ffffff"/>
+<text x="1180" y="308" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">insert or delete like</text>
+<rect x="554.58" y="347.11" width="50.85" height="13.78" fill="#ffffff"/>
+<text x="580" y="354" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">new count</text>
+<rect x="190.7" y="393.11" width="68.61" height="13.78" fill="#ffffff"/>
+<text x="225" y="400" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">write comment</text>
+<rect x="385.7" y="439.11" width="148.6" height="13.78" fill="#ffffff"/>
+<text x="460" y="446" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">POST /solutions/{id}/comments</text>
+<rect x="781.99" y="485.11" width="76.02" height="13.78" fill="#ffffff"/>
+<text x="820" y="492" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">create comment</text>
+<rect x="1263.18" y="531.11" width="73.65" height="13.78" fill="#ffffff"/>
+<text x="1300" y="538" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">insert comment</text>
+<rect x="1145.7" y="577.11" width="68.61" height="13.78" fill="#ffffff"/>
+<text x="1180" y="584" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">notify author</text>
+<rect x="1509.35" y="623.11" width="61.3" height="13.78" fill="#ffffff"/>
+<text x="1540" y="630" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">notification</text>
+<rect x="680.9" y="669.11" width="38.21" height="13.78" fill="#ffffff"/>
+<text x="700" y="676" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#474744" text-anchor="middle" dominant-baseline="central">thread</text>
+<rect x="5" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="110" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Student</text>
+<rect x="235" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="340" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">CommunityFeed</text>
+<rect x="475" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="580" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">APIGateway</text>
+<rect x="715" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="820" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">SolutionService</text>
+<rect x="955" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1060" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">CommentService</text>
+<rect x="1195" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1300" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">NotificationService</text>
+<rect x="1435" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1540" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">PostgreSQL</text>
+<rect x="1675" y="90" width="210" height="54" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1780" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Solution author</text>
+<rect x="54" y="167.11" width="218.52" height="13.78" fill="#ffffff"/>
+<text x="58" y="174" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">alt — like toggle: a second like removes the first</text>
+<rect x="54" y="427.11" width="255.29" height="13.78" fill="#ffffff"/>
+<text x="58" y="434" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">alt — comment or reply: parentCommentId set for a reply</text>
+</svg>
