@@ -114,6 +114,92 @@
   state.walkthrough = null;
   var walkTimer = null;
 
+  /* ---------- Backend connection ---------- */
+
+  var api = window.ExcelerateAPI || null;
+  var authUser = null;
+  var apiReady = false;
+
+  var DEMO_ACCOUNTS = {
+    student: { email: "student@excelerate.app", password: "password123" },
+    teacher: { email: "teacher@excelerate.app", password: "password123" },
+    reviewer: { email: "reviewer@excelerate.app", password: "password123" }
+  };
+
+  function apiMessage(error) {
+    if (!error) return "Something went wrong.";
+    return error.message || String(error);
+  }
+
+  function backendAvailable() {
+    return Boolean(api && apiReady && api.token());
+  }
+
+  // Replace the bundled sample data with the payload the backend serves.
+  function applyBootstrap(data) {
+    if (!data) return;
+    if (data.SUBJECTS) SUBJECTS = data.SUBJECTS;
+    if (data.QUESTIONS) QUESTIONS = data.QUESTIONS;
+    if (data.FIGURES) FIGURES = data.FIGURES;
+    if (data.QUESTION_HISTORY) QUESTION_HISTORY = data.QUESTION_HISTORY;
+    if (data.QUESTION_DISCUSSION) QUESTION_DISCUSSION = data.QUESTION_DISCUSSION;
+    if (data.WALKTHROUGHS) WALKTHROUGHS = data.WALKTHROUGHS;
+    if (data.ATTEMPTS) ATTEMPTS = data.ATTEMPTS;
+    if (data.REVIEW_ITEMS) REVIEW_ITEMS = data.REVIEW_ITEMS;
+    if (data.ASSISTANT_PROMPTS) ASSISTANT_PROMPTS = data.ASSISTANT_PROMPTS;
+    if (data.ASSISTANT_MESSAGES) {
+      ASSISTANT_MESSAGES = data.ASSISTANT_MESSAGES;
+      assistantMessages = data.ASSISTANT_MESSAGES.slice();
+    }
+    if (data.CODE_WORKSPACES) CODE_WORKSPACES = data.CODE_WORKSPACES;
+    if (data.COMMUNITY_POSTS) COMMUNITY_POSTS = data.COMMUNITY_POSTS;
+    if (data.TEACHER_NOTES) TEACHER_NOTES = data.TEACHER_NOTES;
+    if (data.NOTIFICATIONS) NOTIFICATIONS = data.NOTIFICATIONS;
+    if (data.CLASSES) CLASSES = data.CLASSES;
+    if (data.PROFILES) PROFILES = data.PROFILES;
+    if (data.CLASS_STUDENTS) CLASS_STUDENTS = data.CLASS_STUDENTS;
+    if (data.CLASS_SHARED) CLASS_SHARED = data.CLASS_SHARED;
+    if (data.CLASS_ATTEMPTS) CLASS_ATTEMPTS = data.CLASS_ATTEMPTS;
+    if (data.STUDENT_DETAIL) STUDENT_DETAIL = data.STUDENT_DETAIL;
+    if (data.user) {
+      authUser = data.user;
+      if (ROLE_TABS[data.user.role]) state.role = data.user.role;
+    }
+  }
+
+  async function refreshBootstrap() {
+    if (!api) return false;
+    try {
+      var data = await api.bootstrap();
+      applyBootstrap(data);
+      apiReady = true;
+      return true;
+    } catch (error) {
+      apiReady = false;
+      return false;
+    }
+  }
+
+  async function signInAsDemo(role, options) {
+    options = options || {};
+    if (!api || !DEMO_ACCOUNTS[role]) return false;
+    try {
+      var result = await api.login(DEMO_ACCOUNTS[role].email, DEMO_ACCOUNTS[role].password);
+      authUser = result.user;
+      if (ROLE_TABS[result.user.role]) state.role = result.user.role;
+      persist();
+      await refreshBootstrap();
+      render();
+      resetScroll();
+      refreshInspect();
+      if (!options.silent) showToast("Signed in as " + result.user.name + " (demo " + role + ").");
+      return true;
+    } catch (error) {
+      if (!options.silent) showToast("Working offline — " + apiMessage(error));
+      return false;
+    }
+  }
+
   function stopWalkthrough() {
     if (walkTimer) {
       clearTimeout(walkTimer);
@@ -873,21 +959,81 @@
 
     var loginForm = screen.querySelector("[data-login-form]");
     if (loginForm) {
-      loginForm.addEventListener("submit", function (event) {
+      loginForm.addEventListener("submit", async function (event) {
         event.preventDefault();
-        navigate("/");
+        var emailInput = loginForm.querySelector('input[name="email"]');
+        var passwordInput = loginForm.querySelector('input[name="password"]');
+        var error = loginForm.querySelector("[data-auth-error]");
+        var email = emailInput ? emailInput.value.trim() : "";
+        var password = passwordInput ? passwordInput.value : "";
+        var showError = function (message) {
+          if (error) {
+            error.textContent = message;
+            error.hidden = false;
+          } else {
+            showToast(message);
+          }
+        };
+
+        if (!email || !password) return showError("Enter your email and password.");
+        if (!api) return showError("The API client did not load. Rebuild the app and try again.");
+
+        try {
+          var result = await api.login(email, password);
+          authUser = result.user;
+          if (ROLE_TABS[result.user.role]) state.role = result.user.role;
+          persist();
+          await refreshBootstrap();
+          if (error) error.hidden = true;
+          showToast("Welcome back, " + result.user.name + ".");
+          navigate(ROLE_HOME[state.role]);
+        } catch (failure) {
+          showError(apiMessage(failure));
+        }
       });
     }
 
     var signupForm = screen.querySelector("[data-signup-form]");
     if (signupForm) {
-      signupForm.addEventListener("submit", function (event) {
+      signupForm.addEventListener("submit", async function (event) {
         event.preventDefault();
+        var emailInput = signupForm.querySelector('input[name="email"]');
+        var passwordInput = signupForm.querySelector('input[name="password"]');
         var roleInput = signupForm.querySelector('input[name="signup-role"]:checked');
+        var error = signupForm.querySelector("[data-auth-error]");
+        var email = emailInput ? emailInput.value.trim() : "";
+        var password = passwordInput ? passwordInput.value : "";
         var role = roleInput ? roleInput.value : "student";
-        state.role = role;
-        persist();
-        navigate(ROLE_HOME[role]);
+        var showError = function (message) {
+          if (error) {
+            error.textContent = message;
+            error.hidden = false;
+          } else {
+            showToast(message);
+          }
+        };
+
+        if (!email || !password) return showError("Enter an email and a password.");
+        if (password.length < 8) return showError("Use at least 8 characters for the password.");
+        if (!api) return showError("The API client did not load. Rebuild the app and try again.");
+
+        try {
+          var result = await api.register({
+            email: email,
+            password: password,
+            role: role,
+            name: email.split("@")[0]
+          });
+          authUser = result.user;
+          state.role = result.user.role;
+          persist();
+          await refreshBootstrap();
+          if (error) error.hidden = true;
+          showToast("Account created. Welcome, " + result.user.name + ".");
+          navigate(ROLE_HOME[state.role]);
+        } catch (failure) {
+          showError(apiMessage(failure));
+        }
       });
     }
 
@@ -904,11 +1050,56 @@
     var activeQuestionId = answerForm ? answerForm.getAttribute("data-question-id") : null;
 
     if (answerForm) {
-      answerForm.addEventListener("submit", function (event) {
+      answerForm.addEventListener("submit", async function (event) {
         event.preventDefault();
         var input = answerForm.querySelector("[data-answer-input]");
         if (input && activeQuestionId) saveDraft(activeQuestionId, { answer: input.value });
-        navigate("/result/" + activeQuestionId);
+        var questionId = activeQuestionId;
+        if (!questionId) return;
+
+        var draft = draftFor(questionId);
+        var go = function () {
+          navigate("/result/" + questionId);
+        };
+
+        if (!backendAvailable()) {
+          go();
+          return;
+        }
+
+        try {
+          var attempt = await api.post("/api/attempts", {
+            questionId: questionId,
+            answerText: draft.answer || "",
+            fileName: draft.fileName || undefined
+          });
+          var record = {
+            id: attempt.id,
+            questionId: attempt.questionId,
+            date: attempt.date,
+            awarded: attempt.awarded,
+            total: attempt.total
+          };
+          var replaced = false;
+          for (var i = 0; i < ATTEMPTS.length; i += 1) {
+            if (ATTEMPTS[i].id === record.id) {
+              ATTEMPTS[i] = record;
+              replaced = true;
+              break;
+            }
+          }
+          if (!replaced) ATTEMPTS.unshift(record);
+          var question = questionById(questionId);
+          if (question) {
+            question.attempted = true;
+            question.awarded = attempt.awarded;
+            if (attempt.markScheme) question.markScheme = attempt.markScheme;
+          }
+          go();
+        } catch (failure) {
+          showToast("Result kept locally — " + apiMessage(failure));
+          go();
+        }
       });
     }
 
@@ -1126,6 +1317,14 @@
           item.status = "Approved";
           var comment = screen.querySelector("#review-comment");
           if (comment) item.comment = comment.value.trim();
+          if (backendAvailable()) {
+            api.patch("/api/reviews/" + encodeURIComponent(item.id), {
+              status: "Approved",
+              comment: item.comment || undefined
+            }).catch(function (failure) {
+              showToast("Decision kept locally — " + apiMessage(failure));
+            });
+          }
         }
         showToast("Question approved.");
         render();
@@ -1140,6 +1339,14 @@
           item.status = "Rejected";
           var comment = screen.querySelector("#review-comment");
           if (comment) item.comment = comment.value.trim();
+          if (backendAvailable()) {
+            api.patch("/api/reviews/" + encodeURIComponent(item.id), {
+              status: "Rejected",
+              comment: item.comment || undefined
+            }).catch(function (failure) {
+              showToast("Decision kept locally — " + apiMessage(failure));
+            });
+          }
         }
         showToast("Question rejected.");
         render();
@@ -1173,9 +1380,15 @@
       saveReview.addEventListener("click", function () {
         var item = reviewById(saveReview.getAttribute("data-save-review"));
         var textarea = screen.querySelector("[data-review-textarea]");
-        if (item && textarea) {
+        var stem = textarea ? textarea.value.trim() : "";
+        if (item && stem) {
           var question = questionForReview(item);
-          if (question && textarea.value.trim()) question.stem = textarea.value.trim();
+          if (question) question.stem = stem;
+          if (backendAvailable()) {
+            api.patch("/api/reviews/" + encodeURIComponent(item.id), { stem: stem }).catch(function (failure) {
+              showToast("Edit kept locally — " + apiMessage(failure));
+            });
+          }
         }
         showToast("Question updated.");
         render();
@@ -1194,23 +1407,58 @@
           return;
         }
         var contextQuestion = chatContext.value ? questionById(chatContext.value) : null;
+        var contextId = contextQuestion ? contextQuestion.id : undefined;
+        var contextLabel = contextQuestion ? contextQuestion.source : "";
+        var file = coachFile;
+
+        var finishRender = function () {
+          renderScreen();
+          wireScreen();
+          var log = screen.querySelector("[data-chat-log]");
+          if (log) log.scrollTop = log.scrollHeight;
+          refreshInspect();
+        };
+
+        coachFile = "";
+        chatInput.value = "";
+
         assistantMessages.push({
           from: "user",
           text: value,
-          context: contextQuestion ? contextQuestion.source : "",
-          file: coachFile
+          context: contextLabel,
+          file: file
         });
-        assistantMessages.push({
-          from: "assistant",
-          text: assistantReply(value, contextQuestion)
-        });
-        coachFile = "";
-        chatInput.value = "";
-        renderScreen();
-        wireScreen();
-        var log = screen.querySelector("[data-chat-log]");
-        if (log) log.scrollTop = log.scrollHeight;
-        refreshInspect();
+
+        if (!backendAvailable()) {
+          assistantMessages.push({
+            from: "assistant",
+            text: assistantReply(value, contextQuestion)
+          });
+          finishRender();
+          return;
+        }
+
+        finishRender();
+        api.post("/api/coach/messages", {
+          text: value,
+          questionId: contextId,
+          fileName: file || undefined
+        })
+          .then(function (result) {
+            assistantMessages.push({
+              from: "assistant",
+              text: result.assistantMessage.text
+            });
+            if (state.route === "/assistant") finishRender();
+          })
+          .catch(function (failure) {
+            assistantMessages.push({
+              from: "assistant",
+              text: assistantReply(value, contextQuestion)
+            });
+            if (state.route === "/assistant") finishRender();
+            showToast("Reply kept locally — " + apiMessage(failure));
+          });
       }
 
       var coachFileInput = screen.querySelector("[data-coach-file]");
@@ -1670,13 +1918,44 @@
         var index = Number(form.getAttribute("data-comment-index"));
         var thread = threadFor(parts[0], parts[1]);
         var parent = thread[index];
+        var parentId = parent && parent.id;
         if (parent) {
           if (!parent.replies) parent.replies = [];
-          parent.replies.push({ author: "You", text: text, time: "Just now" });
+          parent.replies.push({
+            author: (authUser && authUser.name) || "You",
+            text: text,
+            time: "Just now"
+          });
           if (parts[0] === "solution") {
             for (var i = 0; i < COMMUNITY_POSTS.length; i += 1) {
               if (COMMUNITY_POSTS[i].id === parts[1]) COMMUNITY_POSTS[i].comments += 1;
             }
+          }
+        }
+
+        if (backendAvailable()) {
+          if (parts[0] === "solution") {
+            api.post("/api/community/" + encodeURIComponent(parts[1]) + "/comments", {
+              text: text,
+              parentId: parentId
+            })
+              .then(function (updated) {
+                if (updated && typeof updated.comments === "number") {
+                  for (var i = 0; i < COMMUNITY_POSTS.length; i += 1) {
+                    if (COMMUNITY_POSTS[i].id === parts[1]) COMMUNITY_POSTS[i].comments = updated.comments;
+                  }
+                }
+              })
+              .catch(function (failure) {
+                showToast("Reply kept locally — " + apiMessage(failure));
+              });
+          } else if (parts[0] === "discussion") {
+            api.post("/api/questions/" + encodeURIComponent(parts[1]) + "/discussion", {
+              text: text,
+              parentId: parentId
+            }).catch(function (failure) {
+              showToast("Reply kept locally — " + apiMessage(failure));
+            });
           }
         }
         renderScreen();
@@ -1750,23 +2029,47 @@
         if (solutionError) solutionError.hidden = true;
         var question = questionById(solutionQuestion.value);
         if (!question) return;
-        COMMUNITY_POSTS.unshift({
-          id: "post-new-" + Date.now(),
-          author: "You",
-          subjectId: question.subjectId,
-          topicId: question.topicId,
+
+        var finish = function (post, toast) {
+          COMMUNITY_POSTS.unshift(post);
+          state.solutionQuestionId = null;
+          showToast(toast || "Your solution is now on the question.");
+          navigate("/question/" + question.id + "/solutions");
+        };
+
+        var localPost = function () {
+          return {
+            id: "post-new-" + Date.now(),
+            author: (authUser && authUser.name) || "You",
+            subjectId: question.subjectId,
+            topicId: question.topicId,
+            questionId: question.id,
+            snippet: truncate(text, 150),
+            solution: text,
+            likes: 0,
+            liked: false,
+            comments: 0,
+            commentList: [],
+            time: "Just now"
+          };
+        };
+
+        if (!backendAvailable()) {
+          finish(localPost());
+          return;
+        }
+
+        api.post("/api/community", {
           questionId: question.id,
-          snippet: truncate(text, 150),
           solution: text,
-          likes: 0,
-          liked: false,
-          comments: 0,
-          commentList: [],
-          time: "Just now"
-        });
-        state.solutionQuestionId = null;
-        showToast("Your solution is now on the question.");
-        navigate("/question/" + question.id + "/solutions");
+          snippet: truncate(text, 150)
+        })
+          .then(function (post) {
+            finish(post);
+          })
+          .catch(function (failure) {
+            finish(localPost(), "Solution kept locally — " + apiMessage(failure));
+          });
       });
     }
 
@@ -1784,6 +2087,11 @@
         NOTIFICATIONS.forEach(function (item) {
           if (item.audience === state.role) item.unread = false;
         });
+        if (backendAvailable()) {
+          api.post("/api/notifications/read-all").catch(function () {
+            /* the local state is already updated */
+          });
+        }
         render();
         showToast("All notifications marked as read.");
       });
@@ -1795,6 +2103,11 @@
           return notification.id === link.getAttribute("data-notification");
         });
         if (item) item.unread = false;
+        if (backendAvailable()) {
+          api.post("/api/notifications/" + encodeURIComponent(link.getAttribute("data-notification")) + "/read").catch(function () {
+            /* the local state is already updated */
+          });
+        }
         renderTopbar();
       });
     });
@@ -1896,6 +2209,23 @@
           var cls = classById(input.value);
           return cls ? cls.name : "";
         }).filter(Boolean);
+
+        if (backendAvailable()) {
+          var payload = {
+            type: isNote ? "note" : "questions",
+            title: title
+          };
+          if (isNote) payload.body = noteText;
+          else payload.questionIds = Array.prototype.slice.call(questions).map(function (input) {
+            return input.value;
+          });
+          Promise.all(classes.map(function (input) {
+            return api.post("/api/classes/" + encodeURIComponent(input.value) + "/share", payload);
+          })).catch(function (failure) {
+            showToast("Share kept locally — " + apiMessage(failure));
+          });
+        }
+
         showToast("Shared with " + names.join(", ") + ".");
         navigate("/dashboard");
       });
@@ -1903,18 +2233,45 @@
 
     var profileForm = screen.querySelector("[data-profile-form]");
     if (profileForm) {
-      profileForm.addEventListener("submit", function (event) {
+      profileForm.addEventListener("submit", async function (event) {
         event.preventDefault();
         var nameInput = document.getElementById("profile-name");
         var emailInput = document.getElementById("profile-email");
         var profile = PROFILES[state.role];
-        if (profile && nameInput && nameInput.value.trim()) profile.name = nameInput.value.trim();
-        if (profile && emailInput && emailInput.value.trim()) profile.email = emailInput.value.trim();
+        var name = nameInput ? nameInput.value.trim() : "";
+        var email = emailInput ? emailInput.value.trim() : "";
+
+        if (profile && name) profile.name = name;
+        if (profile && email) profile.email = email;
         if (profile) {
           profile.initials = profile.name.split(/\s+/).map(function (word) {
             return word.charAt(0);
           }).join("").slice(0, 2).toUpperCase();
         }
+
+        if (backendAvailable() && (name || email)) {
+          try {
+            var result = await api.patch("/api/auth/me", {
+              name: name || undefined,
+              email: email || undefined
+            });
+            if (result && result.user) {
+              authUser = result.user;
+              if (PROFILES[result.user.role]) {
+                PROFILES[result.user.role] = {
+                  name: result.user.name,
+                  email: result.user.email,
+                  initials: result.user.initials
+                };
+              }
+            }
+          } catch (failure) {
+            showToast("Saved locally only — " + apiMessage(failure));
+            render();
+            return;
+          }
+        }
+
         render();
         showToast("Profile saved.");
       });
@@ -1923,7 +2280,9 @@
     var signOut = screen.querySelector("[data-sign-out]");
     if (signOut) {
       signOut.addEventListener("click", function () {
-        showToast("Signed out. Use the prototype role switcher to come back.");
+        if (api) api.logout();
+        authUser = null;
+        showToast("Signed out. Log in here, or pick a role to preview again.");
         navigate("/login");
       });
     }
@@ -1938,7 +2297,10 @@
   /* ---------- Actions ---------- */
 
   function setRole(role) {
-    if (!ROLE_TABS[role] || state.role === role) return;
+    if (!ROLE_TABS[role]) return;
+    // Clicking the active role is a no-op only while that demo account is
+    // already signed in; after Sign out it signs the demo account back in.
+    if (state.role === role && authUser && authUser.role === role) return;
     state.role = role;
     persist();
 
@@ -1950,6 +2312,10 @@
     render();
     resetScroll();
     refreshInspect();
+
+    // The prototype role switcher signs in to the matching demo account so
+    // attempts, likes and comments persist against a real user.
+    if (api && (!authUser || authUser.role !== role)) signInAsDemo(role);
   }
 
   function setMobileView(on) {
@@ -2760,6 +3126,7 @@
           <p class="eyebrow">Student and teacher access</p>
           <h1 class="page-title">Welcome to Excelerate</h1>
           <p class="lede">Log in to keep your progress, or create an account to start practising. Reviewers are added by an admin.</p>
+          <p class="muted">Demo accounts: student@excelerate.app · teacher@excelerate.app · reviewer@excelerate.app — password <code>password123</code>.</p>
         </div>
 
         <div class="card card--plain auth-card" data-inspect="login.tabs">
@@ -2780,6 +3147,7 @@
                 <button type="button" class="link-btn" data-forgot aria-expanded="false" aria-controls="login-forgot-note">Forgot password?</button>
                 <p class="field__hint" id="login-forgot-note" data-forgot-note hidden>In the real app, a reset link would be sent to this email.</p>
               </div>
+              <p class="field__error" data-auth-error hidden></p>
               <button type="submit" class="btn btn--primary btn--block">Log in</button>
             </form>
           </div>
@@ -2804,6 +3172,7 @@
                 <input class="input" id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters">
                 <p class="field__hint">Use at least 8 characters.</p>
               </div>
+              <p class="field__error" data-auth-error hidden></p>
               <button type="submit" class="btn btn--primary btn--block">Create account</button>
             </form>
           </div>
@@ -3305,8 +3674,23 @@
 
   function addDiscussionComment(questionId, text) {
     if (!QUESTION_DISCUSSION[questionId]) QUESTION_DISCUSSION[questionId] = [];
-    var comment = { author: "You", text: text, time: "Just now" };
+    var comment = {
+      author: (authUser && authUser.name) || "You",
+      text: text,
+      time: "Just now"
+    };
     QUESTION_DISCUSSION[questionId].push(comment);
+    if (backendAvailable()) {
+      api.post("/api/questions/" + encodeURIComponent(questionId) + "/discussion", { text: text })
+        .then(function (thread) {
+          if (Array.isArray(thread) && state.route.indexOf("/question/" + questionId) === 0) {
+            QUESTION_DISCUSSION[questionId] = thread;
+          }
+        })
+        .catch(function (failure) {
+          showToast("Comment kept locally — " + apiMessage(failure));
+        });
+    }
     return comment;
   }
 
@@ -3572,15 +3956,45 @@
   }
 
   function toggleSolutionLike(post) {
+    var previous = { liked: post.liked, likes: post.likes };
     post.liked = !post.liked;
     post.likes = Math.max(0, post.likes + (post.liked ? 1 : -1));
+
+    if (!backendAvailable()) return;
+    api.post("/api/community/" + encodeURIComponent(post.id) + "/like")
+      .then(function (updated) {
+        if (!updated) return;
+        post.liked = Boolean(updated.liked);
+        post.likes = updated.likes;
+      })
+      .catch(function (failure) {
+        post.liked = previous.liked;
+        post.likes = previous.likes;
+        showToast("Could not save the like — " + apiMessage(failure));
+        renderScreen();
+        wireScreen();
+      });
   }
 
   function addSolutionComment(post, text) {
     if (!post.commentList) post.commentList = [];
-    var comment = { author: "You", text: text, time: "Just now" };
+    var comment = {
+      author: (authUser && authUser.name) || "You",
+      text: text,
+      time: "Just now"
+    };
     post.commentList.push(comment);
     post.comments += 1;
+
+    if (backendAvailable()) {
+      api.post("/api/community/" + encodeURIComponent(post.id) + "/comments", { text: text })
+        .then(function (updated) {
+          if (updated && typeof updated.comments === "number") post.comments = updated.comments;
+        })
+        .catch(function (failure) {
+          showToast("Comment kept locally — " + apiMessage(failure));
+        });
+    }
     return comment;
   }
 
@@ -5465,7 +5879,7 @@
 
   var createClassForm = document.getElementById("createClassForm");
   if (createClassForm) {
-    createClassForm.addEventListener("submit", function (event) {
+    createClassForm.addEventListener("submit", async function (event) {
       event.preventDefault();
       var nameInput = document.getElementById("new-class-name");
       var subjectInput = document.getElementById("new-class-subject");
@@ -5480,33 +5894,91 @@
 
       if (error) error.hidden = true;
       var subjectId = subjectInput ? subjectInput.value : "cs";
+
+      var finish = function (newClass) {
+        CLASSES.push(newClass);
+        if (!CLASS_STUDENTS[newClass.id]) CLASS_STUDENTS[newClass.id] = [];
+        if (!CLASS_SHARED[newClass.id]) CLASS_SHARED[newClass.id] = [];
+        if (!CLASS_ATTEMPTS[newClass.id]) CLASS_ATTEMPTS[newClass.id] = {};
+        createClassForm.reset();
+        closeModal(document.getElementById("createClassModal"));
+        showToast("Class created. Share code " + newClass.code + ".");
+        if (state.route === "/dashboard" || state.route === "/classes") render();
+      };
+
+      if (backendAvailable()) {
+        try {
+          finish(await api.post("/api/classes", { name: name, subjectId: subjectId }));
+          return;
+        } catch (failure) {
+          showToast("Class kept locally — " + apiMessage(failure));
+        }
+      }
+
       var subject = subjectById(subjectId);
       var nextNumber = CLASSES.length + 1;
-      var newClass = {
+      finish({
         id: "class-" + nextNumber,
         name: name,
         code: (subject ? subject.code : "CS") + "-NEW-" + nextNumber,
         students: 0,
         subjectId: subjectId
-      };
-
-      CLASSES.push(newClass);
-      CLASS_STUDENTS[newClass.id] = [];
-      CLASS_SHARED[newClass.id] = [];
-      createClassForm.reset();
-      closeModal(document.getElementById("createClassModal"));
-      showToast("Class created. Share code " + newClass.code + ".");
-      if (state.route === "/dashboard" || state.route === "/classes") render();
+      });
     });
   }
 
   /* ---------- Start ---------- */
 
-  var initialRoute = hashRoute();
-  if (!initialRoute) {
-    history.replaceState(null, "", "#" + ROLE_HOME[state.role]);
+  function finishStart() {
+    syncRoute();
+    updateProtoHeight();
+    updateDeviceScale();
+    // Signal for the browser audit and other tooling that the first paint is up.
+    window.EXCELERATE_READY = true;
   }
-  syncRoute();
-  updateProtoHeight();
-  updateDeviceScale();
+
+  async function start() {
+    var initialRoute = hashRoute();
+    if (!initialRoute) {
+      history.replaceState(null, "", "#" + ROLE_HOME[state.role]);
+    }
+
+    // Paint the bundled sample data straight away, then replace it with the
+    // backend payload when it arrives. The UI never waits on the network and
+    // still works if the API is offline.
+    finishStart();
+
+    if (!api) {
+      showToast("API client missing — showing bundled sample data.");
+      return;
+    }
+
+    try {
+      var data = await api.bootstrap();
+      applyBootstrap(data);
+      apiReady = true;
+      if (!data.user && api.token()) api.setToken("");
+      syncRoute();
+
+      if (authUser) {
+        if (ROLE_TABS[authUser.role]) {
+          state.role = authUser.role;
+          persist();
+        }
+        return;
+      }
+    } catch (error) {
+      apiReady = false;
+      showToast("Backend not reachable — showing bundled sample data.");
+      return;
+    }
+
+    // No valid session: sign the demo account for the preview role in so that
+    // attempts, likes, comments and coach messages persist on the server.
+    if (!api.signedOut() && ROLE_TABS[state.role] && DEMO_ACCOUNTS[state.role]) {
+      signInAsDemo(state.role, { silent: true });
+    }
+  }
+
+  start();
 })();

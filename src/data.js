@@ -3,7 +3,7 @@
    All content is invented placeholder data. No backend.
    ============================================================ */
 
-const SUBJECTS = [
+var SUBJECTS = [
   {
     id: "cs",
     code: "9618",
@@ -113,7 +113,7 @@ const SUBJECTS = [
 
 /* Questions are short invented examples in the style of CAIE papers.
    Real paper text is never copied. */
-const QUESTIONS = [
+var QUESTIONS = [
   {
     id: "phy-kin-1",
     subjectId: "physics",
@@ -737,7 +737,7 @@ const QUESTIONS = [
    external images, and everything scales with the text colour.
    ------------------------------------------------------------ */
 
-const FIGURES = {
+var FIGURES = {
   "phy-kin-1": {
     caption: "A ball falling freely from rest",
     width: 360,
@@ -1010,7 +1010,7 @@ const FIGURES = {
 
 /* Question history for the Stats tab. Mock data: practice questions
    have no past appearances and fall back to an empty list. */
-const QUESTION_HISTORY = {
+var QUESTION_HISTORY = {
   "phy-kin-1": { years: [2023, 2021, 2019, 2018], papers: [2, 2, 1, 2], frequency: 4 },
   "phy-dyn-1": { years: [2022, 2020, 2017], papers: [2, 3, 2], frequency: 3 },
   "phy-dyn-3": { years: [2024, 2022], papers: [2, 2], frequency: 2 },
@@ -1022,7 +1022,7 @@ const QUESTION_HISTORY = {
 
 /* One question-level discussion thread per question. Questions with no
    entry show the empty state. New comments are appended in memory. */
-const QUESTION_DISCUSSION = {
+var QUESTION_DISCUSSION = {
   "phy-kin-1": [
     {
       author: "Maya R.",
@@ -1042,7 +1042,7 @@ const QUESTION_DISCUSSION = {
 
 /* Guided walkthroughs: a short script of annotations drawn over the
    question figure, revealed step by step with play / pause / scrub. */
-const WALKTHROUGHS = {
+var WALKTHROUGHS = {
   "phy-kin-1": {
     title: "Falling freely: speed, then height",
     steps: [
@@ -1111,7 +1111,7 @@ const WALKTHROUGHS = {
 };
 
 
-const ATTEMPTS = [
+var ATTEMPTS = [
   { id: "a1", questionId: "phy-kin-1", date: "2026-11-10", awarded: 3, total: 4 },
   { id: "a2", questionId: "cs-prog-1", date: "2026-11-08", awarded: 4, total: 5 },
   { id: "a3", questionId: "phy-waves-1", date: "2026-11-05", awarded: 3, total: 4 },
@@ -1119,7 +1119,7 @@ const ATTEMPTS = [
   { id: "a5", questionId: "cs-arch-1", date: "2026-10-30", awarded: 2, total: 4 }
 ];
 
-const REVIEW_ITEMS = [
+var REVIEW_ITEMS = [
   {
     id: "rev-1",
     questionId: "phy-kin-2",
@@ -1194,11 +1194,11 @@ const REVIEW_ITEMS = [
   }
 ];
 
-const ASSISTANT_MESSAGES = [];
+var ASSISTANT_MESSAGES = [];
 /* The coach starts with an empty conversation: the seeded example
    replies now live in the question hub's Question help panel. */
 
-const ASSISTANT_PROMPTS = [
+var ASSISTANT_PROMPTS = [
   "Build me a revision roadmap",
   "How do I plan my week?",
   "Explain this mark scheme",
@@ -1206,7 +1206,7 @@ const ASSISTANT_PROMPTS = [
   "Why did I lose a mark?"
 ];
 
-const CODE_WORKSPACES = {
+var CODE_WORKSPACES = {
   "cs-prog-1": {
     starterCode: "PROCEDURE LargestAndSmallest\n    DECLARE values : ARRAY[1:10] OF INTEGER\n    DECLARE largest, smallest, i : INTEGER\n\n    FOR i <- 1 TO 10\n        INPUT values[i]\n    NEXT i\n\n    largest <- values[1]\n    smallest <- values[1]\n\n    FOR i <- 2 TO 10\n        IF values[i] > largest THEN\n            largest <- values[i]\n        ENDIF\n        IF values[i] < smallest THEN\n            smallest <- values[i]\n        ENDIF\n    NEXT i\n\n    OUTPUT \"Largest: \", largest\n    OUTPUT \"Smallest: \", smallest\nEND PROCEDURE\n\nCALL LargestAndSmallest",
     sampleInput: "42\n3\n18\n99\n-4\n7\n7\n12\n0\n31",
@@ -1245,7 +1245,7 @@ const CODE_WORKSPACES = {
   }
 };
 
-const COMMUNITY_POSTS = [
+var COMMUNITY_POSTS = [
   {
     id: "post-1",
     author: "Aisha K.",
@@ -1330,7 +1330,7 @@ const COMMUNITY_POSTS = [
   }
 ];
 
-const TEACHER_NOTES = [
+var TEACHER_NOTES = [
   {
     id: "note-1",
     title: "Kinematics — choosing the right equation",
@@ -1378,7 +1378,7 @@ const TEACHER_NOTES = [
   }
 ];
 
-const NOTIFICATIONS = [
+var NOTIFICATIONS = [
   {
     id: "n1",
     audience: "student",
@@ -1437,18 +1437,18 @@ const NOTIFICATIONS = [
   }
 ];
 
-const CLASSES = [
+var CLASSES = [
   { id: "class-1", name: "12B Computer Science", code: "CS-12B-4Q", students: 24, subjectId: "cs" },
   { id: "class-2", name: "13A Physics", code: "PH-13A-7K", students: 19, subjectId: "physics" }
 ];
 
-const PROFILES = {
+var PROFILES = {
   student: { name: "Aisha Khan", email: "aisha.khan@example.com", initials: "AK" },
   teacher: { name: "Mr Patel", email: "r.patel@example.com", initials: "MP" },
   reviewer: { name: "R. Chen", email: "review@example.com", initials: "RC" }
 };
 
-const CLASS_STUDENTS = {
+var CLASS_STUDENTS = {
   "class-1": [
     { name: "Aisha Khan", progress: 78, lastActive: "Today" },
     { name: "Daniel Okafor", progress: 64, lastActive: "Today" },
@@ -1469,7 +1469,7 @@ const CLASS_STUDENTS = {
   ]
 };
 
-const CLASS_SHARED = {
+var CLASS_SHARED = {
   "class-1": [
     {
       type: "note",
@@ -1502,7 +1502,7 @@ const CLASS_SHARED = {
 
 /* Per-question performance for each class. `missed` lists the mark-scheme
    points the class lost most often, with the percentage who missed them. */
-const CLASS_ATTEMPTS = {
+var CLASS_ATTEMPTS = {
   "class-1": {
     "cs-prog-1": {
       attempts: 22,
@@ -1541,7 +1541,7 @@ const CLASS_ATTEMPTS = {
 
 /* A few students have their own history and skill breakdown. Students
    without an entry show their progress and an empty state. */
-const STUDENT_DETAIL = {
+var STUDENT_DETAIL = {
   "class-1:0": {
     attempts: [
       { questionId: "cs-prog-1", awarded: 4, total: 5, date: "2026-11-08" },
@@ -1610,7 +1610,7 @@ const STUDENT_DETAIL = {
    Screen map — every screen, its phase and a plain-language note
    ------------------------------------------------------------ */
 
-const SCREENS = [
+var SCREENS = [
   {
     id: "foundations",
     code: "P0",
@@ -1994,7 +1994,7 @@ const SCREENS = [
    where does it lead. Two or three short lines, no technical detail.
    ------------------------------------------------------------ */
 
-const INSPECT_NOTES = {
+var INSPECT_NOTES = {
   "chrome.bar": {
     title: "Prototype controls",
     lines: [
