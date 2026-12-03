@@ -148,7 +148,16 @@ async function main() {
   await client.send("Log.enable");
 
   await client.send("Page.navigate", { url: pageUrl + "#/" });
-  await sleep(900);
+  // Wait for the app's first paint instead of guessing at a load time.
+  for (let attempt = 0; attempt < 80; attempt += 1) {
+    try {
+      if (await client.evaluate("Boolean(window.EXCELERATE_READY)")) break;
+    } catch (error) {
+      /* the document is still being parsed */
+    }
+    await sleep(100);
+  }
+  await sleep(150);
 
   const api = {
     client,

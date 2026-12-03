@@ -161,6 +161,12 @@
     <div class="inspect-card__body" id="inspectBody"></div>
   </aside>
 
+  <script>
+    // Point a deployment at its hosted API, e.g.:
+    // window.EXCELERATE_API_BASE = "https://excelerate-backend.vercel.app";
+    window.EXCELERATE_API_BASE = window.EXCELERATE_API_BASE || "";
+  </script>
+  <script src="src/api.js"></script>
   <script src="src/pseudo.js"></script>
   <script src="src/data.js"></script>
   <script src="src/figures.js"></script>

@@ -10,6 +10,7 @@ const root = dirname(fileURLToPath(import.meta.url));
 
 const html = readFileSync(resolve(root, "index.html"), "utf8");
 const css = readFileSync(resolve(root, "src/styles.css"), "utf8");
+const api = readFileSync(resolve(root, "src/api.js"), "utf8");
 const pseudo = readFileSync(resolve(root, "src/pseudo.js"), "utf8");
 const data = readFileSync(resolve(root, "src/data.js"), "utf8");
 const figures = readFileSync(resolve(root, "src/figures.js"), "utf8");
@@ -26,6 +27,10 @@ const out = html
   .replace(
     '<link rel="stylesheet" href="src/styles.css">',
     () => `<style>\n${css}\n</style>`
+  )
+  .replace(
+    '<script src="src/api.js"></script>',
+    () => `<script>\n${api}\n</script>`
   )
   .replace(
     '<script src="src/pseudo.js"></script>',
@@ -49,7 +54,7 @@ const out = html
   )
   .replace("<!doctype html>", () => `<!doctype html>\n${banner}`);
 
-const leftovers = ["src/styles.css", "src/pseudo.js", "src/data.js", "src/figures.js", "src/ink.js", "src/app.js"]
+const leftovers = ["src/styles.css", "src/api.js", "src/pseudo.js", "src/data.js", "src/figures.js", "src/ink.js", "src/app.js"]
   .filter((reference) => out.includes(reference));
 if (leftovers.length) {
   throw new Error("Build failed: source references left behind: " + leftovers.join(", "));
