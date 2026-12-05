@@ -341,11 +341,11 @@ const CHROME = [
   '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser',
 ];
 const findChrome = () => CHROME.find((p) => { try { return fs.existsSync(p); } catch { return false; } });
-function renderPng(svgPath, pngPath, width, height) {
+function renderPng(svgPath, pngPath, width, height, scale = 2) {
   const chrome = findChrome();
   if (!chrome) { console.log(`  no browser — skipped ${path.basename(pngPath)}`); return false; }
   execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
-    '--default-background-color=FFFFFFFF', '--force-device-scale-factor=2',
+    '--default-background-color=FFFFFFFF', `--force-device-scale-factor=${scale}`,
     `--window-size=${width},${height}`,
     `--user-data-dir=${path.join(os.tmpdir(), 'excelerate-diagram-render')}`,
     `--screenshot=${pngPath}`, 'file:///' + svgPath.replace(/\\/g, '/')], { stdio: 'ignore' });
@@ -373,7 +373,7 @@ function fig(def) { def.nodes = def.nodes || []; def.edges = def.edges || []; fi
   ];
   fig({
     doc: 'SRS', no: 1, section: '§2.3', slug: 'srs-fig-01-system-context',
-    title: 'Figure 1 — System context', width: 2000, height: 1400,
+    title: 'Figure 1 — System context (original)', current: false, note: 'Retained on request; superseded by the readable variant.', width: 2000, height: 1400,
     nodes: [
       rect('platform', 620, 320, 760, 660, { r: 4, fill: C.white, stroke: C.ink, sw: 1.8, z: 2 }),
       text('platform-title', 1000, 362, 620, 30, [line('Excelerate Platform', { size: 22, bold: true, color: C.brand })], { z: 3 }),
@@ -407,78 +407,146 @@ function fig(def) { def.nodes = def.nodes || []; def.edges = def.edges || []; fi
   });
 }
 
+/* ===================== SRS Figure 1 (readable variant) ===================== */
+{
+  const nodes = [], edges = [];
+  nodes.push(rect('platform', 470, 300, 580, 420, { r: 4, fill: C.white, stroke: C.ink, sw: 1.8, z: 2 }));
+  nodes.push(text('p-title', 760, 345, 520, 40, [line('Excelerate Platform', { size: 36, bold: true, color: C.brand })], { z: 3 }));
+  nodes.push(text('p-sub', 760, 390, 520, 28, [line('mobile app · web app · API gateway', { size: 22, color: C.muted })], { z: 3 }));
+  nodes.push(text('p-body', 760, 570, 500, 110, [
+    line('accounts · questions · marking', { size: 26, color: C.body }),
+    line('community · progress · AI coach', { size: 26, color: C.body }),
+    line('administration', { size: 26, color: C.body }),
+  ], { z: 3 }));
+
+  nodes.push(rect('student', 30, 420, 200, 280, { fill: C.panelStrong, stroke: C.ink, sw: 1.4, label: [line('Student', { size: 28, bold: true })], z: 4 }));
+  nodes.push(rect('teacher', 1280, 380, 200, 280, { fill: C.panelStrong, stroke: C.ink, sw: 1.4, label: [line('Teacher', { size: 28, bold: true })], z: 4 }));
+  nodes.push(rect('reviewer', 1050, 60, 300, 100, { fill: C.panelStrong, stroke: C.ink, sw: 1.4, label: [line('Reviewer', { size: 28, bold: true })], z: 4 }));
+  nodes.push(rect('admin', 580, 1000, 280, 100, { fill: C.panelStrong, stroke: C.ink, sw: 1.4, label: [line('Admin', { size: 28, bold: true })], z: 4 }));
+
+  nodes.push(rect('svc-judge', 1150, 760, 240, 60, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1.1, dash: true,
+    label: [line('Judge0', { size: 22, bold: true, color: C.body }), line('code execution', { size: 16, color: C.muted })], z: 4 }));
+  nodes.push(rect('svc-llm', 1150, 850, 240, 64, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1.1, dash: true,
+    label: [line('Language model', { size: 22, bold: true, color: C.body }), line('marking, checks, coach', { size: 16, color: C.muted })], z: 4 }));
+  nodes.push(rect('svc-mail', 1150, 944, 240, 60, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1.1, dash: true,
+    label: [line('Email service', { size: 22, bold: true, color: C.body }), line('SMTP', { size: 16, color: C.muted })], z: 4 }));
+
+  edges.push(edge('s-in', pt(232, 500), pt(466, 500), { width: 1.3, z: 2 }));
+  edges.push(edge('s-out', pt(466, 620), pt(232, 620), { width: 1.3, z: 2 }));
+  edges.push(edge('t-in', pt(1278, 460), pt(1054, 460), { width: 1.3, z: 2 }));
+  edges.push(edge('t-out', pt(1054, 580), pt(1278, 580), { width: 1.3, z: 2 }));
+  edges.push(edge('r-in', pt(1110, 162), pt(1110, 296), { width: 1.3, z: 2 }));
+  edges.push(edge('r-out', pt(1210, 296), pt(1210, 162), { width: 1.3, z: 2 }));
+  edges.push(edge('a-in', pt(680, 998), pt(680, 824), { width: 1.3, z: 2 }));
+  edges.push(edge('a-out', pt(790, 824), pt(790, 998), { width: 1.3, z: 2 }));
+  edges.push(edge('sv1', pt(1052, 640), pt(1148, 790), { dash: true, stroke: C.muted, width: 1.1, endArrow: 'open', z: 2, points: [pt(1100, 700), pt(1100, 790)] }));
+  edges.push(edge('sv2', pt(1052, 660), pt(1148, 882), { dash: true, stroke: C.muted, width: 1.1, endArrow: 'open', z: 2, points: [pt(1120, 720), pt(1120, 882)] }));
+  edges.push(edge('sv3', pt(1052, 680), pt(1148, 974), { dash: true, stroke: C.muted, width: 1.1, endArrow: 'open', z: 2, points: [pt(1140, 740), pt(1140, 974)] }));
+
+  const lab = (id, cx, cy, lines, align = 'left') => nodes.push(text(id, cx, cy, 230, lines.length * 30,
+    lines.map((t) => line(t, { size: 24, color: C.ink })), { align, bg: true, z: 6 }));
+  lab('s-in-l', 242, 465, ['sign-in, profile,', 'answers, posts']);
+  lab('s-out-l', 242, 585, ['questions, results,', 'progress, notes']);
+  lab('t-in-l', 1058, 425, ['notes, verified', 'solutions, posts']);
+  lab('t-out-l', 1058, 545, ['notes, labels,', 'discussion updates']);
+  lab('r-in-l', 1098, 220, ['decisions,', 'comments'], 'right');
+  lab('r-out-l', 1222, 220, ['queue, question,', 'similar paper']);
+  lab('a-in-l', 592, 860, ['runs, imports,', 'user actions']);
+  lab('a-out-l', 802, 860, ['run status,', 'audit, reports']);
+  nodes.push(text('sv1-l', 1110, 742, 200, 20, [line('programs / output', { size: 18, color: C.muted })], { align: 'left', bg: true, z: 6 }));
+  nodes.push(text('sv2-l', 1130, 832, 210, 20, [line('prompts / reply', { size: 18, color: C.muted })], { align: 'left', bg: true, z: 6 }));
+  nodes.push(text('sv3-l', 1150, 926, 210, 20, [line('reset email', { size: 18, color: C.muted })], { align: 'left', bg: true, z: 6 }));
+
+  fig({ doc: 'SRS', no: 1, section: '§2.3', slug: 'srs-fig-01-system-context-readable', scale: 3,
+    title: 'Figure 1 — System context (readable variant)', current: true,
+    note: 'Used in SRS §2.3.',
+    width: 1520, height: 1160, nodes, edges });
+}
+
 /* ===================== SRS Figure 2 — use case overview ===================== */
 {
   const nodes = [], edges = [];
-  nodes.push(rect('boundary', 340, 110, 1280, 1150, { r: 3, fill: C.white, stroke: C.ink, sw: 1.6, z: 1 }));
-  nodes.push(text('b-title', 980, 150, 500, 28, [line('Excelerate', { size: 20, bold: true, color: C.brand })], { z: 6 }));
-  const cases = [
-    ['01', 'Register account'], ['02', 'Log in and out'], ['03', 'Reset password'], ['04', 'Browse past paper questions'],
-    ['05', 'Browse practice questions'], ['06', 'Solve and submit a question'], ['07', 'View result and feedback'], ['08', 'Run pseudocode'],
-    ['09', 'Share a solution'], ['10', 'Like and comment'], ['11', 'Take part in discussion'], ['12', 'View progress and weak topics'],
-    ['13', 'Ask the study coach'], ['14', 'Manage profile'], ['15', 'View teacher notes'],
+  nodes.push(rect('boundary', 300, 120, 1040, 1380, { r: 3, fill: C.white, stroke: C.ink, sw: 1.6, z: 1 }));
+  nodes.push(text('b-title', 820, 160, 520, 34, [line('Excelerate', { size: 34, bold: true, color: C.brand })], { z: 6 }));
+
+  const studentCases = [
+    ['01', ['Register account']], ['02', ['Log in and out']], ['03', ['Reset password']],
+    ['04', ['Browse past paper', 'questions']], ['05', ['Browse practice', 'questions']],
+    ['06', ['Solve and submit', 'a question']], ['07', ['View result', 'and feedback']],
+    ['08', ['Run pseudocode']], ['09', ['Share a solution']],
+    ['10', ['Like and comment']], ['11', ['Take part in', 'discussion']],
+    ['12', ['View progress', 'and weak topics']], ['13', ['Ask the study coach']],
+    ['14', ['Manage profile']], ['15', ['View teacher notes']],
+    ['ALL-01', ['View notifications']], ['ALL-02', ['Report content']],
   ];
-  const colL = 680, colR = 1010, rx = 130, ry = 36;
-  cases.forEach(([n, name], i) => {
-    const left = i < 8;
-    const row = left ? i : i - 8;
-    const cx = left ? colL : colR;
-    const cy = 200 + row * 100;
-    nodes.push(ellipse(`uc${n}`, cx, cy, rx, ry, {
-      label: [line(`UC-STU-${n}`, { size: 9.5, color: C.muted }), line(name, { size: 11.5 })], z: 5,
+  const rx = 160, ry = 61, leftX = 480, rightX = 820;
+  studentCases.forEach(([no, names], i) => {
+    const left = i < 9;
+    const row = left ? i : i - 9;
+    nodes.push(ellipse(`uc-${no}`, left ? leftX : rightX, 240 + row * 148, rx, ry, {
+      label: [line(`UC-STU-${no}`.replace('UC-STU-ALL', 'UC-ALL'), { size: 16, color: C.muted }),
+        ...names.map((n) => line(n, { size: 28 }))], z: 5,
     }));
   });
-  const others = [
-    ['tea01', 'UC-TEA-01', 'Publish a teacher note', 260, 135, 36],
-    ['tea02', 'UC-TEA-02', 'Verify a solution', 370, 135, 36],
-    ['rev01', 'UC-REV-01', 'Review a practice question', 650, 135, 36],
-    ['adm01', 'UC-ADM-01', 'Import and tag content', 800, 135, 32],
-    ['adm02', 'UC-ADM-02', 'Run the question pipeline', 900, 135, 32],
-    ['adm03', 'UC-ADM-03', 'Manage users', 1000, 135, 32],
-    ['adm04', 'UC-ADM-04', 'Moderate reported content', 1100, 135, 32],
-    ['adm05', 'UC-ADM-05', 'Maintain topics and questions', 1200, 135, 32],
-    ['all01', 'UC-ALL-01', 'View notifications', 500, 135, 32],
-    ['all02', 'UC-ALL-02', 'Report content', 580, 135, 32],
+
+  const staff = [
+    ['TEA-01', ['Publish a', 'teacher note'], 250], ['TEA-02', ['Verify a solution'], 395],
+    ['REV-01', ['Review a practice', 'question'], 540],
+    ['ADM-01', ['Import and tag', 'content'], 685], ['ADM-02', ['Run the question', 'pipeline'], 830],
+    ['ADM-03', ['Manage users'], 975], ['ADM-04', ['Moderate reported', 'content'], 1120],
+    ['ADM-05', ['Maintain topics', 'and questions'], 1265],
   ];
-  others.forEach(([id, uc, name, cy, rxx, ryy]) => {
-    nodes.push(ellipse(id, 1440, cy, rxx, ryy, {
-      fill: id.startsWith('adm') ? C.panel : C.white,
-      stroke: id.startsWith('adm') ? C.hairStrong : C.ink,
-      label: [line(uc, { size: 9.5, color: C.muted }), line(name, { size: 11 })], z: 5,
+  staff.forEach(([id, names, cy]) => {
+    nodes.push(ellipse(id, 1150, cy, 160, 58, {
+      fill: id.startsWith('ADM') ? C.panel : C.white,
+      stroke: id.startsWith('ADM') ? C.hairStrong : C.ink,
+      label: [line(`UC-${id}`, { size: 16, color: C.muted }), ...names.map((n) => line(n, { size: 26 }))], z: 5,
     }));
   });
-  nodes.push(actor('student', 180, 560, 'Student', { z: 5 }));
-  nodes.push(actor('teacher', 1780, 310, 'Teacher', { z: 5 }));
-  nodes.push(actor('reviewer', 1980, 650, 'Reviewer', { z: 5 }));
-  nodes.push(actor('admin', 1780, 1000, 'Admin', { z: 5 }));
-  for (let i = 1; i <= 15; i++) {
-    const n = String(i).padStart(2, '0');
-    edges.push(edge(`a${n}`, nid('student', 1, 0.5), nid(`uc${n}`, 0, 0.5), { width: 0.9, opacity: 0.5, endArrow: null, z: 2 }));
-  }
-  ['all01', 'all02'].forEach((id) => edges.push(edge(`a-${id}`, nid('student', 1, 0.5), nid(id, 0, 0.5), { width: 0.9, opacity: 0.5, endArrow: null, z: 2 })));
-  ['tea01', 'tea02'].forEach((id) => edges.push(edge(`as-${id}`, nid('teacher', 0, 0.5), nid(id, 1, 0.5), { width: 1, endArrow: null, z: 2 })));
-  edges.push(edge('as-rev', nid('reviewer', 0, 0.5), nid('rev01', 1, 0.5), { width: 1, endArrow: null, z: 2 }));
-  ['adm01', 'adm02', 'adm03', 'adm04', 'adm05'].forEach((id) => edges.push(edge(`as-${id}`, nid('admin', 0, 0.5), nid(id, 1, 0.5), { width: 1, endArrow: null, z: 2 })));
-  ['teacher', 'reviewer', 'admin'].forEach((a) => ['all01', 'all02'].forEach((id) => edges.push(edge(`as-${a}-${id}`, nid(a, 0, 0.5), nid(id, 1, 0.5), { width: 0.9, opacity: 0.5, endArrow: null, z: 2 }))));
-  edges.push(edge('inc-06-07', nid('uc06', 0.5, 1), nid('uc07', 0.5, 0), { dash: true, endArrow: 'open', stroke: C.muted, width: 1, z: 3 }));
-  edges.push(edge('ext-03-02', nid('uc03', 0.5, 0), nid('uc02', 0.5, 1), { dash: true, endArrow: 'open', stroke: C.muted, width: 1, z: 3 }));
-  nodes.push(text('inc-l', 692, 750, 80, 14, [line('«include»', { size: 9, italic: true, color: C.muted })], { align: 'left', bg: true, z: 6 }));
-  nodes.push(text('ext-l', 692, 350, 80, 14, [line('«extend»', { size: 9, italic: true, color: C.muted })], { align: 'left', bg: true, z: 6 }));
-  const svc = [
-    ['svc-judge', 520, 1340, 200, 'Judge0', 'executes programs'],
-    ['svc-llm', 880, 1340, 300, 'Language-model service', 'marking, checks, coach'],
-    ['svc-mail', 1300, 1340, 220, 'Email service', 'reset links'],
-  ];
-  svc.forEach(([id, x, y, w, name, sub]) => {
-    nodes.push(rect(id, x, y, w, 62, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1, dash: true,
-      label: [line(name, { size: 11, bold: true, color: C.body }), line(sub, { size: 9.5, color: C.muted })], z: 5 }));
+
+  nodes.push(actor('student', 130, 820, 'Student', { z: 5 }));
+  nodes.push(actor('teacher', 1510, 340, 'Teacher', { z: 5 }));
+  nodes.push(actor('reviewer', 1510, 620, 'Reviewer', { z: 5 }));
+  nodes.push(actor('admin', 1510, 1050, 'Admin', { z: 5 }));
+
+  studentCases.forEach(([no]) => {
+    const i = studentCases.findIndex((x) => x[0] === no);
+    const cx = i < 9 ? leftX : rightX;
+    const cy = 240 + (i < 9 ? i : i - 9) * 148;
+    edges.push(edge(`a-${no}`, pt(160, 820), pt(cx - rx, cy), { width: 1.1, opacity: 0.5, endArrow: null, z: 2 }));
   });
-  edges.push(edge('sup-judge', pt(620, 1338), nid('uc08', 0, 0.85), { dash: true, endArrow: null, stroke: C.muted, width: 0.9, z: 2 }));
-  edges.push(edge('sup-llm', pt(1030, 1338), nid('uc13', 1, 0.5), { dash: true, endArrow: null, stroke: C.muted, width: 0.9, z: 2, points: [pt(1180, 1338), pt(1180, 600), pt(1140, 600)] }));
-  edges.push(edge('sup-mail', nid('uc03', 0, 0.5), pt(410, 1370), { dash: true, endArrow: null, stroke: C.muted, width: 0.9, z: 2, points: [pt(540, 400), pt(540, 1370), pt(410, 1370)] }));
-  nodes.push(text('sup-note', 980, 1300, 900, 16, [line('Secondary services (dashed): Judge0, language-model service, email service', { size: 10, italic: true, color: C.muted })], { z: 6 }));
-  fig({ doc: 'SRS', no: 2, section: '§4.2', slug: 'srs-fig-02-use-case-overview',
-    title: 'Figure 2 — Use case overview', width: 2150, height: 1460, nodes, edges });
+  edges.push(edge('a-tea1', pt(1485, 346), nid('TEA-01', 1, 0.5), { width: 1.1, endArrow: null, z: 2 }));
+  edges.push(edge('a-tea2', pt(1485, 352), nid('TEA-02', 1, 0.5), { width: 1.1, endArrow: null, z: 2 }));
+  edges.push(edge('a-rev', pt(1485, 626), nid('REV-01', 1, 0.5), { width: 1.1, endArrow: null, z: 2 }));
+  staff.filter(([id]) => id.startsWith('ADM')).forEach(([id]) => {
+    edges.push(edge(`a-${id}`, pt(1485, 1056), nid(id, 1, 0.5), { width: 1.1, endArrow: null, z: 2 }));
+  });
+
+  edges.push(edge('inc-06-07', nid('uc-06', 0.5, 1), nid('uc-07', 0.5, 0), {
+    dash: true, endArrow: 'open', stroke: C.muted, width: 1.1, z: 3,
+  }));
+  nodes.push(text('inc-l', 500, 1054, 100, 16, [line('«include»', { size: 16, italic: true, color: C.muted })], { align: 'left', bg: true, z: 6 }));
+  edges.push(edge('ext-03-02', nid('uc-03', 0.5, 0), nid('uc-02', 0.5, 1), {
+    dash: true, endArrow: 'open', stroke: C.muted, width: 1.1, z: 3,
+  }));
+  nodes.push(text('ext-l', 500, 455, 120, 18, [line('«extend»', { size: 18, italic: true, color: C.muted })], { align: 'left', bg: true, z: 6 }));
+
+  nodes.push(text('all-note', 660, 1532, 700, 16, [line('UC-ALL-01 and UC-ALL-02 are available to all signed-in roles.', { size: 14, italic: true, color: C.muted })], { bg: true, z: 6 }));
+
+  const services = [
+    ['svc-judge', 360, 'Judge0', 'runs programs (UC-STU-08)'],
+    ['svc-llm', 690, 'Language-model service', 'marking and coach'],
+    ['svc-mail', 1020, 'Email service', 'reset links (UC-STU-03)'],
+  ];
+  services.forEach(([id, x, name, sub]) => {
+    nodes.push(rect(id, x, 1560, 260, 70, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1, dash: true,
+      label: [line(name, { size: 20, bold: true, color: C.body }), line(sub, { size: 16, color: C.muted })], z: 5 }));
+    edges.push(edge(`${id}-link`, pt(x + 130, 1558), pt(x + 130, 1502), { dash: true, endArrow: 'none', stroke: C.muted, width: 1, z: 2 }));
+  });
+  nodes.push(text('svc-note', 360, 1668, 1000, 18, [line('Secondary services (dashed): Judge0, language-model service, email service.', { size: 16, italic: true, color: C.muted })], { align: 'left', z: 6 }));
+
+  fig({ doc: 'SRS', no: 2, section: '§4.2', slug: 'srs-fig-02-use-case-overview', scale: 3,
+    title: 'Figure 2 — Use case overview', width: 1620, height: 1740, nodes, edges });
 }
 
 /* ===================== SDS Figure 1 — component architecture ===================== */
@@ -1262,7 +1330,7 @@ for (const f of figures) {
   const pngPath = path.join(HERE, `${f.slug}.png`);
   fs.writeFileSync(svgPath, svg);
   fs.writeFileSync(drawioPath, xml);
-  const png = renderPng(svgPath, pngPath, f.width, f.height);
+  const png = renderPng(svgPath, pngPath, f.width, f.height, f.scale || 2);
   results.push({ ...f, drawn: fs.existsSync(pngPath) });
   console.log(`${f.slug}  ${png ? 'png' : 'svg only'}`);
 }
@@ -1270,10 +1338,10 @@ for (const f of figures) {
 const checklist = [
   '# Figure checklist', '',
   `Generated ${new Date().toISOString().slice(0, 10)}. Status comes from the files present in this folder.`, '',
-  '| Document | Figure | Meaningful name | File | Status |',
-  '| --- | --- | --- | --- | --- |',
-  ...results.map((r) => `| ${r.doc} | ${r.no} | ${r.title.replace(/^Figure \d+ — /, '')} | [\`${r.slug}\`](${r.slug}.svg) | ${r.drawn ? 'Drawn' : 'SVG only'} |`),
-  '', `**Drawn: ${results.filter((r) => r.drawn).length} of ${results.length}. Remaining: ${results.filter((r) => !r.drawn).length}.**`,
+  '| Document | Figure | Meaningful name | File | Status | Note |',
+  '| --- | --- | --- | --- | --- | --- |',
+  ...results.map((r) => `| ${r.doc} | ${r.no} | ${r.title.replace(/^Figure \d+ — /, '')} | [\`${r.slug}\`](${r.slug}.svg) | ${r.drawn ? 'Drawn' : 'SVG only'} | ${r.note || ''} |`),
+  '', `**Drawn: ${results.filter((r) => r.drawn).length} of ${results.length}. Current figures: ${results.filter((r) => r.current !== false).length}; retained variants: ${results.filter((r) => r.current === false).length}. Remaining: ${results.filter((r) => !r.drawn).length}.**`,
 ].join('\n');
 fs.writeFileSync(path.join(HERE, 'CHECKLIST.md'), checklist + '\n');
 console.log(`\n${results.length} figures; checklist written.`);

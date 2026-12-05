@@ -195,7 +195,7 @@ Excelerate is a **standalone, browser- and mobile-based, subject-centric examina
 
 The product has four human roles — **Student**, **Teacher**, **Reviewer** and **Admin** — and one system boundary. A React Native mobile app and a React web app call an API gateway. The gateway authenticates each request, checks the role, and forwards it to the Node.js main backend for accounts, questions, attempts, community, progress, notifications and administration, or to the FastAPI AI backend, which uses LangChain RAG over an open-source language model, grounded by retrieval, for marking, the question pipeline and the study coach. PostgreSQL is the source of truth; Redis carries background jobs; Qdrant holds question embeddings; MinIO stores images and files. Judge0 executes pseudocode, a language-model service supports marking, the AI check and the coach, and an SMTP server sends email.
 
-![Figure 1 — System context](diagrams/srs-fig-01-system-context.png)
+![Figure 1 — System context](diagrams/srs-fig-01-system-context-readable.png)
 
 **Figure 1 — Context diagram.** The diagram shows the four human roles around the Excelerate platform and the three external services it calls: Judge0 for code execution, the language-model service for marking and coaching, and the email service for password reset and notifications.
 
