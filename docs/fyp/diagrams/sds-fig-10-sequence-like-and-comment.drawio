@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="draw.io" type="device">
-  <diagram id="sds-fig-10-sequence-like-and-comment" name="Figure 10 — Like and comment on a solution">
+  <diagram id="sds-fig-10-sequence-like-and-comment" name="Figure 10 — Like and comment on a solution (original)">
     <mxGraphModel dx="2000" dy="1080" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1080" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -131,10 +131,10 @@
         <mxCell id="llm-box" value="&lt;div style=&quot;font-size:10.5px;color:#474744;line-height:1.24;font-weight:700&quot;&gt;Solution author&lt;/div&gt;" style="rounded=1;arcSize=3.70;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10.5;fontColor=#474744;fontStyle=1;;" vertex="1" parent="1">
           <mxGeometry x="1675" y="90" width="210" height="54" as="geometry"/>
         </mxCell>
-        <mxCell id="alt-0-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt — like toggle: a second like removes the first&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+        <mxCell id="alt-0-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt: like toggle: a second like removes the first&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
           <mxGeometry x="58" y="167" width="1880" height="14" as="geometry"/>
         </mxCell>
-        <mxCell id="alt-1-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt — comment or reply: parentCommentId set for a reply&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+        <mxCell id="alt-1-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt: comment or reply: parentCommentId set for a reply&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
           <mxGeometry x="58" y="427" width="1880" height="14" as="geometry"/>
         </mxCell>
       </root>

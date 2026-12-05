@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="880" viewBox="0 0 1520 880" role="img" aria-label="Figure 4 — Entity–relationship model (readable variant)">
+<title>Figure 4 — Entity–relationship model (readable variant)</title>
+<defs>
+<marker id="m-dedcd1-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#dedcd1"/></marker>
+<marker id="m-75756f-crowMany" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M10,6 L1,1 M10,6 L1,6 M10,6 L1,11" fill="none" stroke="#75756f" stroke-width="1.2" stroke-linecap="round"/></marker>
+<marker id="m-75756f-crowOne" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M9,1 L9,11" fill="none" stroke="#75756f" stroke-width="1.3" stroke-linecap="round"/></marker>
+<marker id="m-b9b6a9-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#b9b6a9"/></marker>
+</defs>
+<rect width="1520" height="880" fill="#ffffff"/>
+<path d="M780,40 L780,860" fill="none" stroke="#dedcd1" stroke-width="1" stroke-opacity="1" marker-end="url(#m-dedcd1-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,220 L150,240" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,340 L150,360" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260,290 L280,290" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260,170 L270,170 L270,290 L280,290" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390,220 L390,240" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390,340 L390,480" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,290 L510,290 L510,170 L520,170" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,290 L520,290" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,310 L510,310 L510,410 L520,410" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,325 L515,325 L515,530 L520,530" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M910,220 L910,300" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M910,400 L910,440" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,170 L790,170 L790,630 L798,630" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M910,680 L910,720" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1040,350 L1020,350" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1150,300 L1278,170" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1150,400 L1278,590" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1390,220 L1390,260" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1500,170 L1510,170 L1510,450 L1500,450" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1260,770 L1278,730" fill="none" stroke="#75756f" stroke-width="1.1" stroke-opacity="1" stroke-dasharray="6 4" marker-start="url(#m-75756f-crowOne)" marker-end="url(#m-75756f-crowMany)" stroke-linecap="round" stroke-linejoin="round"/>
+
+<text x="40" y="60" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#474744" font-weight="700" text-anchor="start" dominant-baseline="central">Content, pipeline and review</text>
+
+<text x="840" y="60" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#474744" font-weight="700" text-anchor="start" dominant-baseline="central">People, attempts, community and notes</text>
+<rect x="40" y="120" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="40" y="240" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="40" y="360" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="280" y="120" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="280" y="240" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="280" y="480" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="520" y="120" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="520" y="240" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="520" y="360" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="520" y="480" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="800" y="120" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="800" y="300" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="800" y="440" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="800" y="580" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="800" y="720" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1040" y="300" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1040" y="440" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1040" y="580" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1040" y="720" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1280" y="120" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1280" y="260" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1280" y="400" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1280" y="540" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+<rect x="1280" y="680" width="220" height="100" rx="0" fill="#ffffff" stroke="#191918" stroke-width="1.2"/>
+
+<text x="150" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">subject</text>
+
+<text x="48" y="168" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">subject_id PK</text>
+
+<text x="48" y="184" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">code, name</text>
+
+<text x="48" y="200" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">active</text>
+
+<text x="150" y="258" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">topic</text>
+
+<text x="48" y="288" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">topic_id PK</text>
+
+<text x="48" y="304" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">subject_id FK</text>
+
+<text x="48" y="320" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">name, order_index</text>
+
+<text x="150" y="378" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">source_document</text>
+
+<text x="48" y="408" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">source_id PK</text>
+
+<text x="48" y="424" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">subject_id, topic_id FK</text>
+
+<text x="48" y="440" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">year, paper, object_key</text>
+
+<text x="390" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">pipeline_run</text>
+
+<text x="288" y="168" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">run_id PK</text>
+
+<text x="288" y="184" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">admin_id FK</text>
+
+<text x="288" y="200" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">status, counts</text>
+
+<text x="390" y="258" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">question</text>
+
+<text x="288" y="288" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id PK</text>
+
+<text x="288" y="304" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">topic_id FK</text>
+
+<text x="288" y="320" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">kind, status, marks</text>
+
+<text x="390" y="498" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">pipeline_source</text>
+
+<text x="288" y="528" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id FK</text>
+
+<text x="288" y="544" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">source_question_id FK</text>
+
+<text x="288" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">similarity</text>
+
+<text x="630" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">mark_scheme_point</text>
+
+<text x="528" y="168" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">point_id PK</text>
+
+<text x="528" y="184" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id FK</text>
+
+<text x="528" y="200" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">position, marks</text>
+
+<text x="630" y="258" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">question_appearance</text>
+
+<text x="528" y="288" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">appearance_id PK</text>
+
+<text x="528" y="304" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id FK</text>
+
+<text x="528" y="320" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">year, paper, variant</text>
+
+<text x="630" y="378" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">ai_check_result</text>
+
+<text x="528" y="408" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">check_id PK</text>
+
+<text x="528" y="424" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id FK</text>
+
+<text x="528" y="440" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">result, reasons</text>
+
+<text x="630" y="498" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">review_record</text>
+
+<text x="528" y="528" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">record_id PK</text>
+
+<text x="528" y="544" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id FK</text>
+
+<text x="528" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">actor_id, decision</text>
+
+<text x="910" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">app_user</text>
+
+<text x="808" y="168" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">user_id PK</text>
+
+<text x="808" y="184" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">email, password_hash</text>
+
+<text x="808" y="200" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">display_name, role</text>
+
+<text x="910" y="318" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">attempt</text>
+
+<text x="808" y="348" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">attempt_id PK</text>
+
+<text x="808" y="364" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">user_id, question_id FK</text>
+
+<text x="808" y="380" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">awarded, status</text>
+
+<text x="910" y="458" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">attempt_point</text>
+
+<text x="808" y="488" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">attempt_id FK</text>
+
+<text x="808" y="504" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">point_id FK</text>
+
+<text x="808" y="520" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">awarded</text>
+
+<text x="910" y="598" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">coach_conversation</text>
+
+<text x="808" y="628" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">conversation_id PK</text>
+
+<text x="808" y="644" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">user_id FK</text>
+
+<text x="808" y="660" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">last_message_at</text>
+
+<text x="910" y="738" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">coach_message</text>
+
+<text x="808" y="768" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">message_id PK</text>
+
+<text x="808" y="784" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">conversation_id FK</text>
+
+<text x="808" y="800" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">role, body</text>
+
+<text x="1150" y="318" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">question (panel A)</text>
+
+<text x="1048" y="348" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id PK</text>
+
+<text x="1048" y="364" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">topic_id FK</text>
+
+<text x="1048" y="380" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">kind, status, marks</text>
+
+<text x="1150" y="458" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">notification</text>
+
+<text x="1048" y="488" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">notification_id PK</text>
+
+<text x="1048" y="504" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">user_id FK</text>
+
+<text x="1048" y="520" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">type, read_at</text>
+
+<text x="1150" y="598" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">report</text>
+
+<text x="1048" y="628" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">report_id PK</text>
+
+<text x="1048" y="644" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">reporter_id FK</text>
+
+<text x="1048" y="660" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">target_type, status</text>
+
+<text x="1150" y="738" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">attachment</text>
+
+<text x="1048" y="768" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">attachment_id PK</text>
+
+<text x="1048" y="784" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">owner_id FK</text>
+
+<text x="1048" y="800" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">target_type, object_key</text>
+
+<text x="1390" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">solution</text>
+
+<text x="1288" y="168" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">solution_id PK</text>
+
+<text x="1288" y="184" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id FK</text>
+
+<text x="1288" y="200" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">author_id FK</text>
+
+<text x="1390" y="278" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">solution_comment</text>
+
+<text x="1288" y="308" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">comment_id PK</text>
+
+<text x="1288" y="324" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">solution_id FK</text>
+
+<text x="1288" y="340" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">author_id FK</text>
+
+<text x="1390" y="418" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">solution_like</text>
+
+<text x="1288" y="448" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">solution_id FK</text>
+
+<text x="1288" y="464" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">user_id FK</text>
+
+<text x="1288" y="480" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">created_at</text>
+
+<text x="1390" y="558" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">question_discussion</text>
+
+<text x="1288" y="588" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">post_id PK</text>
+
+<text x="1288" y="604" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">question_id FK</text>
+
+<text x="1288" y="620" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">author_id FK</text>
+
+<text x="1390" y="698" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">teacher_note</text>
+
+<text x="1288" y="728" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">note_id PK</text>
+
+<text x="1288" y="744" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">author_id, topic_id FK</text>
+
+<text x="1288" y="760" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#474744" text-anchor="start" dominant-baseline="central">title, attachment_id</text>
+<path d="M40,152 L260,152" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,272 L260,272" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,392 L260,392" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280,152 L500,152" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280,272 L500,272" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280,512 L500,512" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520,152 L740,152" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520,272 L740,272" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520,392 L740,392" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520,512 L740,512" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,152 L1020,152" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,332 L1020,332" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,472 L1020,472" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,612 L1020,612" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,752 L1020,752" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1040,332 L1260,332" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1040,472 L1260,472" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1040,612 L1260,612" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1040,752 L1260,752" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1280,152 L1500,152" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1280,292 L1500,292" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1280,432 L1500,432" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1280,572 L1500,572" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1280,712 L1500,712" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="draw.io" type="device">
-  <diagram id="sds-fig-09-sequence-run-pseudocode" name="Figure 9 — Run pseudocode">
+  <diagram id="sds-fig-09-sequence-run-pseudocode" name="Figure 9 — Run pseudocode (original)">
     <mxGraphModel dx="1900" dy="1050" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1050" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -125,10 +125,10 @@
         <mxCell id="pg-box" value="&lt;div style=&quot;font-size:10.5px;color:#474744;line-height:1.24;font-weight:700&quot;&gt;PostgreSQL&lt;/div&gt;" style="rounded=1;arcSize=3.70;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#191918;strokeWidth=1.1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10.5;fontColor=#474744;fontStyle=1;;" vertex="1" parent="1">
           <mxGeometry x="1615" y="90" width="210" height="54" as="geometry"/>
         </mxCell>
-        <mxCell id="alt-0-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt — syntax error: return line and column; Judge0 is not called&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+        <mxCell id="alt-0-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt: syntax error: return line and column; Judge0 is not called&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
           <mxGeometry x="58" y="307" width="1780" height="14" as="geometry"/>
         </mxCell>
-        <mxCell id="alt-1-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt — time, memory or output limit: stop and report the limit&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+        <mxCell id="alt-1-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt: time, memory or output limit: stop and report the limit&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
           <mxGeometry x="58" y="567" width="1780" height="14" as="geometry"/>
         </mxCell>
       </root>

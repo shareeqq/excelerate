@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="draw.io" type="device">
-  <diagram id="sds-fig-08-sequence-submit-and-mark" name="Figure 8 — Submit an answer and receive a mark">
+  <diagram id="sds-fig-08-sequence-submit-and-mark" name="Figure 8 — Submit an answer and receive a mark (original)">
     <mxGraphModel dx="2100" dy="1120" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2100" pageHeight="1120" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -140,7 +140,7 @@
         <mxCell id="llm-box" value="&lt;div style=&quot;font-size:10.5px;color:#474744;line-height:1.24;font-weight:700&quot;&gt;Language-model service&lt;/div&gt;" style="rounded=1;arcSize=3.70;whiteSpace=wrap;html=1;fillColor=#f6f5ee;strokeColor=#191918;strokeWidth=1.1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10.5;fontColor=#474744;fontStyle=1;;" vertex="1" parent="1">
           <mxGeometry x="1855" y="90" width="210" height="54" as="geometry"/>
         </mxCell>
-        <mxCell id="alt-0-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt — model timeout or unavailable: save attempt with status failed; show retry&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+        <mxCell id="alt-0-l" value="&lt;div style=&quot;font-size:9.5px;color:#75756f;line-height:1.24;font-style:italic&quot;&gt;alt: model unavailable&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=9.5;fontColor=#75756f;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
           <mxGeometry x="58" y="447" width="1980" height="14" as="geometry"/>
         </mxCell>
       </root>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="950" viewBox="0 0 1600 950" role="img" aria-label="Figure 2 — Layered architecture (readable variant)">
+<title>Figure 2 — Layered architecture (readable variant)</title>
+<defs>
+<marker id="m-191918-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#191918" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="950" fill="#ffffff"/>
+<rect x="100" y="80" width="1300" height="130" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="100" y="250" width="1300" height="130" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="100" y="420" width="1300" height="230" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1"/>
+<rect x="100" y="690" width="1300" height="130" rx="2" fill="#f6f5ee" stroke="#b9b6a9" stroke-width="1"/>
+<path d="M300,210 L300,308" fill="none" stroke="#191918" stroke-width="1.4" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,376 L300,468" fill="none" stroke="#191918" stroke-width="1.4" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,602 L300,728" fill="none" stroke="#191918" stroke-width="1.4" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M945,728 L945,602" fill="none" stroke="#75756f" stroke-width="1.4" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1132,535 L1158,535" fill="none" stroke="#191918" stroke-width="1.4" stroke-opacity="1" marker-end="url(#m-191918-open)" stroke-linecap="round" stroke-linejoin="round"/>
+
+<text x="122" y="104" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#474744" font-weight="700" text-anchor="start" dominant-baseline="central">Client layer</text>
+
+<text x="122" y="274" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#474744" font-weight="700" text-anchor="start" dominant-baseline="central">Edge layer</text>
+
+<text x="122" y="444" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#474744" font-weight="700" text-anchor="start" dominant-baseline="central">Service layer</text>
+
+<text x="122" y="714" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#474744" font-weight="700" text-anchor="start" dominant-baseline="central">Data layer</text>
+<rect x="150" y="140" width="220" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="260" y="172" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">WebApp</text>
+<rect x="400" y="140" width="220" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="510" y="172" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">MobileApp</text>
+<rect x="650" y="140" width="280" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="790" y="172" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">Local unsent answers</text>
+<rect x="150" y="310" width="220" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="260" y="342" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">API gateway</text>
+<rect x="400" y="310" width="220" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="510" y="342" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">JWT + roles</text>
+<rect x="650" y="310" width="220" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="760" y="342" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">Rate limits</text>
+<rect x="150" y="470" width="570" height="130" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="435" y="523.84" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">Main backend (Node.js)</text>
+<text x="435" y="549.88" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#75756f" text-anchor="middle" dominant-baseline="central">accounts · questions · attempts · community · admin</text>
+<rect x="760" y="470" width="370" height="130" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="945" y="523.84" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">AI backend (FastAPI)</text>
+<text x="945" y="549.88" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#75756f" text-anchor="middle" dominant-baseline="central">LangChain RAG over an open-source model</text>
+<rect x="1160" y="470" width="220" height="130" rx="2" fill="#ffffff" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="1270" y="525.08" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#191918" font-weight="700" text-anchor="middle" dominant-baseline="central">External services</text>
+<text x="1270" y="547.4" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#75756f" text-anchor="middle" dominant-baseline="central">Judge0 · LLM · SMTP</text>
+<rect x="150" y="730" width="210" height="60" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="255" y="760" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">PostgreSQL</text>
+<rect x="390" y="730" width="210" height="60" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="495" y="760" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">Qdrant</text>
+<rect x="630" y="730" width="210" height="60" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="735" y="760" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">MinIO</text>
+<rect x="870" y="730" width="210" height="60" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="975" y="760" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#191918" text-anchor="middle" dominant-baseline="central">Redis</text>
+
+<text x="100" y="870" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">Rule: a layer calls only the layer below it.</text>
+<rect x="308" y="245.84" width="65.6" height="24.32" fill="#ffffff"/>
+<text x="312" y="258" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="start" dominant-baseline="central">HTTPS</text>
+<rect x="308" y="411.84" width="113.84" height="24.32" fill="#ffffff"/>
+<text x="312" y="424" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="start" dominant-baseline="central">service calls</text>
+<rect x="308" y="647.84" width="146.78" height="24.32" fill="#ffffff"/>
+<text x="312" y="660" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="start" dominant-baseline="central">reads and writes</text>
+<rect x="856" y="647.84" width="132.38" height="24.32" fill="#ffffff"/>
+<text x="860" y="660" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="start" dominant-baseline="central">domain objects</text>
+<rect x="-4" y="-12.16" width="8" height="24.32" fill="#ffffff"/>
+<text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="start" dominant-baseline="central"></text>
+</svg>

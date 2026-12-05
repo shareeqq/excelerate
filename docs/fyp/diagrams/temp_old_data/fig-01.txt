@@ -1,0 +1,41 @@
+COMPONENT	RESPONSIBILITY	INTERFACES
+WebApp	React and TypeScript web client for all four roles.	HTTPS/JSON to APIGateway.
+MobileApp	React Native client for Android and iOS.	HTTPS/JSON to APIGateway.
+APIGateway	Terminate TLS, verify JWT, check role, rate-limit and route.	JWTGuard, forwards to main or AI backend.
+JWTGuard	Validate access tokens, attach user and role, reject expired or forbidden calls.	Gateway middleware.
+AuthService	Registration, sign-in, sign-out, refresh, password reset.	/auth/*, EmailService, app_user.
+ProfileService	Profile read and update, export and deletion requests.	/me, app_user.
+UserAdminService	Staff account creation, user listing, deactivation.	/admin/users, app_user, AuditService.
+CatalogueService	Subjects, topics, topic progress.	/subjects, /topics, PostgreSQL.
+QuestionService	Question list, detail, mark scheme reveal, stats, save for later, publication guard.	/questions/*, PostgreSQL, QdrantIndex on publish.
+SearchService	Text and similarity search over questions.	/questions?q=, /admin/similarity, QdrantIndex.
+AttemptService	Validate, create and store attempts, call marking, retry.	/attempts, MarkingClient, attempt.
+MarkingClient	Call the AI marking endpoint with a timeout, circuit breaker and fallback state.	HTTPS to MarkingEngine.
+MarkingEngine	Hybrid point-by-point marking: rules, keywords and model judgment.	FastAPI /mark, NumericChecker, language-model service.
+NumericChecker	Value tolerance, unit and significant-figure checks.	Called by MarkingEngine.
+CompilerService	Translate CAIE pseudocode with a PEG.js grammar.	/compiler/translate, /compiler/run.
+Judge0Client	Submit a program to Judge0 and normalise output, errors and limits.	HTTPS to Judge0.
+SolutionService	List, create and verify solutions, likes.	/solutions/*, PostgreSQL.
+CommentService	Comments and replies on solutions.	/solutions/{id}/comments.
+DiscussionService	Question-level discussion posts.	/questions/{id}/discussion.
+ProgressService	Topic marks, attempt history, weak topics and suggestions.	/me/progress.
+CoachClient	Call the AI coach with context and enforce the UI contract.	HTTPS to CoachEngine.
+CoachEngine	RAG coach: retrieve question, mark-scheme and note passages, apply guardrails, store history.	FastAPI /coach, RetrievalService, coach_*.
+RetrievalService	Embed the query and retrieve passages from Qdrant.	QdrantIndex, EmbeddingService.
+EmbeddingService	Compute and update question embeddings.	Qdrant, language-model service.
+NotificationService	Create, list and mark read, deep links.	/notifications, notification.
+TeacherNoteService	Publish, edit, delete, list and download notes.	/notes, FileService.
+FileService	Store and serve private attachments through signed URLs.	MinIO, attachment.
+ReportService	Accept and list content reports.	/reports.
+ModerationService	Apply hide, remove, warn and suspend decisions.	/admin/reports/*, AuditService.
+ContentAdminService	Import sources, tag content, maintain topics and question metadata.	/admin/sources, /admin/questions, /admin/topics.
+PipelineService	Validate and enqueue runs, expose run status and counts.	/admin/pipeline-runs, RedisQueue.
+PipelineWorker	Consume a run, retrieve sources, produce drafts, apply completeness rules, run the AI check.	RedisQueue, AIQuestionChecker, PostgreSQL.
+AIQuestionChecker	Score topic fit, difficulty fit, mark-scheme consistency and similarity.	FastAPI /pipeline/check, language-model service, QdrantIndex.
+ReviewerService	Queue, detail and decisions, publication transition.	/review/*, PostgreSQL, AuditService.
+AuditService	Append-only record of status, moderation and staff-account changes.	review_record, report.
+EmailService	Send reset and account email through SMTP.	SMTP server.
+PostgreSQL	Source of truth for all entities in §5.1.	SQL over the private network.
+RedisQueue	Job queue and short-lived caches.	Redis protocol.
+QdrantIndex	Collection questions with embeddings and filter payload.	Qdrant API.
+MinIOStore	Private object storage for attachments.	S3-compatible API.
