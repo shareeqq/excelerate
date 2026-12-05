@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="720" viewBox="0 0 1520 720" role="img" aria-label="Figure 9 — Run pseudocode (readable variant)">
+<title>Figure 9 — Run pseudocode (readable variant)</title>
+<defs>
+<marker id="m-b9b6a9-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#b9b6a9"/></marker>
+<marker id="m-191918-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#191918"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1520" height="720" fill="#ffffff"/>
+<path d="M120,144 L120,680" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,144 L370,680" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620,144 L620,680" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M880,144 L880,680" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1130,144 L1130,680" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1380,144 L1380,680" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="275" width="1440" height="75" rx="2" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="40" y="445" width="1440" height="100" rx="2" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M120,170 L370,170" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,220 L620,220" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620,270 L880,270" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M880,320 L1130,320" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1130,370 L880,370" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M880,420 L1380,420" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1380,470 L880,470" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M880,520 L620,520" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620,570 L370,570" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="227.49" y="148.46" width="35.03" height="23.08" fill="#ffffff"/>
+<text x="245" y="160" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">run</text>
+<rect x="412.63" y="198.46" width="164.74" height="23.08" fill="#ffffff"/>
+<text x="495" y="210" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">POST /compiler/run</text>
+<rect x="671.37" y="248.46" width="157.26" height="23.08" fill="#ffffff"/>
+<text x="750" y="260" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">authorise, forward</text>
+<rect x="949.15" y="298.46" width="111.7" height="23.08" fill="#ffffff"/>
+<text x="1005" y="310" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">parse source</text>
+<rect x="984.68" y="348.46" width="40.64" height="23.08" fill="#ffffff"/>
+<text x="1005" y="360" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">AST</text>
+<rect x="1094.46" y="398.46" width="71.07" height="23.08" fill="#ffffff"/>
+<text x="1130" y="410" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">execute</text>
+<rect x="1067.26" y="448.46" width="125.47" height="23.08" fill="#ffffff"/>
+<text x="1130" y="460" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">status, output</text>
+<rect x="671.29" y="498.46" width="157.43" height="23.08" fill="#ffffff"/>
+<text x="750" y="510" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">output / line error</text>
+<rect x="463.97" y="548.46" width="62.06" height="23.08" fill="#ffffff"/>
+<text x="495" y="560" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#474744" text-anchor="middle" dominant-baseline="central">render</text>
+<rect x="0" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="120" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Student</text>
+<rect x="250" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="370" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Client (editor)</text>
+<rect x="500" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="620" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">API gateway</text>
+<rect x="760" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="880" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">CompilerService</text>
+<rect x="1010" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1130" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">PEG.js grammar</text>
+<rect x="1260" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1380" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Judge0</text>
+<rect x="54" y="279.32" width="119.86" height="19.36" fill="#ffffff"/>
+<text x="58" y="289" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">alt: syntax error</text>
+<rect x="54" y="449.32" width="124.2" height="19.36" fill="#ffffff"/>
+<text x="58" y="459" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">alt: resource limit</text>
+</svg>

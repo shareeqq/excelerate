@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="820" viewBox="0 0 1800 820" role="img" aria-label="Figure 8 — Submit an answer and receive a mark (readable variant)">
+<title>Figure 8 — Submit an answer and receive a mark (readable variant)</title>
+<defs>
+<marker id="m-b9b6a9-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#b9b6a9"/></marker>
+<marker id="m-191918-block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L11,6 L1,11 Z" fill="#191918"/></marker>
+<marker id="m-75756f-open" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M2,1 L11,6 L2,11" fill="none" stroke="#75756f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1800" height="820" fill="#ffffff"/>
+<path d="M120,144 L120,770" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,144 L370,770" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620,144 L620,770" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M870,144 L870,770" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1120,144 L1120,770" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1370,144 L1370,770" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1620,144 L1620,770" fill="none" stroke="#b9b6a9" stroke-width="0.9" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-b9b6a9-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="405" width="1720" height="150" rx="2" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-dasharray="6 4"/>
+<path d="M120,180 L370,180" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,232 L620,232" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620,284 L870,284" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M870,336 L1370,336" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M870,388 L1120,388" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1120,440 L1620,440" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1620,492 L1120,492" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1120,544 L1370,544" fill="none" stroke="#191918" stroke-width="1.05" stroke-opacity="1" marker-end="url(#m-191918-block)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1120,596 L870,596" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M870,648 L620,648" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620,700 L370,700" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,752 L120,752" fill="none" stroke="#75756f" stroke-width="1.05" stroke-opacity="1" stroke-dasharray="6 4" marker-end="url(#m-75756f-open)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="183.58" y="157.84" width="122.84" height="24.32" fill="#ffffff"/>
+<text x="245" y="170" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">submit answer</text>
+<rect x="422.6" y="209.84" width="144.8" height="24.32" fill="#ffffff"/>
+<text x="495" y="222" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">POST /attempts</text>
+<rect x="661.98" y="261.84" width="166.04" height="24.32" fill="#ffffff"/>
+<text x="745" y="274" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">authorise, forward</text>
+<rect x="1051.56" y="313.84" width="136.88" height="24.32" fill="#ffffff"/>
+<text x="1120" y="326" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">create attempt</text>
+<rect x="904.6" y="365.84" width="180.8" height="24.32" fill="#ffffff"/>
+<text x="995" y="378" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">mark: rules + numeric</text>
+<rect x="1270.24" y="417.84" width="199.52" height="24.32" fill="#ffffff"/>
+<text x="1370" y="430" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">judge undecided points</text>
+<rect x="1310.83" y="469.84" width="118.34" height="24.32" fill="#ffffff"/>
+<text x="1370" y="482" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">point results</text>
+<rect x="1150.01" y="521.84" width="189.98" height="24.32" fill="#ffffff"/>
+<text x="1245" y="534" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">save points, feedback</text>
+<rect x="914.5" y="573.84" width="161" height="24.32" fill="#ffffff"/>
+<text x="995" y="586" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">awarded, feedback</text>
+<rect x="714.63" y="625.84" width="60.74" height="24.32" fill="#ffffff"/>
+<text x="745" y="638" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">result</text>
+<rect x="444.92" y="677.84" width="100.16" height="24.32" fill="#ffffff"/>
+<text x="495" y="690" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">200 result</text>
+<rect x="193.12" y="729.84" width="103.76" height="24.32" fill="#ffffff"/>
+<text x="245" y="742" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#474744" text-anchor="middle" dominant-baseline="central">show result</text>
+<rect x="0" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="120" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Student</text>
+<rect x="250" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="370" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Client (web/mobile)</text>
+<rect x="500" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="620" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">API gateway</text>
+<rect x="750" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="870" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">AttemptService</text>
+<rect x="1000" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1120" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">MarkingEngine</text>
+<rect x="1250" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1370" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">PostgreSQL</text>
+<rect x="1500" y="80" width="240" height="64" rx="2" fill="#ffffff" stroke="#191918" stroke-width="1.1"/>
+<text x="1620" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#474744" font-weight="700" text-anchor="middle" dominant-baseline="central">Language-model service</text>
+<rect x="54" y="408.7" width="152.6" height="20.6" fill="#ffffff"/>
+<text x="58" y="419" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#75756f" font-style="italic" text-anchor="start" dominant-baseline="central">alt: model unavailable</text>
+</svg>

@@ -603,13 +603,13 @@ function fig(def) { def.nodes = def.nodes || []; def.edges = def.edges || []; fi
   nodes.push(text('l-data', 912, 1034, 220, 14, [line('SQL · queue · vectors · objects', { size: 9.5, color: C.muted })], { align: 'left', bg: true, z: 6 }));
   nodes.push(text('l-ext', 1332, 892, 190, 14, [line('execution, email', { size: 9.5, color: C.muted })], { align: 'left', bg: true, z: 6 }));
   fig({ doc: 'SDS', no: 1, section: '§3.1', slug: 'sds-fig-01-component-architecture',
-    title: 'Figure 1 — Component architecture', width: 2300, height: 1340, nodes, edges });
+    title: 'Figure 1 — Component architecture (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 2300, height: 1340, nodes, edges });
 }
 
 /* ===================== SDS Figure 2 — layered architecture ===================== */
 fig({
   doc: 'SDS', no: 2, section: '§3.2', slug: 'sds-fig-02-layered-architecture',
-  title: 'Figure 2 — Layered architecture', width: 1800, height: 940,
+  title: 'Figure 2 — Layered architecture (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 1800, height: 940,
   nodes: [
     rect('band-c', 150, 90, 1300, 130, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1, z: 1 }),
     text('band-c-t', 170, 112, 200, 18, [line('Client layer', { size: 12, bold: true, color: C.body })], { align: 'left', z: 3 }),
@@ -653,6 +653,119 @@ fig({
   ]),
 });
 
+/* ===================== SDS Figure 1 (readable variant) ===================== */
+{
+  const nodes = [], edges = [];
+  const pkg = (id, x, y, w, h, name) => {
+    nodes.push(rect(id, x, y, w, h, { r: 3, fill: 'none', stroke: C.hairStrong, sw: 1.2, z: 1 }));
+    nodes.push(text(`${id}-t`, x + 14, y + 20, w - 28, 22, [line(name, { size: 22, bold: true, color: C.muted })], { align: 'left', z: 2 }));
+  };
+  const group = (id, x, y, w, h, title, sub) => nodes.push(rect(id, x, y, w, h, {
+    r: 2, fill: C.white, stroke: C.ink, sw: 1.1, z: 4,
+    label: [line(title, { size: 22, bold: true, color: C.ink }), line(sub, { size: 17, color: C.muted })],
+  }));
+
+  pkg('pk-client', 40, 60, 260, 280, 'Client');
+  group('webapp', 70, 130, 200, 74, 'WebApp', 'React + TypeScript');
+  group('mobileapp', 70, 222, 200, 74, 'MobileApp', 'React Native');
+
+  pkg('pk-edge', 340, 60, 270, 180, 'Edge');
+  group('gateway', 370, 128, 210, 74, 'API gateway', 'Hono · JWT · roles');
+
+  pkg('pk-main', 340, 270, 820, 600, 'Main backend (Node.js)');
+  const main = [
+    ['Accounts & Profiles', 'register · login · profile'],
+    ['Catalogue & Questions', 'subjects · topics · questions'],
+    ['Attempts & Progress', 'answers · marking · history'],
+    ['Community & Discussion', 'solutions · likes · comments'],
+    ['Notes & Notifications', 'teacher notes · alerts'],
+    ['Reviews & Moderation', 'queue · decisions · reports'],
+    ['Content & Pipeline', 'import · questions · topics · runs'],
+    ['Coach & RAG client', 'chat · retrieval requests'],
+    ['Email', 'reset and account mail'],
+  ];
+  main.forEach(([title, sub], i) => {
+    const col = i % 2, row = Math.floor(i / 2);
+    group(`m-${i}`, 370 + col * 400, 310 + row * 112, i === 8 ? 780 : 380, 92, title, sub);
+  });
+
+  pkg('pk-ai', 1220, 270, 540, 600, 'AI backend (FastAPI)');
+  group('ai-mark', 1250, 330, 480, 130, 'Marking & AI Check', 'rules · numeric · LLM judgment');
+  group('ai-pipe', 1250, 480, 480, 130, 'Pipeline Worker', 'produce · validate · embed');
+  group('ai-coach', 1250, 630, 480, 130, 'Coach & Retrieval', 'LangChain RAG · guardrails');
+
+  pkg('pk-data', 340, 900, 820, 110, 'Data');
+  ['PostgreSQL', 'Redis', 'Qdrant', 'MinIO'].forEach((name, i) => group(`d-${i}`, 360 + i * 200, 935, 180, 58, name, ''));
+  pkg('pk-ext', 1220, 900, 540, 110, 'External services');
+  ['Judge0', 'LLM service', 'SMTP'].forEach((name, i) => nodes.push(rect(`x-${i}`, 1230 + i * 175, 935, 165, 58, { r: 2, fill: C.white, stroke: C.ink, sw: 1.1, z: 4, label: [line(name, { size: 20, bold: true })] })));
+
+  const A = (id, a, b, opts = {}) => edges.push(edge(id, a, b, { endArrow: 'open', width: 1.4, z: 2, ...opts }));
+  A('c-g', pt(302, 235), pt(368, 165));
+  A('g-m', pt(475, 204), pt(475, 268));
+  A('g-a', pt(582, 165), pt(1220, 320), { points: [pt(900, 165), pt(900, 320)] });
+  A('m-a', pt(1162, 600), pt(1218, 600));
+  A('m-d', pt(750, 872), pt(750, 933));
+  A('a-d', pt(1400, 872), pt(1100, 933), { points: [pt(1400, 890), pt(1100, 890)] });
+  A('a-x', pt(1490, 762), pt(1490, 933));
+  A('m-x', pt(1162, 820), pt(1300, 933), { points: [pt(1190, 820), pt(1190, 890), pt(1300, 890)] });
+  const L = (id, x, y, t, align = 'left') => nodes.push(text(id, x, y, 230, 22, [line(t, { size: 18, color: C.ink })], { align, bg: true, z: 6 }));
+  L('l-http', 300, 210, 'HTTPS');
+  L('l-route', 488, 232, 'routed');
+  L('l-model', 905, 150, 'model requests');
+  L('l-mark', 1170, 578, 'marking, pipeline, coach');
+  L('l-data', 762, 888, 'SQL · vectors · files');
+  L('l-ext', 1500, 790, 'prompts');
+  L('l-exec', 1195, 870, 'execution, mail');
+
+  fig({ doc: 'SDS', no: 1, section: '§3.1', slug: 'sds-fig-01-component-architecture-readable', scale: 3,
+    title: 'Figure 1 — Component architecture (readable variant)', current: true, note: 'Used in SDS §3.1.',
+    width: 1800, height: 1050, nodes, edges });
+}
+
+/* ===================== SDS Figure 2 (readable variant) ===================== */
+{
+  const nodes = [], edges = [];
+  const band = (id, y, h, name) => {
+    nodes.push(rect(id, 100, y, 1300, h, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1, z: 1 }));
+    nodes.push(text(`${id}-t`, 122, y + 24, 300, 24, [line(name, { size: 26, bold: true, color: C.body })], { align: 'left', z: 3 }));
+  };
+  const box = (id, x, y, w, h, title, sub = '') => nodes.push(rect(id, x, y, w, h, {
+    r: 2, fill: C.white, stroke: C.ink, sw: 1.1, z: 4,
+    label: sub ? [line(title, { size: 24, bold: true }), line(sub, { size: 18, color: C.muted })] : [line(title, { size: 24 })],
+  }));
+
+  band('b-client', 80, 130, 'Client layer');
+  box('web', 150, 140, 220, 64, 'WebApp');
+  box('mobile', 400, 140, 220, 64, 'MobileApp');
+  box('drafts', 650, 140, 280, 64, 'Local unsent answers');
+  band('b-edge', 250, 130, 'Edge layer');
+  box('gateway', 150, 310, 220, 64, 'API gateway');
+  box('jwt', 400, 310, 220, 64, 'JWT + roles');
+  box('limit', 650, 310, 220, 64, 'Rate limits');
+  band('b-service', 420, 230, 'Service layer');
+  box('main', 150, 470, 570, 130, 'Main backend (Node.js)', 'accounts · questions · attempts · community · admin');
+  box('ai', 760, 470, 370, 130, 'AI backend (FastAPI)', 'LangChain RAG over an open-source model');
+  nodes.push(rect('ext', 1160, 470, 220, 130, { r: 2, fill: C.white, stroke: C.hairStrong, dash: true, sw: 1, z: 4,
+    label: [line('External services', { size: 20, bold: true }), line('Judge0 · LLM · SMTP', { size: 16, color: C.muted })] }));
+  band('b-data', 690, 130, 'Data layer');
+  ['PostgreSQL', 'Qdrant', 'MinIO', 'Redis'].forEach((name, i) => box(`d-${i}`, 150 + i * 240, 730, 210, 60, name));
+
+  const A = (id, a, b, label, lx, ly, opts = {}) => {
+    edges.push(edge(id, a, b, { endArrow: 'open', width: 1.4, z: 2, ...opts }));
+    nodes.push(text(`${id}-l`, lx, ly, 190, 20, [line(label, { size: 18, color: C.body })], { align: 'left', bg: true, z: 6 }));
+  };
+  A('c-e', pt(300, 210), pt(300, 308), 'HTTPS', 312, 258);
+  A('e-s', pt(300, 376), pt(300, 468), 'service calls', 312, 424);
+  A('s-d', pt(300, 602), pt(300, 728), 'reads and writes', 312, 660);
+  A('d-s', pt(945, 728), pt(945, 602), 'domain objects', 860, 660, { dash: true, stroke: C.muted, endArrow: 'open' });
+  A('s-ext', pt(1132, 535), pt(1158, 535), '', 0, 0);
+
+  nodes.push(text('rule', 100, 870, 1000, 22, [line('Rule: a layer calls only the layer below it.', { size: 18, italic: true, color: C.muted })], { align: 'left', z: 5 }));
+  fig({ doc: 'SDS', no: 2, section: '§3.2', slug: 'sds-fig-02-layered-architecture-readable', scale: 3,
+    title: 'Figure 2 — Layered architecture (readable variant)', current: true, note: 'Used in SDS §3.2.',
+    width: 1600, height: 950, nodes, edges });
+}
+
 /* ===================== SDS Figure 3 — deployment topology ===================== */
 {
   const nodes = [], edges = [];
@@ -679,7 +792,54 @@ fig({
   edges.push(edge('ai-l', pt(1092, 378), pt(1658, 390), { endArrow: 'open', width: 1.1, z: 2 }));
   nodes.push(text('tls', 340, 224, 260, 14, [line('TLS 1.2+ on every external link', { size: 9.5, italic: true, color: C.muted })], { z: 5 }));
   fig({ doc: 'SDS', no: 3, section: '§3.3', slug: 'sds-fig-03-deployment-topology',
-    title: 'Figure 3 — Deployment topology', width: 1900, height: 1060, nodes, edges });
+    title: 'Figure 3 — Deployment topology (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 1900, height: 1060, nodes, edges });
+}
+
+/* ===================== SDS Figure 3 (readable variant) ===================== */
+{
+  const nodes = [], edges = [];
+  const box = (id, x, y, w, h, title, sub = '') => nodes.push(rect(id, x, y, w, h, {
+    r: 2, fill: sub ? C.panel : C.white, stroke: C.ink, sw: 1.2, z: 4,
+    label: sub ? [line(title, { size: 24, bold: true }), line(sub, { size: 16, color: C.muted })] : [line(title, { size: 24 })],
+  }));
+  nodes.push(rect('host', 80, 220, 1240, 600, { r: 4, fill: 'none', stroke: C.ink, sw: 1.6, z: 1 }));
+  nodes.push(text('host-t', 880, 240, 420, 24, [line('Linux host — Docker Compose', { size: 22, bold: true })], { align: 'left', z: 3 }));
+  box('android', 120, 60, 220, 80, 'Android app');
+  box('browser', 420, 60, 220, 80, 'Web browser');
+  box('proxy', 120, 280, 220, 70, 'Reverse proxy', 'TLS · gateway');
+  box('api', 380, 280, 220, 70, 'api', 'Node.js');
+  box('ai', 640, 280, 220, 70, 'ai', 'FastAPI');
+  box('worker', 900, 280, 220, 70, 'worker', 'pipeline');
+  nodes.push(rect('llm', 1380, 280, 180, 90, { r: 2, fill: C.panel, stroke: C.ink, sw: 1.2,
+    label: [line('LLM service', { size: 22, bold: true }), line('external', { size: 16, color: C.muted })], z: 4 }));
+  box('postgres', 380, 540, 170, 70, 'PostgreSQL');
+  box('minio', 620, 540, 170, 70, 'MinIO');
+  box('smtp', 860, 540, 170, 70, 'SMTP');
+  box('redis', 1100, 540, 170, 70, 'Redis');
+  box('judge0', 620, 680, 170, 70, 'Judge0');
+  box('qdrant', 860, 680, 170, 70, 'Qdrant');
+  nodes.push(text('vol', 120, 790, 1000, 22, [line('Named volumes: PostgreSQL data · MinIO objects · Redis and Qdrant storage', { size: 18, color: C.muted })], { align: 'left', z: 5 }));
+
+  const A = (id, a, b, label, lx, ly, opts = {}) => {
+    edges.push(edge(id, a, b, { endArrow: 'open', width: 1.4, z: 2, ...opts }));
+    if (label) nodes.push(text(`${id}-l`, lx, ly, 220, 20, [line(label, { size: 18, color: C.ink })], { align: 'left', bg: true, z: 6 }));
+  };
+  A('d1', pt(230, 142), pt(230, 278), 'TLS', 240, 200);
+  A('d2', pt(530, 142), pt(530, 230), '', 0, 0, { points: [pt(530, 210), pt(330, 210), pt(330, 278)] });
+  A('p-api', pt(340, 315), pt(378, 315));
+  A('p-ai', pt(230, 280), pt(750, 278), '', 0, 0, { points: [pt(230, 250), pt(750, 250)] });
+  A('api-pg', pt(465, 350), pt(465, 538), 'SQL', 475, 440);
+  A('api-redis', pt(520, 350), pt(1185, 538), 'cache / queue', 900, 480, { points: [pt(520, 490), pt(1185, 490)] });
+  A('api-minio', pt(560, 350), pt(705, 538), 'files', 610, 500);
+  A('api-smtp', pt(600, 360), pt(945, 538), 'email', 780, 470);
+  A('api-judge', pt(600, 370), pt(618, 715), 'runs', 560, 690, { points: [pt(590, 470), pt(590, 715)] });
+  A('ai-qdrant', pt(750, 350), pt(945, 678), 'vectors', 900, 650, { points: [pt(780, 650), pt(945, 650)] });
+  A('ai-llm', pt(750, 280), pt(1470, 278), 'prompts', 1000, 198, { points: [pt(750, 210), pt(1470, 210)] });
+  A('worker-redis', pt(1090, 350), pt(1185, 538), 'queue', 1120, 450);
+
+  fig({ doc: 'SDS', no: 3, section: '§3.3', slug: 'sds-fig-03-deployment-topology-readable', scale: 3,
+    title: 'Figure 3 — Deployment topology (readable variant)', current: true, note: 'Used in SDS §3.3.',
+    width: 1600, height: 900, nodes, edges });
 }
 
 /* ===================== SDS Figure 4 — ER model ===================== */
@@ -743,7 +903,79 @@ fig({
   rel('r-user-run', 'app_user', 'pipeline_run', { fx: 0.1, fy: 0, tx: 0.2, ty: 0, one: true, points: [pt(102, 50), pt(1404, 50), pt(1404, 78)] });
   nodes.push(text('er-key', 80, 960, 1200, 18, [line('Crow’s foot: one — many. Dashed lines mark polymorphic links. PostgreSQL is the source of truth; Qdrant stores question embeddings.', { size: 10, italic: true, color: C.muted })], { align: 'left', z: 6 }));
   fig({ doc: 'SDS', no: 4, section: '§5.1.1', slug: 'sds-fig-04-entity-relationship-model',
-    title: 'Figure 4 — Entity–relationship model', width: 2600, height: 1010, nodes, edges });
+    title: 'Figure 4 — Entity–relationship model (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 2600, height: 1010, nodes, edges });
+}
+
+/* ===================== SDS Figure 4 (readable variant) ===================== */
+{
+  const nodes = [], edges = [];
+  const W = 220, H = 100;
+  const E = (id, x, y, name, fields) => {
+    nodes.push(rect(id, x, y, W, H, { fill: C.white, stroke: C.ink, sw: 1.2, z: 10 }));
+    nodes.push(text(`${id}-n`, x + W / 2, y + 18, W - 12, 22, [line(name, { size: 19, bold: true })], { z: 11 }));
+    edges.push(edge(`${id}-d`, pt(x, y + 32), pt(x + W, y + 32), { width: 0.9, stroke: C.hairStrong, endArrow: null, z: 11 }));
+    fields.forEach((f, i) => nodes.push(text(`${id}-f${i}`, x + 8, y + 48 + i * 16, W - 16, 16,
+      [line(f, { size: 16, color: C.body })], { align: 'left', z: 11 })));
+  };
+  const rel = (id, a, b, points = [], dash = false) => edges.push(edge(id, a, b, {
+    startArrow: 'crowOne', endArrow: 'crowMany', width: 1.1, stroke: C.muted, z: 2, points, dash,
+  }));
+
+  nodes.push(text('panel-a', 40, 60, 700, 26, [line('Content, pipeline and review', { size: 24, bold: true, color: C.body })], { align: 'left', z: 5 }));
+  nodes.push(text('panel-b', 840, 60, 660, 26, [line('People, attempts, community and notes', { size: 24, bold: true, color: C.body })], { align: 'left', z: 5 }));
+  edges.push(edge('divider', pt(780, 40), pt(780, 860), { stroke: C.hair, width: 1, endArrow: null, z: 1 }));
+
+  E('subject', 40, 120, 'subject', ['subject_id PK', 'code, name', 'active']);
+  E('topic', 40, 240, 'topic', ['topic_id PK', 'subject_id FK', 'name, order_index']);
+  E('source_document', 40, 360, 'source_document', ['source_id PK', 'subject_id, topic_id FK', 'year, paper, object_key']);
+  E('pipeline_run', 280, 120, 'pipeline_run', ['run_id PK', 'admin_id FK', 'status, counts']);
+  E('question', 280, 240, 'question', ['question_id PK', 'topic_id FK', 'kind, status, marks']);
+  E('pipeline_source', 280, 480, 'pipeline_source', ['question_id FK', 'source_question_id FK', 'similarity']);
+  E('mark_scheme_point', 520, 120, 'mark_scheme_point', ['point_id PK', 'question_id FK', 'position, marks']);
+  E('question_appearance', 520, 240, 'question_appearance', ['appearance_id PK', 'question_id FK', 'year, paper, variant']);
+  E('ai_check_result', 520, 360, 'ai_check_result', ['check_id PK', 'question_id FK', 'result, reasons']);
+  E('review_record', 520, 480, 'review_record', ['record_id PK', 'question_id FK', 'actor_id, decision']);
+
+  rel('a-sub-topic', pt(150, 220), pt(150, 240));
+  rel('a-topic-source', pt(150, 340), pt(150, 360));
+  rel('a-topic-question', pt(260, 290), pt(280, 290));
+  rel('a-sub-question', pt(260, 170), pt(280, 290), [pt(270, 170), pt(270, 290)]);
+  rel('a-run-question', pt(390, 220), pt(390, 240));
+  rel('a-question-source', pt(390, 340), pt(390, 480));
+  rel('a-question-msp', pt(500, 290), pt(520, 170), [pt(510, 290), pt(510, 170)]);
+  rel('a-question-app', pt(500, 290), pt(520, 290));
+  rel('a-question-ai', pt(500, 310), pt(520, 410), [pt(510, 310), pt(510, 410)]);
+  rel('a-question-review', pt(500, 325), pt(520, 530), [pt(515, 325), pt(515, 530)]);
+
+  E('app_user', 800, 120, 'app_user', ['user_id PK', 'email, password_hash', 'display_name, role']);
+  E('attempt', 800, 300, 'attempt', ['attempt_id PK', 'user_id, question_id FK', 'awarded, status']);
+  E('attempt_point', 800, 440, 'attempt_point', ['attempt_id FK', 'point_id FK', 'awarded']);
+  E('coach_conversation', 800, 580, 'coach_conversation', ['conversation_id PK', 'user_id FK', 'last_message_at']);
+  E('coach_message', 800, 720, 'coach_message', ['message_id PK', 'conversation_id FK', 'role, body']);
+  E('question_ref', 1040, 300, 'question (panel A)', ['question_id PK', 'topic_id FK', 'kind, status, marks']);
+  E('notification', 1040, 440, 'notification', ['notification_id PK', 'user_id FK', 'type, read_at']);
+  E('report', 1040, 580, 'report', ['report_id PK', 'reporter_id FK', 'target_type, status']);
+  E('attachment', 1040, 720, 'attachment', ['attachment_id PK', 'owner_id FK', 'target_type, object_key']);
+  E('solution', 1280, 120, 'solution', ['solution_id PK', 'question_id FK', 'author_id FK']);
+  E('solution_comment', 1280, 260, 'solution_comment', ['comment_id PK', 'solution_id FK', 'author_id FK']);
+  E('solution_like', 1280, 400, 'solution_like', ['solution_id FK', 'user_id FK', 'created_at']);
+  E('question_discussion', 1280, 540, 'question_discussion', ['post_id PK', 'question_id FK', 'author_id FK']);
+  E('teacher_note', 1280, 680, 'teacher_note', ['note_id PK', 'author_id, topic_id FK', 'title, attachment_id']);
+
+  rel('b-user-attempt', pt(910, 220), pt(910, 300));
+  rel('b-attempt-point', pt(910, 400), pt(910, 440));
+  rel('b-user-coach', pt(800, 170), pt(798, 630), [pt(790, 170), pt(790, 630)]);
+  rel('b-coach-msg', pt(910, 680), pt(910, 720));
+  rel('b-q-attempt', pt(1040, 350), pt(1020, 350));
+  rel('b-q-solution', pt(1150, 300), pt(1278, 170));
+  rel('b-q-discussion', pt(1150, 400), pt(1278, 590));
+  rel('b-sol-comment', pt(1390, 220), pt(1390, 260));
+  rel('b-sol-like', pt(1500, 170), pt(1500, 450), [pt(1510, 170), pt(1510, 450)]);
+  rel('b-attach-note', pt(1260, 770), pt(1278, 730), [], true);
+
+  fig({ doc: 'SDS', no: 4, section: '§5.1.1', slug: 'sds-fig-04-entity-relationship-model-readable', scale: 3,
+    title: 'Figure 4 — Entity–relationship model (readable variant)', current: true, note: 'Used in SDS §5.1.1.',
+    width: 1520, height: 880, nodes, edges });
 }
 
 /* ===================== SDS Figure 5 — component dependencies ===================== */
@@ -751,201 +983,203 @@ fig({
   const nodes = [], edges = [];
   const pkg = (id, x, y, w, h, name) => {
     nodes.push(rect(id, x, y, w, h, { r: 3, fill: 'none', stroke: C.hairStrong, sw: 1.2, z: 1 }));
-    nodes.push(text(`${id}-t`, x + 14, y + 18, w - 28, 18, [line(name, { size: 11, bold: true, color: C.muted })], { align: 'left', z: 2 }));
+    nodes.push(text(`${id}-t`, x + 12, y + 20, w - 24, 22, [line(name, { size: 21, bold: true, color: C.muted })], { align: 'left', z: 2 }));
   };
-  const mini = (id, x, y, w, h, name, opts = {}) => {
-    nodes.push(rect(id, x, y, w, h, { r: 2, fill: opts.fill ?? C.white, stroke: opts.stroke ?? C.ink, sw: 1,
-      label: [line(name, { size: 10, color: C.body })], z: 4 }));
-    const c = { x: x + w / 2, y: y + h / 2, w, h };
-    return c;
+  const group = (id, x, y, w, h, title, rows) => {
+    nodes.push(rect(id, x, y, w, h, { r: 2, fill: C.white, stroke: C.ink, sw: 1.1, z: 4 }));
+    nodes.push(text(`${id}-t`, x + 12, y + 18, w - 24, 20, [line(title, { size: 18, bold: true })], { align: 'left', z: 5 }));
+    rows.forEach((r, i) => nodes.push(text(`${id}-r${i}`, x + 12, y + 42 + i * 20, w - 24, 18,
+      [line(r, { size: 16, color: C.body })], { align: 'left', z: 5 })));
   };
-  pkg('pk-ce', 60, 80, 420, 360, 'Client and Edge');
-  mini('web', 90, 140, 170, 58, 'WebApp');
-  mini('mob', 280, 140, 170, 58, 'MobileApp');
-  mini('gwy', 90, 230, 170, 58, 'APIGateway');
-  mini('jwt', 280, 230, 170, 58, 'JWTGuard');
-  mini('editor', 90, 320, 170, 58, 'EditorPanel');
-  mini('solve', 280, 320, 170, 58, 'SolvePanel');
-  pkg('pk-main', 540, 80, 900, 900, 'Main backend');
-  const main = ['AuthService', 'ProfileService', 'UserAdminService', 'CatalogueService', 'QuestionService', 'SearchService',
-    'AttemptService', 'MarkingClient', 'CompilerService', 'Judge0Client', 'SolutionService', 'CommentService',
-    'DiscussionService', 'ProgressService', 'CoachClient', 'NotificationService', 'TeacherNoteService', 'FileService',
-    'ReportService', 'ModerationService', 'ContentAdminService', 'PipelineService', 'ReviewerService', 'AuditService', 'EmailService'];
-  const mainBox = {};
-  main.forEach((name, i) => {
-    const col = i % 4, row = Math.floor(i / 4);
-    mainBox[name] = mini(`m-${name}`, 560 + col * 214, 130 + row * 112, 196, 78, name);
-  });
-  pkg('pk-ai', 1500, 80, 620, 900, 'AI backend');
-  const ai = ['MarkingEngine', 'NumericChecker', 'PipelineWorker', 'AIQuestionChecker', 'EmbeddingService', 'CoachEngine', 'RetrievalService'];
-  const aiBox = {};
-  ai.forEach((name, i) => {
-    const col = i % 2, row = Math.floor(i / 2);
-    aiBox[name] = mini(`ai-${name}`, 1530 + col * 290, 150 + row * 190, 270, 120, name);
-  });
-  pkg('pk-data', 540, 1050, 1080, 210, 'Data');
-  const data = ['PostgreSQL', 'RedisQueue', 'QdrantIndex', 'MinIOStore'];
-  const dataBox = {};
-  data.forEach((name, i) => {
-    dataBox[name] = mini(`d-${name}`, 560 + i * 260, 1100, 240, 86, name, { fill: C.panel });
-  });
-  nodes.push(text('support', 60, 520, 420, 120, [
-    line('Client components', { size: 10, bold: true, color: C.muted }),
-    line('ResultPanel · CommunityFeed · RegisterForm', { size: 10, color: C.body }),
-    line('Supporting services', { size: 10, bold: true, color: C.muted }),
-    line('CommentService · DiscussionService · FileService', { size: 10, color: C.body }),
-    line('NotificationService · TeacherNoteService', { size: 10, color: C.body }),
-    line('ReportService · ModerationService · EmailService', { size: 10, color: C.body }),
-  ], { align: 'left', z: 4 }));
-  const R = (b) => ({ x: b.x + b.w, y: b.y + b.h / 2 });
-  const L = (b) => ({ x: b.x, y: b.y + b.h / 2 });
-  const B = (b) => ({ x: b.x + b.w / 2, y: b.y + b.h });
-  const T = (b) => ({ x: b.x + b.w / 2, y: b.y });
-  const dep = (id, a, b, opts = {}) => edges.push(edge(id, a, b, {
-    endArrow: 'open', dash: true, stroke: C.muted, width: 1.1, z: 2,
-    points: opts.points || [], startArrow: opts.startArrow || null,
-  }));
-  dep('attempt-client', R(mainBox.AttemptService), L(mainBox.MarkingClient), { startArrow: 'diamond' });
-  dep('client-engine', R(mainBox.MarkingClient), L(aiBox.MarkingEngine));
-  dep('engine-num', R(aiBox.MarkingEngine), L(aiBox.NumericChecker));
-  dep('review-audit', R(mainBox.ReviewerService), L(mainBox.AuditService), { startArrow: 'diamond' });
-  dep('pipeline-queue', B(mainBox.PipelineService), T(dataBox.RedisQueue), { startArrow: 'diamond', points: [pt(872, 1000), pt(940, 1000)] });
-  dep('search-qd', B(mainBox.SearchService), T(dataBox.QdrantIndex), { points: [pt(872, 1000), pt(1200, 1000)] });
-  dep('worker-queue', B(aiBox.PipelineWorker), T(dataBox.RedisQueue), { points: [pt(1665, 1000), pt(940, 1000)] });
-  dep('coach-ret', B(aiBox.CoachEngine), T(aiBox.RetrievalService), { points: [pt(1965, 690), pt(1665, 690)] });
-  fig({ doc: 'SDS', no: 5, section: '§5.2', slug: 'sds-fig-05-component-dependencies',
-    title: 'Figure 5 — Component dependencies', width: 2400, height: 1360, nodes, edges });
+  pkg('client', 40, 80, 320, 170, 'Client');
+  ['WebApp · MobileApp', 'RegisterForm · SolvePanel', 'ResultPanel · EditorPanel', 'CommunityFeed'].forEach((t, i) =>
+    nodes.push(text(`cl-${i}`, 56, 122 + i * 24, 290, 20, [line(t, { size: 17, color: C.body })], { align: 'left', z: 5 })));
+  pkg('edge', 40, 270, 320, 110, 'Edge');
+  nodes.push(text('ed-0', 56, 316, 290, 20, [line('APIGateway · JWTGuard', { size: 17, color: C.body })], { align: 'left', z: 5 }));
+
+  pkg('main', 400, 80, 740, 760, 'Main backend');
+  group('g-accounts', 430, 140, 330, 160, 'Accounts & content',
+    ['AuthService · ProfileService', 'UserAdminService', 'CatalogueService · QuestionService', 'SearchService']);
+  group('g-learning', 790, 140, 320, 160, 'Learning',
+    ['AttemptService · MarkingClient', 'CompilerService · Judge0Client', 'ProgressService']);
+  group('g-community', 430, 330, 330, 150, 'Community',
+    ['SolutionService · CommentService', 'DiscussionService · ReportService', 'ModerationService']);
+  group('g-teacher', 790, 330, 320, 120, 'Teacher & notes',
+    ['TeacherNoteService · FileService', 'NotificationService']);
+  group('g-admin', 430, 510, 330, 170, 'Admin & review',
+    ['ContentAdminService · PipelineService', 'ReviewerService · AuditService', 'EmailService']);
+  group('g-coach', 790, 490, 320, 80, 'Coach client', ['CoachClient']);
+  nodes.push(text('comp-note', 430, 720, 700, 40,
+    [line('Compositions: AttemptService owns MarkingClient; PipelineService owns RedisQueue;', { size: 15, color: C.muted }),
+     line('ReviewerService owns AuditService; CoachEngine owns RetrievalService.', { size: 15, color: C.muted })], { align: 'left', z: 5 }));
+
+  pkg('ai', 1180, 80, 380, 520, 'AI backend');
+  ['MarkingEngine', 'NumericChecker', 'PipelineWorker', 'AIQuestionChecker', 'EmbeddingService', 'CoachEngine', 'RetrievalService'].forEach((t, i) =>
+    nodes.push(text(`ai-${i}`, 1198, 126 + i * 42, 340, 22, [line(t, { size: 18, color: C.body })], { align: 'left', z: 5 })));
+
+  pkg('data', 400, 880, 740, 90, 'Data');
+  nodes.push(text('data-l', 418, 930, 700, 22, [line('PostgreSQL · RedisQueue · QdrantIndex · MinIOStore', { size: 19 })], { align: 'left', z: 5 }));
+  pkg('ext', 1180, 880, 380, 90, 'External services');
+  nodes.push(text('ext-l', 1198, 930, 340, 22, [line('Judge0 · LLM service · SMTP', { size: 19 })], { align: 'left', z: 5 }));
+
+  const A = (id, a, b, label, lx, ly, pts = [], dash = false) => {
+    edges.push(edge(id, a, b, { endArrow: 'open', width: 1.3, z: 2, points: pts, dash, stroke: dash ? C.muted : C.ink }));
+    if (label) nodes.push(text(`${id}-l`, lx, ly, 220, 20, [line(label, { size: 16, color: C.ink })], { align: 'left', bg: true, z: 6 }));
+  };
+  A('c-m', pt(362, 160), pt(398, 160), 'HTTPS', 365, 136);
+  A('e-m', pt(362, 320), pt(398, 320), 'JWT, roles', 365, 296);
+  A('m-a', pt(1142, 300), pt(1178, 300), 'marking, pipeline, coach', 980, 276);
+  A('m-d', pt(770, 842), pt(770, 878), 'SQL, objects', 782, 858);
+  A('a-d', pt(1370, 602), pt(1000, 878), 'vectors, history', 1000, 700, [pt(1370, 700), pt(1000, 700)]);
+  A('a-x', pt(1560, 500), pt(1540, 878), 'prompts', 1490, 720, [pt(1560, 720), pt(1540, 720)]);
+  A('m-x', pt(1142, 600), pt(1450, 878), 'execution, mail', 1160, 600, [pt(1160, 600), pt(1160, 720), pt(1450, 720)]);
+
+  fig({ doc: 'SDS', no: 5, section: '§5.2', slug: 'sds-fig-05-component-dependencies', scale: 3,
+    title: 'Figure 5 — Component dependencies', width: 1600, height: 1000, nodes, edges });
 }
 
 /* ===================== SDS Figure 6 — DFD context ===================== */
 {
   const nodes = [], edges = [];
-  nodes.push(ellipse('p0', 900, 520, 230, 130, {
+  nodes.push(ellipse('p0', 750, 500, 240, 120, {
     fill: C.white, stroke: C.ink, sw: 1.8,
-    label: [line('0', { size: 14, bold: true }), line('Excelerate', { size: 16, bold: true })], z: 5,
+    label: [line('0', { size: 22, bold: true }), line('Excelerate', { size: 26, bold: true })], z: 5,
   }));
-  const ext = [['student', 100, 430, 210, 100, 'Student'], ['teacher', 1480, 300, 210, 100, 'Teacher'],
-    ['reviewer', 1480, 100, 210, 100, 'Reviewer'], ['admin', 1480, 860, 210, 100, 'Admin']];
-  ext.forEach(([id, x, y, w, h, name]) => nodes.push(rect(id, x, y, w, h, { fill: C.panelStrong, stroke: C.ink, sw: 1.3, label: [line(name, { size: 13, bold: true })], z: 5 })));
-  const svc = [['judge', 640, 900, 240, 'Judge0'], ['llm', 900, 900, 300, 'Language-model service'], ['mail', 1220, 900, 220, 'Email service']];
-  svc.forEach(([id, x, y, w, name]) => nodes.push(rect(id, x, y, w, 70, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1, dash: true, label: [line(name, { size: 11, bold: true, color: C.body })], z: 5 })));
-  const f = (id, a, b, label, opts = {}) => {
-    edges.push(edge(id, a, b, { endArrow: 'block', width: 1.1, z: 2, ...opts }));
-    if (label) nodes.push(text(`${id}-l`, opts.lx, opts.ly, 240, 15, [line(label, { size: 10, color: C.body })], { align: opts.al || 'left', bg: true, z: 6 }));
+  const actorBox = (id, x, y, w, h, name) => nodes.push(rect(id, x, y, w, h, {
+    fill: C.panelStrong, stroke: C.ink, sw: 1.3, label: [line(name, { size: 22, bold: true })], z: 4,
+  }));
+  actorBox('student', 60, 430, 200, 100, 'Student');
+  actorBox('reviewer', 590, 60, 260, 90, 'Reviewer');
+  actorBox('teacher', 1240, 380, 200, 140, 'Teacher');
+  actorBox('admin', 1180, 790, 220, 100, 'Admin');
+  const svc = (id, x, w, name) => nodes.push(rect(id, x, 830, w, 64, { r: 2, fill: C.panel, stroke: C.hairStrong, sw: 1.1, dash: true,
+    label: [line(name, { size: 20, bold: true, color: C.body })], z: 4 }));
+  svc('judge', 500, 200, 'Judge0'); svc('llm', 740, 260, 'Language-model service'); svc('mail', 1040, 200, 'Email service');
+
+  const A = (id, a, b, label, lx, ly, pts = [], dash = false, align = 'left') => {
+    edges.push(edge(id, a, b, { endArrow: 'block', width: 1.3, z: 2, points: pts, dash, stroke: dash ? C.muted : C.ink }));
+    if (label) nodes.push(text(`${id}-l`, lx, ly, 240, 20, [line(label, { size: 18, color: C.ink })], { align, bg: true, z: 6 }));
   };
-  f('s-in', pt(312, 480), pt(668, 490), 'credentials, answer, posts, coach message', { lx: 322, ly: 464 });
-  f('s-out', pt(668, 560), pt(312, 560), 'question, result, progress, notes', { lx: 322, ly: 576 });
-  f('t-in', pt(1478, 350), pt(1132, 470), 'notes, verified solution, discussion post', { lx: 1360, ly: 330, al: 'right' });
-  f('t-out', pt(1132, 520), pt(1478, 390), 'notes list, verified label', { lx: 1360, ly: 410 });
-  f('r-in', pt(1585, 202), pt(1000, 390), 'decision, comment', { lx: 1595, ly: 210 });
-  f('r-out', pt(1000, 420), pt(1478, 160), 'AI-checked queue, question detail', { lx: 1160, ly: 120 });
-  f('a-in', pt(1478, 910), pt(1030, 650), 'run request, import, user action', { lx: 1360, ly: 890, al: 'right' });
-  f('a-out', pt(1030, 580), pt(1478, 870), 'run status, counts, audit', { lx: 1160, ly: 700 });
-  f('j-flow', pt(760, 898), pt(780, 654), 'program / output', { lx: 770, ly: 790, dash: true, stroke: C.muted });
-  f('l-flow', pt(1000, 898), pt(1000, 654), 'prompt / reply', { lx: 1010, ly: 790, dash: true, stroke: C.muted });
-  f('m-flow', pt(1250, 898), pt(1120, 650), 'reset email', { lx: 1200, ly: 780, dash: true, stroke: C.muted });
-  fig({ doc: 'SDS', no: 6, section: '§5.3.1', slug: 'sds-fig-06-dfd-context',
-    title: 'Figure 6 — DFD level 0 (context)', width: 1800, height: 1050, nodes, edges });
+  A('s-in', pt(262, 470), pt(508, 470), 'credentials, answer, posts', 270, 446);
+  A('s-out', pt(508, 550), pt(262, 550), 'questions, results, progress', 270, 566);
+  A('r-in', pt(660, 152), pt(660, 378), 'decisions, comments', 648, 260, [], false, 'right');
+  A('r-out', pt(800, 378), pt(800, 152), 'queue, question detail', 812, 260);
+  A('t-in', pt(1238, 430), pt(992, 430), 'notes, verified solutions', 1000, 406);
+  A('t-out', pt(992, 540), pt(1238, 540), 'notes, labels', 1000, 556);
+  A('a-in', pt(1230, 788), pt(920, 622), 'runs, imports, user actions', 950, 716, [pt(1230, 700), pt(920, 700)]);
+  A('a-out', pt(860, 622), pt(1280, 788), 'run status, audit, reports', 880, 646, [pt(860, 660), pt(1280, 660), pt(1280, 788)]);
+  A('j', pt(600, 828), pt(650, 622), 'program / output', 606, 760, [], true);
+  A('l', pt(870, 828), pt(780, 622), 'prompt / reply', 880, 760, [], true);
+  A('m', pt(1140, 828), pt(920, 622), 'reset email', 1060, 802, [], true);
+  fig({ doc: 'SDS', no: 6, section: '§5.3.1', slug: 'sds-fig-06-dfd-context', scale: 3,
+    title: 'Figure 6 — DFD level 0 (context)', width: 1500, height: 950, nodes, edges });
 }
 
 /* ===================== SDS Figure 7 — DFD level 1 ===================== */
 {
   const nodes = [], edges = [];
-  const procs = [
-    ['p1', 'P1', 'Accounts and access', 420, 300], ['p2', 'P2', 'Catalogue and questions', 900, 300],
-    ['p3', 'P3', 'Attempt and mark', 1380, 300], ['p4', 'P4', 'Run pseudocode', 1860, 300],
-    ['p5', 'P5', 'Community', 2340, 300], ['p6', 'P6', 'Teacher notes', 420, 620],
-    ['p7', 'P7', 'Progress and coach', 900, 620], ['p8', 'P8', 'Content pipeline', 1380, 620],
-    ['p9', 'P9', 'Review questions', 1860, 620], ['p10', 'P10', 'Admin and moderation', 2340, 620],
-  ];
-  procs.forEach(([id, no, name, cx, cy]) => nodes.push(ellipse(id, cx, cy, 132, 60, {
-    label: [line(no, { size: 9.5, color: C.muted }), line(name, { size: 10.5 })], z: 5,
-  })));
-  const stores = [
-    ['D1', 'users'], ['D2', 'subjects / topics'], ['D3', 'questions'], ['D4', 'attempts'],
-    ['D5', 'community'], ['D6', 'notes / files'], ['D7', 'coach'], ['D8', 'pipeline / reviews'],
-    ['D9', 'reports / notifications'], ['D10', 'source documents'],
-  ];
-  stores.forEach(([no, name], i) => {
-    const x = 150 + i * 310;
-    nodes.push(rect(`st${i + 1}`, x, 1080, 260, 70, { fill: C.panel, stroke: C.hairStrong, sw: 1,
-      label: [line(no, { size: 9, bold: true, color: C.muted }), line(name, { size: 10.5 })], z: 5 }));
-  });
-  nodes.push(rect('stu', 80, 420, 200, 90, { fill: C.panelStrong, label: [line('Student', { size: 12, bold: true })], z: 5 }));
-  nodes.push(rect('tea', 3010, 240, 200, 90, { fill: C.panelStrong, label: [line('Teacher', { size: 12, bold: true })], z: 5 }));
-  nodes.push(rect('rev', 3010, 460, 200, 90, { fill: C.panelStrong, label: [line('Reviewer', { size: 12, bold: true })], z: 5 }));
-  nodes.push(rect('adm', 3010, 680, 200, 90, { fill: C.panelStrong, label: [line('Admin', { size: 12, bold: true })], z: 5 }));
-  nodes.push(rect('judge', 1320, 1280, 220, 64, { fill: C.panel, stroke: C.hairStrong, dash: true, label: [line('Judge0', { size: 11 })], z: 5 }));
-  nodes.push(rect('llm', 1600, 1280, 280, 64, { fill: C.panel, stroke: C.hairStrong, dash: true, label: [line('Language-model service', { size: 11 })], z: 5 }));
-  nodes.push(rect('mail', 1940, 1280, 220, 64, { fill: C.panel, stroke: C.hairStrong, dash: true, label: [line('Email service', { size: 11 })], z: 5 }));
-  const LNK = (id, a, b, opts = {}) => edges.push(edge(id, a, b, { endArrow: 'block', width: 1, z: 2, ...opts }));
-  const lab = (id, t, x, y) => nodes.push(text(`l-${id}`, x, y, 170, 14, [line(t, { size: 9.5, color: C.body })], { align: 'left', bg: true, z: 6 }));
-  LNK('a1', pt(282, 466), pt(340, 340)); lab('a1', 'credentials', 292, 440);
-  LNK('a2', pt(282, 466), pt(770, 340)); lab('a2', 'filters', 600, 430);
-  LNK('a3', pt(282, 480), pt(1248, 320)); lab('a3', 'answer', 760, 470);
-  LNK('a4', pt(282, 494), pt(1728, 330)); lab('a4', 'program', 1100, 480);
-  LNK('a5', pt(282, 508), pt(2208, 330)); lab('a5', 'posts', 1500, 490);
-  LNK('a6', pt(282, 430), pt(336, 566)); lab('a6', 'notes', 290, 540);
-  LNK('a7', pt(282, 446), pt(768, 620)); lab('a7', 'progress', 560, 560);
-  LNK('b1', pt(3008, 285), pt(552, 600)); lab('b1', 'note', 2500, 300);
-  LNK('b2', pt(3008, 505), pt(1992, 620)); lab('b2', 'decision', 2700, 520);
-  LNK('b3', pt(3008, 725), pt(1512, 620)); lab('b3', 'run request', 2600, 720);
-  LNK('b4', pt(3008, 700), pt(2472, 620)); lab('b4', 'moderate', 2760, 680);
-  LNK('s1', pt(420, 660), pt(280, 1078)); LNK('s2', pt(900, 660), pt(590, 1078)); LNK('s3', pt(960, 640), pt(900, 1078));
-  LNK('s4', pt(1380, 660), pt(1210, 1078)); LNK('s5', pt(1320, 640), pt(900, 1078));
-  LNK('s6', pt(2340, 660), pt(1520, 1078)); LNK('s7', pt(2380, 640), pt(2760, 1078));
-  LNK('s8', pt(420, 660), pt(1830, 1078)); LNK('s9', pt(420, 680), pt(2140, 1078));
-  LNK('s10', pt(900, 680), pt(1210, 1078)); LNK('s11', pt(1380, 680), pt(2320, 1078));
-  LNK('s12', pt(1440, 680), pt(2960, 1078)); LNK('s13', pt(1860, 680), pt(2320, 1078));
-  LNK('s14', pt(1920, 680), pt(900, 1078)); LNK('s15', pt(2340, 680), pt(2760, 1078));
-  LNK('s16', pt(2280, 680), pt(280, 1078)); LNK('s17', pt(2340, 660), pt(150, 1078));
-  LNK('e1', pt(1860, 660), pt(1430, 1278), { dash: true, stroke: C.muted }); lab('e1', 'program / output', 1880, 960);
-  LNK('e2', pt(1380, 660), pt(1700, 1278), { dash: true, stroke: C.muted }); lab('e2', 'prompt / reply', 1460, 930);
-  LNK('e3', pt(900, 680), pt(1700, 1278), { dash: true, stroke: C.muted });
-  LNK('e4', pt(1380, 680), pt(1700, 1278), { dash: true, stroke: C.muted });
-  LNK('e5', pt(420, 680), pt(2040, 1278), { dash: true, stroke: C.muted }); lab('e5', 'reset email', 700, 1000);
-  fig({ doc: 'SDS', no: 7, section: '§5.3.1', slug: 'sds-fig-07-dfd-level-1',
-    title: 'Figure 7 — DFD level 1', width: 3300, height: 1400, nodes, edges });
+  const panelTitle = (id, y, t) => nodes.push(text(id, 580, y, 1080, 24, [line(t, { size: 22, bold: true, color: C.body })], { z: 5 }));
+  const proc = (id, cx, cy, name) => nodes.push(ellipse(id, cx, cy, 95, 48, {
+    label: [line(id.toUpperCase(), { size: 13, color: C.muted }), line(name, { size: 17 })], z: 5,
+  }));
+  const store = (id, cx, cy, name) => nodes.push(rect(id, cx - 85, cy, 170, 56, { fill: C.panel, stroke: C.hairStrong, sw: 1,
+    label: [line(id.toUpperCase(), { size: 12, bold: true, color: C.muted }), line(name, { size: 16 })], z: 5 }));
+  const actor = (id, x, y, name) => nodes.push(rect(id, x, y, 150, 50, { fill: C.panelStrong, stroke: C.ink, sw: 1.1,
+    label: [line(name, { size: 17, bold: true })], z: 4 }));
+  const L = (id, a, b, label, lx, ly, pts = []) => {
+    edges.push(edge(id, a, b, { endArrow: 'block', width: 1.1, z: 2, points: pts }));
+    nodes.push(text(`${id}-l`, lx, ly, 160, 14, [line(label, { size: 13, color: C.body })], { align: 'left', bg: true, z: 6 }));
+  };
+
+  // Panel A
+  panelTitle('pa-t', 50, 'A · Accounts, catalogue, notes and administration');
+  actor('pa-s', 40, 90, 'Student'); actor('pa-te', 210, 90, 'Teacher'); actor('pa-a', 380, 90, 'Admin');
+  proc('p1', 130, 210, 'Accounts and access'); proc('p2', 390, 210, 'Catalogue and questions');
+  proc('p6', 650, 210, 'Teacher notes'); proc('p10', 910, 210, 'Admin and moderation');
+  store('d1', 130, 380, 'users'); store('d2', 390, 380, 'subjects / topics'); store('d6', 650, 380, 'notes / files'); store('d9', 910, 380, 'reports / notifications');
+  L('a1', pt(115, 142), pt(125, 160), 'credentials', 120, 140);
+  L('a2', pt(270, 142), pt(370, 160), 'filters', 270, 140, [pt(270, 150)]);
+  L('a3', pt(330, 142), pt(630, 160), 'note', 480, 140, [pt(330, 150), pt(630, 150)]);
+  L('a4', pt(440, 142), pt(880, 160), 'actions', 650, 160, [pt(440, 150), pt(880, 150)]);
+  L('a5', pt(130, 260), pt(130, 378), 'read/write', 138, 310);
+  L('a6', pt(390, 260), pt(390, 378), 'read', 398, 310);
+  L('a7', pt(650, 260), pt(650, 378), 'publish', 658, 310);
+  L('a8', pt(910, 260), pt(910, 378), 'moderate', 918, 310);
+
+  // Panel B
+  nodes.push(edge('div-b', pt(40, 470), pt(1120, 470), { stroke: C.hair, width: 1, endArrow: null, z: 1 }));
+  panelTitle('pb-t', 490, 'B · Attempts, pseudocode and community');
+  actor('pb-s', 40, 520, 'Student');
+  proc('p3', 230, 650, 'Attempt and mark'); proc('p4', 560, 650, 'Run pseudocode'); proc('p5', 890, 650, 'Community');
+  store('d4', 230, 830, 'attempts'); store('d3', 560, 830, 'questions'); store('d5', 890, 830, 'community');
+  nodes.push(rect('judge', 300, 930, 150, 50, { fill: C.panel, stroke: C.hairStrong, dash: true, label: [line('Judge0', { size: 16 })], z: 4 }));
+  nodes.push(rect('llm-b', 620, 930, 210, 50, { fill: C.panel, stroke: C.hairStrong, dash: true, label: [line('Language model', { size: 16 })], z: 4 }));
+  L('b1', pt(170, 572), pt(215, 602), 'answer', 180, 570);
+  L('b2', pt(260, 572), pt(540, 602), 'program', 350, 570, [pt(260, 586)]);
+  L('b3', pt(330, 572), pt(860, 602), 'posts', 580, 570, [pt(330, 586), pt(860, 586)]);
+  L('b4', pt(230, 700), pt(230, 828), 'attempt', 238, 750);
+  L('b5', pt(560, 700), pt(560, 828), 'read', 568, 750);
+  L('b6', pt(890, 700), pt(890, 828), 'posts', 898, 750);
+  L('b7', pt(300, 700), pt(350, 928), 'run', 310, 810, [pt(300, 900), pt(350, 900)]);
+  L('b8', pt(520, 700), pt(690, 928), 'prompt', 600, 800, [pt(520, 790), pt(690, 790)]);
+
+  // Panel C
+  nodes.push(edge('div-c', pt(40, 1010), pt(1120, 1010), { stroke: C.hair, width: 1, endArrow: null, z: 1 }));
+  panelTitle('pc-t', 1030, 'C · Progress, pipeline and review');
+  actor('pc-s', 40, 1070, 'Student'); actor('pc-a', 210, 1070, 'Admin'); actor('pc-r', 380, 1070, 'Reviewer');
+  proc('p7', 230, 1200, 'Progress and coach'); proc('p8', 560, 1200, 'Content pipeline'); proc('p9', 890, 1200, 'Review questions');
+  store('d4b', 230, 1380, 'attempts'); store('d8', 560, 1380, 'pipeline / reviews'); store('d10', 890, 1380, 'source documents');
+  nodes.push(rect('llm-c', 650, 1480, 210, 50, { fill: C.panel, stroke: C.hairStrong, dash: true, label: [line('Language model', { size: 16 })], z: 4 }));
+  L('c1', pt(150, 1122), pt(210, 1152), 'progress', 160, 1120);
+  L('c2', pt(300, 1122), pt(540, 1152), 'run request', 340, 1120);
+  L('c3', pt(470, 1122), pt(860, 1152), 'decision', 620, 1120, [pt(470, 1136), pt(860, 1136)]);
+  L('c4', pt(230, 1248), pt(230, 1378), 'read', 238, 1290);
+  L('c5', pt(560, 1248), pt(560, 1378), 'status', 568, 1290);
+  L('c6', pt(890, 1248), pt(890, 1378), 'decision', 898, 1290);
+  L('c7', pt(560, 1248), pt(700, 1478), 'check', 610, 1300, [pt(560, 1460), pt(700, 1460)]);
+
+  fig({ doc: 'SDS', no: 7, section: '§5.3.1', slug: 'sds-fig-07-dfd-level-1', scale: 3,
+    title: 'Figure 7 — DFD level 1', width: 1150, height: 1560, nodes, edges });
 }
 
 /* ---------- sequence helper ---------- */
-function sequenceFig({ doc, no, slug, title, section, width, height, parts, messages, alts = [], notes = [] }) {
+function sequenceFig({ doc, no, slug, title, section, width, height, parts, messages, alts = [], notes = [], boxW = 210, partSize = 10.5, msgSize = 9.5, yTop = 90, boxH = 54, startY = 180, step = 46, altSize = 9.5, lifePad = 120, scale, current, note }) {
   const nodes = [], edges = [];
-  const yTop = 90, boxH = 54, lifeEnd = height - 120;
+  const lifeEnd = height - lifePad;
   parts.forEach((p) => {
-    nodes.push(rect(`${p.id}-box`, p.x - 105, yTop, 210, boxH, {
+    nodes.push(rect(`${p.id}-box`, p.x - boxW / 2, yTop, boxW, boxH, {
       r: 2, fill: p.fill ?? C.white, stroke: C.ink, sw: 1.1,
-      label: [line(p.name, { size: 10.5, bold: true, color: C.body })], z: 5,
+      label: [line(p.name, { size: partSize, bold: true, color: C.body })], z: 5,
     }));
     edges.push(edge(`${p.id}-life`, pt(p.x, yTop + boxH), pt(p.x, lifeEnd), {
       dash: true, stroke: C.hairStrong, width: 0.9, endArrow: null, z: 1,
     }));
   });
   messages.forEach((m, i) => {
-    const y = m.y ?? 180 + i * 46;
+    const y = m.y ?? startY + i * step;
     const a = parts[m.from], b = parts[m.to];
     edges.push(edge(`msg-${i}`, pt(a.x, y), pt(b.x, y), {
       endArrow: m.dash ? 'open' : 'block', width: 1.05, z: 3,
       stroke: m.dash ? C.muted : C.ink, dash: m.dash ?? false,
     }));
     nodes.push(text(`msg-${i}-l`, (a.x + b.x) / 2, y - 10, Math.max(150, Math.abs(b.x - a.x) - 20), 14,
-      [line(m.text, { size: 9.5, color: C.body })], { bg: true, z: 4 }));
+      [line(m.text, { size: msgSize, color: C.body })], { bg: true, z: 4 }));
   });
   alts.forEach((alt, i) => {
     nodes.push(rect(`alt-${i}`, 40, alt.y1, width - 80, alt.y2 - alt.y1, {
       r: 2, fill: 'none', stroke: C.hairStrong, sw: 1, dash: true, z: 2,
     }));
     nodes.push(text(`alt-${i}-l`, 58, alt.y1 + 14, width - 120, 14,
-      [line(alt.label, { size: 9.5, italic: true, color: C.muted })], { align: 'left', bg: true, z: 6 }));
+      [line(alt.label, { size: altSize, italic: true, color: C.muted })], { align: 'left', bg: true, z: 6 }));
   });
   notes.forEach((n, i) => nodes.push(text(`note-${i}`, n.x, n.y, n.w ?? 220, 14,
     [line(n.text, { size: 9.5, italic: true, color: C.muted })], { align: 'left', z: 6 })));
-  fig({ doc, no, slug, title, section, width, height, nodes, edges });
+  fig({ doc, no, slug, title, section, width, height, nodes, edges, scale, current, note });
 }
 
 sequenceFig({
   doc: 'SDS', no: 8, section: '§5.3.2', slug: 'sds-fig-08-sequence-submit-and-mark',
-  title: 'Figure 8 — Submit an answer and receive a mark', width: 2100, height: 1120,
+  title: 'Figure 8 — Submit an answer and receive a mark (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 2100, height: 1120,
   parts: [
     { id: 'stu', name: 'Student', x: 125 }, { id: 'cli', name: 'WebApp / MobileApp', x: 345 },
     { id: 'gwy', name: 'APIGateway', x: 580 }, { id: 'att', name: 'AttemptService', x: 820 },
@@ -968,12 +1202,42 @@ sequenceFig({
     { from: 4, to: 2, text: 'result', dash: true },
     { from: 2, to: 1, text: '200 result', dash: true },
   ],
-  alts: [{ y1: 440, y2: 650, label: 'alt — model timeout or unavailable: save attempt with status failed; show retry' }],
+  alts: [{ y1: 440, y2: 650, label: 'alt: model unavailable' }],
 });
 
 sequenceFig({
+  doc: 'SDS', no: 8, section: '§5.3.2', slug: 'sds-fig-08-sequence-submit-and-mark-readable', scale: 3,
+  title: 'Figure 8 — Submit an answer and receive a mark (readable variant)', current: true,
+  note: 'Used in SDS §5.3.2.', width: 1800, height: 820,
+  boxW: 240, partSize: 20, msgSize: 18, yTop: 80, boxH: 64, startY: 180, step: 52, altSize: 15, lifePad: 50,
+  parts: [
+    { id: 'stu', name: 'Student', x: 120 },
+    { id: 'cli', name: 'Client (web/mobile)', x: 370 },
+    { id: 'gwy', name: 'API gateway', x: 620 },
+    { id: 'att', name: 'AttemptService', x: 870 },
+    { id: 'men', name: 'MarkingEngine', x: 1120 },
+    { id: 'pg', name: 'PostgreSQL', x: 1370 },
+    { id: 'llm', name: 'Language-model service', x: 1620 },
+  ],
+  messages: [
+    { from: 0, to: 1, text: 'submit answer' },
+    { from: 1, to: 2, text: 'POST /attempts' },
+    { from: 2, to: 3, text: 'authorise, forward' },
+    { from: 3, to: 5, text: 'create attempt' },
+    { from: 3, to: 4, text: 'mark: rules + numeric' },
+    { from: 4, to: 6, text: 'judge undecided points' },
+    { from: 6, to: 4, text: 'point results', dash: true },
+    { from: 4, to: 5, text: 'save points, feedback' },
+    { from: 4, to: 3, text: 'awarded, feedback', dash: true },
+    { from: 3, to: 2, text: 'result', dash: true },
+    { from: 2, to: 1, text: '200 result', dash: true },
+    { from: 1, to: 0, text: 'show result', dash: true },
+  ],
+  alts: [{ y1: 405, y2: 555, label: 'alt: model unavailable' }],
+});
+sequenceFig({
   doc: 'SDS', no: 9, section: '§5.3.2', slug: 'sds-fig-09-sequence-run-pseudocode',
-  title: 'Figure 9 — Run pseudocode', width: 1900, height: 1050,
+  title: 'Figure 9 — Run pseudocode (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 1900, height: 1050,
   parts: [
     { id: 'stu', name: 'Student', x: 110 }, { id: 'ed', name: 'EditorPanel', x: 340 },
     { id: 'gwy', name: 'APIGateway', x: 570 }, { id: 'cmp', name: 'CompilerService', x: 800 },
@@ -993,13 +1257,40 @@ sequenceFig({
     { from: 3, to: 2, text: 'output or line error', dash: true },
     { from: 2, to: 1, text: 'render output', dash: true },
   ],
-  alts: [{ y1: 300, y2: 400, label: 'alt — syntax error: return line and column; Judge0 is not called' },
-    { y1: 560, y2: 700, label: 'alt — time, memory or output limit: stop and report the limit' }],
+  alts: [{ y1: 300, y2: 400, label: 'alt: syntax error: return line and column; Judge0 is not called' },
+    { y1: 560, y2: 700, label: 'alt: time, memory or output limit: stop and report the limit' }],
+});
+
+sequenceFig({
+  doc: 'SDS', no: 9, section: '§5.3.2', slug: 'sds-fig-09-sequence-run-pseudocode-readable', scale: 3,
+  title: 'Figure 9 — Run pseudocode (readable variant)', current: true, note: 'Used in SDS §5.3.2.',
+  width: 1520, height: 720, boxW: 240, partSize: 20, msgSize: 17, yTop: 80, boxH: 64,
+  startY: 170, step: 50, altSize: 14, lifePad: 40,
+  parts: [
+    { id: 'stu', name: 'Student', x: 120 }, { id: 'cli', name: 'Client (editor)', x: 370 },
+    { id: 'gwy', name: 'API gateway', x: 620 }, { id: 'cmp', name: 'CompilerService', x: 880 },
+    { id: 'peg', name: 'PEG.js grammar', x: 1130 }, { id: 'jud', name: 'Judge0', x: 1380 },
+  ],
+  messages: [
+    { from: 0, to: 1, text: 'run' },
+    { from: 1, to: 2, text: 'POST /compiler/run' },
+    { from: 2, to: 3, text: 'authorise, forward' },
+    { from: 3, to: 4, text: 'parse source' },
+    { from: 4, to: 3, text: 'AST', dash: true },
+    { from: 3, to: 5, text: 'execute' },
+    { from: 5, to: 3, text: 'status, output', dash: true },
+    { from: 3, to: 2, text: 'output / line error', dash: true },
+    { from: 2, to: 1, text: 'render', dash: true },
+  ],
+  alts: [
+    { y1: 275, y2: 350, label: 'alt: syntax error' },
+    { y1: 445, y2: 545, label: 'alt: resource limit' },
+  ],
 });
 
 sequenceFig({
   doc: 'SDS', no: 10, section: '§5.3.2', slug: 'sds-fig-10-sequence-like-and-comment',
-  title: 'Figure 10 — Like and comment on a solution', width: 2000, height: 1080,
+  title: 'Figure 10 — Like and comment on a solution (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 2000, height: 1080,
   parts: [
     { id: 'stu', name: 'Student', x: 110 }, { id: 'feed', name: 'CommunityFeed', x: 340 },
     { id: 'gwy', name: 'APIGateway', x: 580 }, { id: 'sol', name: 'SolutionService', x: 820 },
@@ -1020,13 +1311,42 @@ sequenceFig({
     { from: 5, to: 7, text: 'notification', dash: true },
     { from: 4, to: 1, text: 'thread', dash: true },
   ],
-  alts: [{ y1: 160, y2: 400, label: 'alt — like toggle: a second like removes the first' },
-    { y1: 420, y2: 760, label: 'alt — comment or reply: parentCommentId set for a reply' }],
+  alts: [{ y1: 160, y2: 400, label: 'alt: like toggle: a second like removes the first' },
+    { y1: 420, y2: 760, label: 'alt: comment or reply: parentCommentId set for a reply' }],
+});
+
+sequenceFig({
+  doc: 'SDS', no: 10, section: '§5.3.2', slug: 'sds-fig-10-sequence-like-and-comment-readable', scale: 3,
+  title: 'Figure 10 — Like and comment on a solution (readable variant)', current: true, note: 'Used in SDS §5.3.2.',
+  width: 1520, height: 760, boxW: 240, partSize: 20, msgSize: 17, yTop: 80, boxH: 64,
+  startY: 170, step: 48, altSize: 14, lifePad: 40,
+  parts: [
+    { id: 'stu', name: 'Student', x: 120 }, { id: 'cli', name: 'Client (feed)', x: 370 },
+    { id: 'gwy', name: 'API gateway', x: 620 }, { id: 'com', name: 'CommunityService', x: 880 },
+    { id: 'pg', name: 'PostgreSQL', x: 1130 }, { id: 'aut', name: 'Solution author', x: 1380 },
+  ],
+  messages: [
+    { from: 0, to: 1, text: 'like' },
+    { from: 1, to: 2, text: 'POST /likes' },
+    { from: 2, to: 3, text: 'toggle like' },
+    { from: 3, to: 4, text: 'insert or delete like' },
+    { from: 3, to: 1, text: 'new count', dash: true },
+    { from: 0, to: 1, text: 'comment' },
+    { from: 1, to: 2, text: 'POST /comments' },
+    { from: 2, to: 3, text: 'create comment' },
+    { from: 3, to: 4, text: 'insert comment' },
+    { from: 3, to: 5, text: 'notify author' },
+    { from: 3, to: 1, text: 'thread', dash: true },
+  ],
+  alts: [
+    { y1: 240, y2: 380, label: 'alt: like toggle' },
+    { y1: 430, y2: 690, label: 'alt: comment or reply' },
+  ],
 });
 
 sequenceFig({
   doc: 'SDS', no: 11, section: '§5.4.3', slug: 'sds-fig-11-sequence-question-pipeline',
-  title: 'Figure 11 — Admin runs the question pipeline', width: 2300, height: 1220,
+  title: 'Figure 11 — Admin runs the question pipeline (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 2300, height: 1220,
   parts: [
     { id: 'adm', name: 'Admin', x: 130 }, { id: 'web', name: 'WebApp', x: 350 },
     { id: 'gwy', name: 'APIGateway', x: 520 }, { id: 'ps', name: 'PipelineService', x: 740 },
@@ -1051,13 +1371,41 @@ sequenceFig({
     { from: 0, to: 1, text: 'poll run status' },
     { from: 1, to: 9, text: 'read counts', points: [] },
   ],
-  alts: [{ y1: 760, y2: 980, label: 'alt — job fails: retry up to three times, then mark the run failed' }],
+  alts: [{ y1: 760, y2: 980, label: 'alt: job fails: retry up to three times, then mark the run failed' }],
   notes: [{ x: 100, y: 1080, text: 'The Admin request ends at the 202; content work happens asynchronously.', w: 700 }],
 });
 
 sequenceFig({
+  doc: 'SDS', no: 11, section: '§5.4.3', slug: 'sds-fig-11-sequence-question-pipeline-readable', scale: 3,
+  title: 'Figure 11 — Admin runs the question pipeline (readable variant)', current: true, note: 'Used in SDS §5.4.3.',
+  width: 1840, height: 820, boxW: 240, partSize: 18, msgSize: 16, yTop: 80, boxH: 60,
+  startY: 160, step: 46, altSize: 13, lifePad: 40,
+  parts: [
+    { id: 'adm', name: 'Admin (client/gateway)', x: 110 }, { id: 'ps', name: 'PipelineService', x: 390 },
+    { id: 'rq', name: 'RedisQueue', x: 660 }, { id: 'pw', name: 'PipelineWorker', x: 930 },
+    { id: 'qd', name: 'Qdrant', x: 1190 }, { id: 'llm', name: 'Language model', x: 1450 },
+    { id: 'pg', name: 'PostgreSQL', x: 1710 },
+  ],
+  messages: [
+    { from: 0, to: 1, text: 'start run' },
+    { from: 1, to: 6, text: 'create run (queued)' },
+    { from: 1, to: 2, text: 'enqueue(runId)' },
+    { from: 1, to: 0, text: '202 run', dash: true },
+    { from: 2, to: 3, text: 'dequeue job', dash: true },
+    { from: 3, to: 4, text: 'search similar papers' },
+    { from: 4, to: 3, text: 'sources with scores', dash: true },
+    { from: 3, to: 5, text: 'produce questions + marks' },
+    { from: 5, to: 3, text: 'drafts', dash: true },
+    { from: 3, to: 6, text: 'save drafts, rejects, AI checks' },
+    { from: 0, to: 6, text: 'read run counts', dash: true },
+  ],
+  alts: [{ y1: 470, y2: 600, label: 'alt: job failure' }],
+  notes: [{ x: 110, y: 760, text: 'The Admin request ends at the 202; content work happens asynchronously.', w: 700 }],
+});
+
+sequenceFig({
   doc: 'SDS', no: 12, section: '§5.3.2', slug: 'sds-fig-12-sequence-review-decision',
-  title: 'Figure 12 — Reviewer decides on a practice question', width: 1900, height: 1050,
+  title: 'Figure 12 — Reviewer decides on a practice question (original)', current: false, note: 'Retained on request; superseded by the readable version.', width: 1900, height: 1050,
   parts: [
     { id: 'rev', name: 'Reviewer', x: 110 }, { id: 'web', name: 'WebApp', x: 340 },
     { id: 'gwy', name: 'APIGateway', x: 570 }, { id: 'rs', name: 'ReviewerService', x: 800 },
@@ -1079,8 +1427,35 @@ sequenceFig({
     { from: 4, to: 7, text: 'publish visibility', dash: true },
     { from: 3, to: 1, text: 'updated question', dash: true },
   ],
-  alts: [{ y1: 400, y2: 560, label: 'alt — mark-scheme total ≠ marks: block approval' },
-    { y1: 580, y2: 700, label: 'alt — reject without a comment: block the decision' }],
+  alts: [{ y1: 400, y2: 560, label: 'alt: mark-scheme total ≠ marks: block approval' },
+    { y1: 580, y2: 700, label: 'alt: reject without a comment: block the decision' }],
+});
+
+sequenceFig({
+  doc: 'SDS', no: 12, section: '§5.3.2', slug: 'sds-fig-12-sequence-review-decision-readable', scale: 3,
+  title: 'Figure 12 — Reviewer decides on a practice question (readable variant)', current: true, note: 'Used in SDS §5.3.2.',
+  width: 1600, height: 760, boxW: 240, partSize: 20, msgSize: 17, yTop: 80, boxH: 64,
+  startY: 170, step: 48, altSize: 14, lifePad: 40,
+  parts: [
+    { id: 'rev', name: 'Reviewer (client)', x: 120 }, { id: 'rs', name: 'ReviewerService', x: 380 },
+    { id: 'qs', name: 'QuestionService', x: 640 }, { id: 'aud', name: 'AuditService', x: 900 },
+    { id: 'pg', name: 'PostgreSQL', x: 1160 }, { id: 'pub', name: 'Student endpoints', x: 1420 },
+  ],
+  messages: [
+    { from: 0, to: 1, text: 'open queue' },
+    { from: 1, to: 4, text: 'AI-checked questions' },
+    { from: 1, to: 0, text: 'queue', dash: true },
+    { from: 0, to: 1, text: 'decision' },
+    { from: 1, to: 2, text: 'validate marks' },
+    { from: 1, to: 3, text: 'audit decision' },
+    { from: 2, to: 4, text: 'save status' },
+    { from: 2, to: 5, text: 'publish visibility', dash: true },
+    { from: 1, to: 0, text: 'updated question', dash: true },
+  ],
+  alts: [
+    { y1: 330, y2: 430, label: 'alt: mark mismatch' },
+    { y1: 450, y2: 560, label: 'alt: reject without comment' },
+  ],
 });
 
 /* ===================== SDS Figure 13 — question lifecycle ===================== */
@@ -1340,7 +1715,7 @@ const checklist = [
   `Generated ${new Date().toISOString().slice(0, 10)}. Status comes from the files present in this folder.`, '',
   '| Document | Figure | Meaningful name | File | Status | Note |',
   '| --- | --- | --- | --- | --- | --- |',
-  ...results.map((r) => `| ${r.doc} | ${r.no} | ${r.title.replace(/^Figure \d+ — /, '')} | [\`${r.slug}\`](${r.slug}.svg) | ${r.drawn ? 'Drawn' : 'SVG only'} | ${r.note || ''} |`),
+  ...results.map((r) => `| ${r.doc} | ${r.no} | ${r.title.replace(/^Figure \d+[a-z]? — /, '')} | [\`${r.slug}\`](${r.slug}.svg) | ${r.drawn ? 'Drawn' : 'SVG only'} | ${r.note || ''} |`),
   '', `**Drawn: ${results.filter((r) => r.drawn).length} of ${results.length}. Current figures: ${results.filter((r) => r.current !== false).length}; retained variants: ${results.filter((r) => r.current === false).length}. Remaining: ${results.filter((r) => !r.drawn).length}.**`,
 ].join('\n');
 fs.writeFileSync(path.join(HERE, 'CHECKLIST.md'), checklist + '\n');

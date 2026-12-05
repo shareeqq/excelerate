@@ -208,7 +208,7 @@ This document designs the complete system to be built: two clients, an API gatew
 
 Excelerate is a set of containers behind one API gateway. The clients never reach a database, object store or model directly. The gateway authenticates the JWT, checks the role and forwards to the main backend or the AI backend. The main backend owns platform state; the AI backend owns model work and the pipeline.
 
-![Figure 1 — Component architecture](diagrams/sds-fig-01-component-architecture.png)
+![Figure 1 — Component architecture](diagrams/sds-fig-01-component-architecture-readable.png)
 
 **Figure 1 — System-level architecture.** The diagram shows the two clients, the gateway, the main and AI backends, the four data stores and the three external services, with the direction of each call.
 
@@ -264,7 +264,7 @@ The services follow a **layered request flow** with a strict dependency directio
 3. **Service layer** — Node.js domain services for accounts, content, attempts, community, progress, notes, notifications, review and administration; FastAPI services for marking, pipeline, embeddings and coach.
 4. **Data layer** — PostgreSQL repositories, Redis, Qdrant and MinIO.
 
-![Figure 2 — Layered architecture](diagrams/sds-fig-02-layered-architecture.png)
+![Figure 2 — Layered architecture](diagrams/sds-fig-02-layered-architecture-readable.png)
 
 **Figure 2 — Layered software architecture.** The diagram shows the client, edge, service and data layers, the synchronous call direction, the asynchronous Redis path to the pipeline worker, and the rule that a layer calls only the layer below it.
 
@@ -279,7 +279,7 @@ The services follow a **layered request flow** with a strict dependency directio
 
 ## 3.3 Deployment Architecture
 
-![Figure 3 — Deployment topology](diagrams/sds-fig-03-deployment-topology.png)
+![Figure 3 — Deployment topology](diagrams/sds-fig-03-deployment-topology-readable.png)
 
 **Figure 3 — Deployment architecture.** The diagram shows the Android and iOS devices and browsers, the reverse proxy and gateway, the Node.js and FastAPI containers, PostgreSQL, Redis, Qdrant, MinIO, Judge0 and the language-model and SMTP services, with TLS on every external link.
 
@@ -340,7 +340,7 @@ The complete stack runs on one Linux host through Docker Compose. Containers are
 
 ### 5.1.1 ER Diagram
 
-![Figure 4 — Entity–relationship model](diagrams/sds-fig-04-entity-relationship-model.png)
+![Figure 4 — Entity–relationship model](diagrams/sds-fig-04-entity-relationship-model-readable.png)
 
 **Figure 4 — Entity–relationship diagram.** The diagram shows the users, content, pipeline and review, attempts, community, notes, reports and coach entities, with primary keys underlined, foreign keys marked `(FK)` and crow's-foot cardinalities.
 
@@ -598,25 +598,25 @@ The system is a set of services, not one object model. Each component below has 
 
 ### 5.3.2 Sequence Diagrams
 
-![Figure 8 — Submit an answer and receive a mark](diagrams/sds-fig-08-sequence-submit-and-mark.png)
+![Figure 8 — Submit an answer and receive a mark](diagrams/sds-fig-08-sequence-submit-and-mark-readable.png)
 
-**Figure 8 — Submit an answer and receive a mark.** The diagram shows the student client calling the gateway, `AttemptService`, `MarkingClient`, the FastAPI `MarkingEngine`, PostgreSQL, and the result returned to the client, with an alternative for a marking timeout.
+**Figure 8 — Submit an answer and receive a mark.** The diagram shows the student client calling the API gateway, AttemptService, the FastAPI MarkingEngine, PostgreSQL and the language-model service, with MarkingClient and NumericChecker shown inside AttemptService and MarkingEngine, and an alternative for a marking timeout.
 
-![Figure 9 — Run pseudocode](diagrams/sds-fig-09-sequence-run-pseudocode.png)
+![Figure 9 — Run pseudocode](diagrams/sds-fig-09-sequence-run-pseudocode-readable.png)
 
-**Figure 9 — Run pseudocode.** The diagram shows `EditorPanel` calling `CompilerService`, the PEG.js translation step, `Judge0Client`, Judge0, and the normalised output or line-numbered error returned to the editor.
+**Figure 9 — Run pseudocode.** The diagram shows the student client calling the API gateway, CompilerService translating with the PEG.js grammar and submitting to Judge0, and the normalised output or line-numbered error returned to the editor.
 
-![Figure 10 — Like and comment on a solution](diagrams/sds-fig-10-sequence-like-and-comment.png)
+![Figure 10 — Like and comment on a solution](diagrams/sds-fig-10-sequence-like-and-comment-readable.png)
 
-**Figure 10 — Like and comment on a solution.** The diagram shows `SolutionService` and `CommentService` handling a like toggle and a comment with two alternatives, updating PostgreSQL counts and creating notifications.
+**Figure 10 — Like and comment on a solution.** The diagram shows CommunityService handling a like toggle and a comment with two alternatives, updating PostgreSQL counts and notifying the solution author.
 
-![Figure 11 — Admin runs the question pipeline](diagrams/sds-fig-11-sequence-question-pipeline.png)
+![Figure 11 — Admin runs the question pipeline](diagrams/sds-fig-11-sequence-question-pipeline-readable.png)
 
-**Figure 11 — Admin runs the question pipeline.** The diagram shows `PipelineService` validating and enqueuing a run, `RedisQueue`, `PipelineWorker`, Qdrant retrieval, the language-model check, PostgreSQL status updates, and the Admin polling run status.
+**Figure 11 — Admin runs the question pipeline.** The diagram shows the Admin client/gateway starting a run, PipelineService enqueuing it in RedisQueue, PipelineWorker retrieving from Qdrant and calling the language model, PostgreSQL status updates, and the Admin reading run counts.
 
-![Figure 12 — Reviewer decides on a practice question](diagrams/sds-fig-12-sequence-review-decision.png)
+![Figure 12 — Reviewer decides on a practice question](diagrams/sds-fig-12-sequence-review-decision-readable.png)
 
-**Figure 12 — Reviewer decides on a practice question.** The diagram shows `ReviewerService` loading the queue and detail, the Approve, Edit or Reject decision, the status transition, `AuditService`, and publication visibility.
+**Figure 12 — Reviewer decides on a practice question.** The diagram shows the Reviewer client loading the queue, ReviewerService taking the Approve, Edit or Reject decision, QuestionService validating and saving the status, AuditService recording it, and publication visibility.
 
 ### 5.3.3 State Transition Diagrams
 
